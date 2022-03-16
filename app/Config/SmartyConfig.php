@@ -12,5 +12,5 @@ class SmartyConfig {
         'configDir'   => APPPATH . 'Config'
     ];
 
-    public static $fileExtension = 'php';
+    public static $fileExtension = 'tpl';
 }
