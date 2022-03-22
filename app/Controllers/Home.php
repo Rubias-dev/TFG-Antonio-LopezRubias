@@ -11,7 +11,8 @@ class Home extends BaseController
         $data['title'] = 'La Brujita Liz';
         $data['subtitle'] = 'Esta es una página web de la Brujita Liz';
         $data['baseurl'] = 'http://localhost/tfg/';
+        $data['viewurl'] = $_SERVER['DOCUMENT_ROOT']."/tfg/app/Views/templates/";
 
-        $this->smartyView('home', $data);
+        $this->smartyView('/templates/mainpage/body', $data);
     }
 }
