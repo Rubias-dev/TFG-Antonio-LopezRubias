@@ -11,7 +11,7 @@
       integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" type="text/css" href="<?= base_url() ?>assets/css/styles.css">
+    <link rel="stylesheet" type="text/css" href="{$baseurl}/assets/css/styles.css">
 
     <title>{$title}</title>
   </head>

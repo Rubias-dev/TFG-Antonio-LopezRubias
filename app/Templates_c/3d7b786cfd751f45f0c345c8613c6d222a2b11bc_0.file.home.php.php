@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-03-16 07:29:03
+/* Smarty version 4.1.0, created on 2022-03-22 08:06:18
   from 'C:\xampp\htdocs\tfg\app\Views\home.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.0',
-  'unifunc' => 'content_6231d80fbc1904_54639185',
+  'unifunc' => 'content_6239c9ca55fbd8_99056500',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '3d7b786cfd751f45f0c345c8613c6d222a2b11bc' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\home.php',
-      1 => 1647433735,
+      1 => 1647954377,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6231d80fbc1904_54639185 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6239c9ca55fbd8_99056500 (Smarty_Internal_Template $_smarty_tpl) {
 ?><!DOCTYPE html>
 <html lang="es">
   <head>
@@ -34,9 +34,8 @@ function content_6231d80fbc1904_54639185 (Smarty_Internal_Template $_smarty_tpl)
       integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" type="text/css" href="<?php echo '<?'; ?>
-= base_url() <?php echo '?>'; ?>
-assets/css/styles.css">
+    <link rel="stylesheet" type="text/css" href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
+/assets/css/styles.css">
 
     <title><?php echo $_smarty_tpl->tpl_vars['title']->value;?>
 </title>

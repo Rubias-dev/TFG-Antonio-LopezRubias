@@ -10,6 +10,7 @@ class Home extends BaseController
     {
         $data['title'] = 'La Brujita Liz';
         $data['subtitle'] = 'Esta es una página web de la Brujita Liz';
+        $data['baseurl'] = 'http://localhost/tfg/';
 
         $this->smartyView('home', $data);
     }
