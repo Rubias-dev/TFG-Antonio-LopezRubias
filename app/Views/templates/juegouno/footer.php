@@ -3,7 +3,34 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">
 </script>
 
+
+
 <script type="module">
+
+    // Array aleatorio
+    // var numbers = []; // this array will store the available numbers..
+    // var array = []; // randomized array 
+    // window.onload= generateArray();
+    // function generateArray()
+    // {
+    //     // populate the available numbers however you need to..
+    //     for(var i=1; i<33; i++)
+    //     {
+    //         numbers.push(i);
+    //     }
+    // 
+    //     fill();
+    // }
+    // function fill(){
+    //   for(var t=0 ; t<32 ; t++){
+    //     var rand = Math.floor(Math.random()*numbers.length); // select an index randomly based on the number of remaining available numbers..
+    //     var num = numbers[rand];
+    //     numbers.splice(rand,1); // remove the number we selected so it can't be selected next time..
+    //     array[t] = num;
+    //   }
+    //   console.log(array);
+    // }
+
   // import kaboom lib
   import kaboom from "https://unpkg.com/kaboom/dist/kaboom.mjs";
 // start the game
@@ -76,6 +103,9 @@ loadSprite("vela", "{$spriteurl}juegouno/vela.png")
 loadSprite("zapato", "{$spriteurl}juegouno/zapato.png")
 loadSprite("buttonnext", "{$spriteurl}common/buttonnext.png")
 loadSprite("buttonprev", "{$spriteurl}common/buttonprev.png")
+loadSound("aplausos", "{$spriteurl}common/sounds/aplausos.mp3")
+
+
 
 //Escenas de niveles
 
@@ -83,7 +113,7 @@ scene("level1", () => {
 
   add([
     text("Si a PELOTA le quitamos TA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -102,23 +132,24 @@ scene("level1", () => {
     'correct',
     text("Pelo"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Palo"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
    add([
     scale(0.55),
     text("Tela"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct1")
   });
 
@@ -141,7 +172,7 @@ scene("level2", () => {
 
   add([
     text("Si a FOCA le quitamos F queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -157,7 +188,7 @@ scene("level2", () => {
   add([
     scale(0.55),
     text("Ata"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -166,16 +197,17 @@ scene("level2", () => {
     'correct',
     text("Oca"),
     area(),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Oco"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct2")
   });
 
@@ -205,12 +237,11 @@ scene("level2", () => {
 
 });
 
-
 scene("level3", () => {
 
   add([
     text("Si a GALLETA le quitamos LLE queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -228,23 +259,24 @@ scene("level3", () => {
     'correct',
     text("Gata"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Gota"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Taga"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct3")
   });
 
@@ -279,7 +311,7 @@ scene("level4", () => {
 
   add([
     text("Si a CAMARA le quitamos RA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -295,14 +327,14 @@ scene("level4", () => {
   add([
     scale(0.55),
     text("Maca"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Coma"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
@@ -310,10 +342,11 @@ scene("level4", () => {
     'correct',
     text("Cama"),
     area(),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct4")
   });
 
@@ -348,7 +381,7 @@ scene("level5", () => {
 
   add([
     text("Si a BOTELLA le quitamos LLA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -364,7 +397,7 @@ scene("level5", () => {
   add([
     scale(0.55),
     text("Bate"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -373,16 +406,17 @@ scene("level5", () => {
     'correct',
     area(),
     text("Bote"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Bota"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct5")
   });
 
@@ -417,7 +451,7 @@ scene("level6", () => {
 
   add([
     text("Si a ZAPATO le quitamos ZA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -435,23 +469,24 @@ scene("level6", () => {
     'correct',
     text("Pato"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Pata"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Pota"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct6")
   });
 
@@ -486,7 +521,7 @@ scene("level7", () => {
 
   add([
     text("Si a PALOMA le quitamos MA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -504,23 +539,24 @@ scene("level7", () => {
     'correct',
     text("Palo"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Pola"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Pala"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct7")
   });
 
@@ -555,7 +591,7 @@ scene("level8", () => {
 
   add([
     text("Si a PINOCHO le quitamos CHO queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -571,24 +607,25 @@ scene("level8", () => {
   add([
     scale(0.55),
     text("Nipo"),
-    pos(100, 680),
+    pos(160, 680),
   ]);
 
   add([
     scale(0.55),
     text("Poni"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Pino"),
-    pos(700, 680),
+    pos(760, 680),
     'correct',
     area(),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct8")
   });
 
@@ -623,7 +660,7 @@ scene("level9", () => {
 
   add([
     text("Si a CAMILLA le quitamos MI queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -641,23 +678,24 @@ scene("level9", () => {
     'correct',
     text("Calla"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Colla"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Calle"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct9")
   });
 
@@ -692,7 +730,7 @@ scene("level10", () => {
 
   add([
     text("Si a CAMISA le quitamos MI queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -708,7 +746,7 @@ scene("level10", () => {
   add([
     scale(0.55),
     text("Cosa"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -717,16 +755,17 @@ scene("level10", () => {
     text("Casa"),
     'correct',
     area(),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Cesa"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct10")
   });
 
@@ -761,7 +800,7 @@ scene("level11", () => {
 
   add([
     text("Si a CARO le quitamos A queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -779,23 +818,24 @@ scene("level11", () => {
     'correct',
     text("Aro"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Faro"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Oro"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct11")
   });
 
@@ -830,7 +870,7 @@ scene("level12", () => {
 
   add([
     text("Si a PECERA le quitamos CE queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -846,14 +886,14 @@ scene("level12", () => {
   add([
     scale(0.55),
     text("Peca"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Para"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
@@ -861,10 +901,11 @@ scene("level12", () => {
     text("Pera"),
     'correct',
     area(),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct12")
   });
 
@@ -899,7 +940,7 @@ scene("level13", () => {
 
   add([
     text("Si a NOVELA le quitamos TA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -917,23 +958,24 @@ scene("level13", () => {
     'correct',
     text("Vela"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Vale"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Leva"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct13")
   });
 
@@ -968,7 +1010,7 @@ scene("level14", () => {
 
   add([
     text("Si a CANDADO le quitamos CAN queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -984,25 +1026,26 @@ scene("level14", () => {
   add([
     scale(0.55),
     text("Dedo"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Duda"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Dado"),
-    pos(700, 680),
+    pos(760, 680),
     'correct',
     area(),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct14")
   });
 
@@ -1037,7 +1080,7 @@ scene("level15", () => {
 
   add([
     text("Si a LAGUNA le quitamos AG queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1053,7 +1096,7 @@ scene("level15", () => {
   add([
     scale(0.55),
     text("Lana"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -1062,16 +1105,17 @@ scene("level15", () => {
     text("Luna"),
     'correct',
     area(),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Nula"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct15")
   });
 
@@ -1106,7 +1150,7 @@ scene("level16", () => {
 
   add([
     text("Si a KIMONO le quitamos KI queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1122,7 +1166,7 @@ scene("level16", () => {
   add([
     scale(0.55),
     text("Mano"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -1131,16 +1175,17 @@ scene("level16", () => {
     text("Mono"),
     'correct',
     area(),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Mona"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct16")
   });
 
@@ -1175,7 +1220,7 @@ scene("level17", () => {
 
   add([
     text("Si a CARPETA le quitamos PE queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1193,23 +1238,24 @@ scene("level17", () => {
     'correct',
     text("Carta"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Corta"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Carto"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct17")
   });
 
@@ -1244,7 +1290,7 @@ scene("level18", () => {
 
   add([
     text("Si a COLA le quitamos C queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1260,14 +1306,14 @@ scene("level18", () => {
   add([
     scale(0.55),
     text("Olla"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Aro"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
@@ -1275,10 +1321,11 @@ scene("level18", () => {
     text("Ola"),
     'correct',
     area(),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct18")
   });
 
@@ -1313,7 +1360,7 @@ scene("level19", () => {
 
   add([
     text("Si a MAPACHE le quitamos CHE queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1331,23 +1378,24 @@ scene("level19", () => {
     'correct',
     text("Mapa"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Mopa"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Palma"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct19")
   });
 
@@ -1382,7 +1430,7 @@ scene("level20", () => {
 
   add([
     text("Si a PIRATA le quitamos PI queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1398,7 +1446,7 @@ scene("level20", () => {
   add([
     scale(0.55),
     text("Tara"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -1407,16 +1455,17 @@ scene("level20", () => {
     text("Rata"),
     'correct',
     area(),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Trata"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct20")
   });
 
@@ -1451,7 +1500,7 @@ scene("level21", () => {
 
   add([
     text("Si a CORBATA le quitamos COR queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1469,23 +1518,24 @@ scene("level21", () => {
     'correct',
     text("Bata"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Bate"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Bota"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct21")
   });
 
@@ -1520,7 +1570,7 @@ scene("level22", () => {
 
   add([
     text("Si a PANTALON le quitamos PAN queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1536,14 +1586,14 @@ scene("level22", () => {
   add([
     scale(0.55),
     text("Lona"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Lonta"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
@@ -1551,10 +1601,11 @@ scene("level22", () => {
     text("Talon"),
     'correct',
     area(),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct22")
   });
 
@@ -1589,7 +1640,7 @@ scene("level23", () => {
 
   add([
     text("Si a MESILLA le quitamos ME queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1607,23 +1658,24 @@ scene("level23", () => {
     'correct',
     text("Silla"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Sello"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Salli"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct23")
   });
 
@@ -1658,7 +1710,7 @@ scene("level24", () => {
 
   add([
     text("Si a CARACOL le quitamos COL queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1676,23 +1728,24 @@ scene("level24", () => {
     'correct',
     text("Cara"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Caro"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Aro"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct24")
   });
 
@@ -1727,7 +1780,7 @@ scene("level25", () => {
 
   add([
     text("Si a PIEDRA le quitamos DRA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1743,14 +1796,14 @@ scene("level25", () => {
   add([
     scale(0.55),
     text("Pia"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Pie"),
-    pos(400, 680),
+    pos(460, 680),
     'correct',
     area(),
   ]);
@@ -1758,10 +1811,11 @@ scene("level25", () => {
   add([
     scale(0.55),
     text("Pei"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct25")
   });
 
@@ -1796,7 +1850,7 @@ scene("level26", () => {
 
   add([
     text("Si a PLATANO le quitamos NO queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1812,7 +1866,7 @@ scene("level26", () => {
   add([
     scale(0.55),
     text("Plano"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -1821,16 +1875,17 @@ scene("level26", () => {
     text("Plata"),
     'correct',
     area(),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Plato"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct26")
   });
 
@@ -1865,7 +1920,7 @@ scene("level27", () => {
 
   add([
     text("Si a CAMISA le quitamos CA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1883,23 +1938,24 @@ scene("level27", () => {
     'correct',
     text("Misa"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Mesa"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Masa"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct27")
   });
 
@@ -1934,7 +1990,7 @@ scene("level28", () => {
 
   add([
     text("Si a MOLINO le quitamos LI queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -1950,25 +2006,26 @@ scene("level28", () => {
   add([
     scale(0.55),
     text("Moto"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Mano"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Mono"),
-    pos(700, 680),
+    pos(760, 680),
     'correct',
     area(),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct28")
   });
 
@@ -2003,7 +2060,7 @@ scene("level29", () => {
 
   add([
     text("Si a MEDUSA le quitamos DU queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -2021,23 +2078,24 @@ scene("level29", () => {
     'correct',
     text("Mesa"),
     area(),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Masa"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Mosa"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct29")
   });
 
@@ -2072,7 +2130,7 @@ scene("level30", () => {
 
   add([
     text("Si a COMETA le quitamos TA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -2088,7 +2146,7 @@ scene("level30", () => {
   add([
     scale(0.55),
     text("Cama"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
@@ -2097,16 +2155,17 @@ scene("level30", () => {
     text("Come"),
     'correct',
     area(),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
     scale(0.55),
     text("Coma"),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct30")
   });
 
@@ -2141,7 +2200,7 @@ scene("level31", () => {
 
   add([
     text("Si a BOCATA le quitamos TA queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -2157,14 +2216,14 @@ scene("level31", () => {
   add([
     scale(0.55),
     text("Cabo"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Bata"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
@@ -2172,10 +2231,11 @@ scene("level31", () => {
     text("Boca"),
     'correct',
     area(),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct31")
   });
 
@@ -2210,7 +2270,7 @@ scene("level32", () => {
 
   add([
     text("Si a LECHERO le quitamos RO queda..."),
-    pos(40,60),
+    pos(100,80),
     scale(0.5)
   ])
     
@@ -2226,14 +2286,14 @@ scene("level32", () => {
   add([
     scale(0.55),
     text("Locha"),
-    pos(100, 680),
+    pos(160, 680),
 
   ]);
 
   add([
     scale(0.55),
     text("Lache"),
-    pos(400, 680),
+    pos(460, 680),
   ]);
 
   add([
@@ -2241,10 +2301,11 @@ scene("level32", () => {
     text("Leche"),
     'correct',
     area(),
-    pos(700, 680),
+    pos(760, 680),
   ]);
 
   onClick("correct", () => {
+    play("aplausos"),
     go("correct32")
   });
 
