@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-05-12 11:16:11
+/* Smarty version 4.1.0, created on 2022-05-15 07:47:41
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegodos\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.0',
-  'unifunc' => 'content_627d32cb4df9f9_32406358',
+  'unifunc' => 'content_6280f66d4defa1_32260075',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '96e1988dcc5466b83ededb8fd290f0e7d7e7cb34' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegodos\\footer.php',
-      1 => 1652372170,
+      1 => 1652618860,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_627d32cb4df9f9_32406358 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6280f66d4defa1_32260075 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -66,133 +66,13 @@ echo '<script'; ?>
   })
 
   // load a default sprite
-  loadBean()
-  loadSprite("aro", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/aro.png")
-  loadSprite("bata", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/bata.png")
-  loadSprite("boca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/boca.png")
-  loadSprite("bocadillo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/bocadillo.png")
-  loadSprite("bote", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/bote.png")
-  loadSprite("botella", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/botella.png")
-  loadSprite("callar", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/callar.png")
-  loadSprite("cama", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/cama.png")
-  loadSprite("camara", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/camara.png")
-  loadSprite("camilla", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/camilla.png")
-  loadSprite("camisa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/camisa.png")
-  loadSprite("candado", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/candado.png")
-  loadSprite("cara", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/cara.png")
-  loadSprite("caracol", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/caracol.png")
-  loadSprite("caro", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/caro.png")
-  loadSprite("carpeta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/carpeta.png")
-  loadSprite("carta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/carta.png")
-  loadSprite("casa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/casa.png")
-  loadSprite("cola", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/cola.png")
-  loadSprite("comer", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/comer.png")
-  loadSprite("cometa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/cometa.png")
-  loadSprite("corbata", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/corbata.png")
-  loadSprite("dado", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/dado.png")
-  loadSprite("foca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/foca.png")
-  loadSprite("galleta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/galleta.png")
-  loadSprite("gato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/gato.png")
-  loadSprite("kimono", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/kimono.png")
-  loadSprite("lago", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/lago.png")
-  loadSprite("leche", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/leche.png")
-  loadSprite("libro", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/libro.png")
-  loadSprite("luna", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/luna.png")
-  loadSprite("mapa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/mapa.png")
-  loadSprite("mapache", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/mapache.png")
-  loadSprite("medusa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/medusa.png")
-  loadSprite("mesa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/mesa.png")
-  loadSprite("mesilla", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/mesilla.png")
-  loadSprite("misa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/misa.png")
-  loadSprite("molino", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/molino.png")
-  loadSprite("mono", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/mono.png")
-  loadSprite("oca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/oca.png")
-  loadSprite("ola", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/ola.png")
-  loadSprite("palo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/palo.png")
-  loadSprite("paloma", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/paloma.png")
-  loadSprite("pantalon", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pantalon.png")
-  loadSprite("pato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pato.png")
-  loadSprite("pecera", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pecera.png")
-  loadSprite("pelo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pelo.png")
-  loadSprite("pelota", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pelota.png")
-  loadSprite("pera", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pera.png")
-  loadSprite("pie", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pie.png")
-  loadSprite("piedra", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/piedra.png")
-  loadSprite("pino", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pino.png")
-  loadSprite("pinocho", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pinocho.png")
-  loadSprite("pirata", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/pirata.png")
-  loadSprite("plata", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/plata.png")
-  loadSprite("platano", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/platano.png")
-  loadSprite("rata", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/rata.png")
-  loadSprite("silla", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/silla.png")
-  loadSprite("talon", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/talon.png")
-  loadSprite("vela", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/vela.png")
-  loadSprite("zapato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegouno/zapato.png")
+  
   loadSprite("buttonnext", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/buttonnext.png")
   loadSprite("buttonprev", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/buttonprev.png")
+  loadSprite("restart", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/restart.png")
   loadSprite("burbuja", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 juegodos/burbuja.png")
   loadSprite("brujita", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -210,7 +90,9 @@ common/sounds/bark.mp3")
 
 
 
-  var titleWith = null;
+   //Responsive
+
+  var titleWidth = null;
   var titleSize = null;
   var posTitleX = null;
   var posTitleY = null;
@@ -238,6 +120,9 @@ common/sounds/bark.mp3")
   var scaleButtonPrev = null;
   var posButtonPrevX = null;
   var posButtonPrevY = null;
+  var scaleButtonRest = null;
+  var posButtonRestX= null;
+  var posButtonRestY = null;
   var sizeAcierto = null;
   var widthAcierto = null;
   var sizeFallo = null;
@@ -246,10 +131,11 @@ common/sounds/bark.mp3")
   var posBrujitaY = null;
   var scaleBrujita = null;
 
-  console.log(window.innerWidth)
+
 
   if (window.innerWidth <= 375){
-    titleWith = window.innerWidth;
+    //mobile
+    titleWidth = window.innerWidth;
     titleSize = 20;
     posTitleX = window.innerWidth/20;
     posTitleY = window.innerHeight/20;
@@ -284,8 +170,12 @@ common/sounds/bark.mp3")
     scaleBrujita = 0.5;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.07;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+
   }else if (window.innerWidth > 375 && window.innerWidth <= 463){
-    titleWith = window.innerWidth;
+    titleWidth = window.innerWidth;
     titleSize = 26;
     posTitleX = window.innerWidth/20;
     posTitleY = window.innerHeight/20;
@@ -317,12 +207,15 @@ common/sounds/bark.mp3")
     posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
     posButtonPrevX = window.innerWidth/5;
     posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
-    scaleBrujita = 0.8;
+    scaleBrujita = 0.7;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2.1;
+    scaleButtonRest = 0.09
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5;
+    posButtonRestY = window.innerHeight/50;
 
   }else if (window.innerWidth > 463 && window.innerWidth <= 576){
-    titleWith = window.innerWidth;
+    titleWidth = window.innerWidth;
     titleSize = 30;
     posTitleX = window.innerWidth/20;
     posTitleY = window.innerHeight/20;
@@ -357,8 +250,11 @@ common/sounds/bark.mp3")
     scaleBrujita = 0.8;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2.1;
+    scaleButtonRest = 0.1;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.8;
+    posButtonRestY = window.innerHeight/20;
   }else if (window.innerWidth > 576 && window.innerWidth <= 768){
-    titleWith = window.innerWidth;
+    titleWidth = window.innerWidth;
     titleSize = 40;
     posTitleX = window.innerWidth/20;
     posTitleY = window.innerHeight/20;
@@ -368,7 +264,7 @@ common/sounds/bark.mp3")
     posBurbuja_dosY = window.innerHeight/3;
     scaleBurbuja = 0.15;
     sizePalabras = 40;
-    widthPalabras = 250;
+    widthPalabras = 300;
     posPalabra_unoX = window.innerWidth/6;
     posPalabra_unoY = window.innerHeight/2;
     posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6;
@@ -393,8 +289,12 @@ common/sounds/bark.mp3")
     scaleBrujita = 0.9;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2.1;
+    scaleButtonRest = 0.1;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
+    posButtonRestY = window.innerHeight/20;
   }else if (window.innerWidth > 768 && window.innerWidth <= 992){
-    titleWith = window.innerWidth;
+    //tablet
+    titleWidth = window.innerWidth;
     titleSize = 35;
     posTitleX = window.innerWidth/20;
     posTitleY = window.innerHeight/20;
@@ -404,7 +304,7 @@ common/sounds/bark.mp3")
     posBurbuja_dosY = window.innerHeight/3;
     scaleBurbuja = 0.13;
     sizePalabras = 40;
-    widthPalabras = 250;
+    widthPalabras = 400;
     posPalabra_unoX = window.innerWidth/5.5;
     posPalabra_unoY = window.innerHeight/2;
     posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/5.3;
@@ -429,8 +329,11 @@ common/sounds/bark.mp3")
     scaleBrujita = 0.7;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
+    scaleButtonRest =0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.6;
+    posButtonRestY = window.innerHeight/20;
   }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
-    titleWith = window.innerWidth-45;
+    titleWidth = window.innerWidth-45;
     titleSize = 45;
     posTitleX = window.innerWidth/18;
     posTitleY = window.innerHeight/20;
@@ -440,7 +343,7 @@ common/sounds/bark.mp3")
     posBurbuja_dosY = window.innerHeight/3;
     scaleBurbuja = 0.13;
     sizePalabras = 40;
-    widthPalabras = 250;
+    widthPalabras = 500;
     posPalabra_unoX = window.innerWidth/4.85;
     posPalabra_unoY = window.innerHeight/2;
     posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/5;
@@ -465,8 +368,11 @@ common/sounds/bark.mp3")
     scaleBrujita = 0.9;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.13;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
+    posButtonRestY = window.innerHeight/20;
   }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
-    titleWith = window.innerWidth-45;
+    titleWidth = window.innerWidth-45;
     titleSize = 50;
     posTitleX = window.innerWidth/18;
     posTitleY = window.innerHeight/20;
@@ -476,7 +382,7 @@ common/sounds/bark.mp3")
     posBurbuja_dosY = window.innerHeight/3;
     scaleBurbuja = 0.13;
     sizePalabras = 45;
-    widthPalabras = 250;
+    widthPalabras = 600;
     posPalabra_unoX = window.innerWidth/4.85;
     posPalabra_unoY = window.innerHeight/2;
     posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/4.9;
@@ -501,8 +407,11 @@ common/sounds/bark.mp3")
     scaleBrujita = 0.9;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.14;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
+    posButtonRestY = window.innerHeight/20;
   }else if (window.innerWidth > 1400){
-    titleWith = window.innerWidth-100;
+    titleWidth = window.innerWidth-100;
     titleSize = 60;
     posTitleX = window.innerWidth/18;
     posTitleY = window.innerHeight/20;
@@ -511,11 +420,11 @@ common/sounds/bark.mp3")
     posBurbuja_dosX = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/4;
     posBurbuja_dosY = window.innerHeight/3;
     scaleBurbuja = 0.2;
-    sizePalabras = 45;
-    widthPalabras = 250;
-    posPalabra_unoX = window.innerWidth/4.85;
+    sizePalabras = 50;
+    widthPalabras = 700;
+    posPalabra_unoX = window.innerWidth/5;
     posPalabra_unoY = window.innerHeight/2;
-    posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/4.7;
+    posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/5;
     posPalabra_dosY = window.innerHeight/2;
     scaleCaldero = 0.55;
     posCalderoX = window.innerWidth/2.6;
@@ -537,6 +446,9 @@ common/sounds/bark.mp3")
     scaleBrujita = 1.2;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.25;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5;
+    posButtonRestY = window.innerHeight/20;
   }
 
 
@@ -606,15 +518,53 @@ common/sounds/bark.mp3")
     }
 
   }
+  
+
+  var array = <?php echo json_encode($_smarty_tpl->tpl_vars['array']->value);?>
+;
+  var arrayPalCorr = <?php echo json_encode($_smarty_tpl->tpl_vars['arrPalabrasCorrectas']->value);?>
+;
+  var arrayPalFalsas = <?php echo json_encode($_smarty_tpl->tpl_vars['arrPalabrasFalsas']->value);?>
+;
+  var cont = 1;
 
 
-  scene("level-<?php echo $_smarty_tpl->tpl_vars['array']->value[0];?>
-", () => {
+  var level1 = array[0];
+  var level2 = array[1];
+  var level3 = array[2];
+  var level4 = array[3];
+  var level5 = array[4];
+  var level6 = array[5];
+  var level7 = array[6];
+  var level8 = array[7];
+  var level9 = array[8];
+  var level10 = array[9];
+  var palabraCorrecta1 = arrayPalCorr[level1];
+  var palabraCorrecta2 = arrayPalCorr[level2];
+  var palabraCorrecta3 = arrayPalCorr[level3];
+  var palabraCorrecta4 = arrayPalCorr[level4];
+  var palabraCorrecta5 = arrayPalCorr[level5];
+  var palabraCorrecta6 = arrayPalCorr[level6];
+  var palabraCorrecta7 = arrayPalCorr[level7];
+  var palabraCorrecta8 = arrayPalCorr[level8];
+  var palabraCorrecta9 = arrayPalCorr[level9];
+  var palabraCorrecta10 = arrayPalCorr[level10];
+  var palabraFalsa1 = arrayPalFalsas[level1];
+  var palabraFalsa2 = arrayPalFalsas[level2];
+  var palabraFalsa3 = arrayPalFalsas[level3];
+  var palabraFalsa4 = arrayPalFalsas[level4];
+  var palabraFalsa5 = arrayPalFalsas[level5];
+  var palabraFalsa6 = arrayPalFalsas[level6];
+  var palabraFalsa7 = arrayPalFalsas[level7];
+  var palabraFalsa8 = arrayPalFalsas[level8];
+  var palabraFalsa9 = arrayPalFalsas[level9];
+  var palabraFalsa10 = arrayPalFalsas[level10];
 
+  scene(1, () => {
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
-        width: titleWith,
+        width: titleWidth,
       }),
       pos(posTitleX, posTitleY),
     ])
@@ -636,8 +586,7 @@ common/sounds/bark.mp3")
       ]);
 
       add([
-        text("<?php echo $_smarty_tpl->tpl_vars['arrPalabrasCorrectas']->value[$_smarty_tpl->tpl_vars['array']->value[0]];?>
-", {
+        text(palabraCorrecta1, {
           size: sizePalabras,
           width: widthPalabras,
         }),
@@ -657,8 +606,7 @@ common/sounds/bark.mp3")
       ]);
 
       add([
-        text("<?php echo $_smarty_tpl->tpl_vars['arrPalabrasFalsas']->value[$_smarty_tpl->tpl_vars['array']->value[0]];?>
-", {
+        text(palabraFalsa1, {
           size: sizePalabras,
           width: widthPalabras,
         }),
@@ -674,11 +622,11 @@ common/sounds/bark.mp3")
       ]);
 
       correct.onCollide("caldero", (caldero) => {
-        go("correct1")
+        go("correct")
       });
 
       incorrect.onCollide("caldero", (caldero) => {
-        go("incorrect1")
+        go("incorrect")
       });
     } else {
       // add character to screen, from a list of components
@@ -695,8 +643,7 @@ common/sounds/bark.mp3")
       ]);
 
       add([
-        text("<?php echo $_smarty_tpl->tpl_vars['arrPalabrasFalsas']->value[$_smarty_tpl->tpl_vars['array']->value[0]];?>
-", {
+        text(palabraFalsa1, {
           size: sizePalabras,
           width: widthPalabras,
         }),
@@ -715,8 +662,7 @@ common/sounds/bark.mp3")
       ]);
 
       add([
-        text("<?php echo $_smarty_tpl->tpl_vars['arrPalabrasCorrectas']->value[$_smarty_tpl->tpl_vars['array']->value[0]];?>
-", {
+        text(palabraCorrecta1, {
           size: sizePalabras,
           width: widthPalabras,
         }),
@@ -733,22 +679,13 @@ common/sounds/bark.mp3")
       ]);
 
       correct.onCollide("caldero", (caldero) => {
-        go("correct1")
+        go("correct")
       });
 
       incorrect.onCollide("caldero", (caldero) => {
-        go("incorrect1")
+        go("incorrect")
       });
     }
-
-
-    //add([
-    //  'buttonnext',
-    //  sprite("buttonnext"),
-    //  area(),
-    //  pos(900, 350),
-    //  scale(0.15)
-    //]);
 
     onClick("correct", (obj) => {
 
@@ -771,7 +708,1342 @@ common/sounds/bark.mp3")
     onUpdate(() => cursor("default"))
   });
 
-  scene("correct1", () => {
+
+  scene(2, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(3, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(4, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(5, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(6, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(7, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(8, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(9, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+  scene(10, () => {
+    add([
+      text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    let aux = random(0, 1);
+
+    if (aux == 1) {
+      // add character to screen, from a list of components
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraCorrecta10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    } else {
+      // add character to screen, from a list of components
+      const incorrect = add([
+        sprite("burbuja"),
+        area(),
+        'incorrect',
+        pos(posBurbuja_unoX, posBurbuja_unoY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+
+      ]);
+
+      add([
+        text(palabraFalsa10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_unoX, posPalabra_unoY),
+      ])
+
+      const correct = add([
+        sprite("burbuja"),
+        area(),
+        'correct',
+        pos(posBurbuja_dosX, posBurbuja_dosY),
+        origin("center"), // has a collider
+        scale(scaleBurbuja),
+        solid(),
+        drag()
+      ]);
+
+      add([
+        text(palabraCorrecta10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(posPalabra_dosX, posPalabra_dosY),
+      ])
+
+
+      const caldero = add([
+        sprite("caldero"),
+        area(),
+        pos(posCalderoX, posCalderoY),
+        "caldero",
+        scale(scaleCaldero),
+      ]);
+
+      correct.onCollide("caldero", (caldero) => {
+        go("correct")
+      });
+
+      incorrect.onCollide("caldero", (caldero) => {
+        go("incorrect")
+      });
+    }
+
+    onClick("correct", (obj) => {
+
+      if (resetAudio == 1) {
+        play("notification")
+      }
+    });
+
+    onClick("incorrect", (obj) => {
+      if (resetAudio == 1) {
+        play("bark")
+      }
+    });
+
+
+    onMouseRelease(() => {
+      curDraggin = null
+    })
+    // reset cursor to default at frame start for easier cursor management
+    onUpdate(() => cursor("default"))
+  });
+
+
+
+  scene("correct", () => {
     add([
       text("!CORRECTO!", {
         size: sizeAcierto,
@@ -788,15 +2060,16 @@ common/sounds/bark.mp3")
         scale(scaleBrujita),
         solid()
       ]);
-
-    add([
-      'buttonnext',
-      sprite("buttonnext"),
-      area(),
-      pos(posButtonNextX, posButtonNextY),
-      scale(scaleButtonNext)
-    ]);
-
+    if(cont != 10){
+      add([
+        'buttonnext',
+        sprite("buttonnext"),
+        area(),
+        pos(posButtonNextX, posButtonNextY),
+        scale(scaleButtonNext)
+      ]);
+    }
+   
     add([
       'buttonprev',
       sprite("buttonprev"),
@@ -805,17 +2078,32 @@ common/sounds/bark.mp3")
       scale(scaleButtonPrev)
     ]);
 
-    onClick("buttonnext", () => {
-      go("level2");
-    });
+    add([
+      'buttonToInit',
+      sprite("restart"),
+      area(),
+      pos(posButtonRestX, posButtonRestY),
+      scale(scaleButtonRest)
+    ]);
 
+    onClick("buttonnext", () => {
+      cont++
+      console.log(cont)
+      go(cont);
+    });
+    
     onClick("buttonprev", () => {
-      go("level-1");
+      go(cont);
+    });
+   
+    onClick("buttonToInit", () => {
+      cont = 1;
+      go(cont);
     });
   });
 
 
-  scene("incorrect1", () => {
+  scene("incorrect", () => {
     add([
       text("!HAS FALLADO!", {
         size: sizeFallo,
@@ -832,15 +2120,16 @@ common/sounds/bark.mp3")
         scale(scaleBrujita),
         solid()
       ]);
-
-    add([
-      'buttonnext',
-      sprite("buttonnext"),
-      area(),
-      pos(posButtonNextX, posButtonNextY),
-      scale(scaleButtonNext)
-    ]);
-
+    if(cont != 10){
+      add([
+        'buttonnext',
+        sprite("buttonnext"),
+        area(),
+        pos(posButtonNextX, posButtonNextY),
+        scale(scaleButtonNext)
+      ]);
+    }
+    
     add([
       'buttonprev',
       sprite("buttonprev"),
@@ -849,17 +2138,29 @@ common/sounds/bark.mp3")
       scale(scaleButtonPrev)
     ]);
 
+    add([
+      'buttonToInit',
+      sprite("restart"),
+      area(),
+      pos(posButtonRestX, posButtonRestY),
+      scale(scaleButtonRest)
+    ]);
+
     onClick("buttonnext", () => {
-      go("level2");
+      cont++;
+      console.log(cont)
+      go(cont);
     });
 
     onClick("buttonprev", () => {
-      go("level-1");
+      go(cont);
+    });
+    onClick("buttonToInit", () => {
+      cont = 1;
+      go(cont);
     });
   });
-
-  go("level-<?php echo $_smarty_tpl->tpl_vars['array']->value[0];?>
-");
+    go(1);
 <?php echo '</script'; ?>
 ><?php }
 }

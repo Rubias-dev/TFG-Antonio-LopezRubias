@@ -34,6 +34,7 @@ $routes->setAutoRoute(true);
 $routes->get('/', 'Home::index');
 $routes->get('/juegouno', 'Juegouno::index');
 $routes->get('/juegodos', 'Juegodos::index');
+$routes->get('/juegotres', 'Juegotres::index');
 
 /*
  * --------------------------------------------------------------------

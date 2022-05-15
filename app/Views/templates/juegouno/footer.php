@@ -6,3337 +6,2065 @@
 
 
 <script type="module">
-
-    // Array aleatorio
-    // var numbers = []; // this array will store the available numbers..
-    // var array = []; // randomized array 
-    // window.onload= generateArray();
-    // function generateArray()
-    // {
-    //     // populate the available numbers however you need to..
-    //     for(var i=1; i<33; i++)
-    //     {
-    //         numbers.push(i);
-    //     }
-    // 
-    //     fill();
-    // }
-    // function fill(){
-    //   for(var t=0 ; t<32 ; t++){
-    //     var rand = Math.floor(Math.random()*numbers.length); // select an index randomly based on the number of remaining available numbers..
-    //     var num = numbers[rand];
-    //     numbers.splice(rand,1); // remove the number we selected so it can't be selected next time..
-    //     array[t] = num;
-    //   }
-    //   console.log(array);
-    // }
+  // Array aleatorio
+  // var numbers = []; // this array will store the available numbers..
+  // var array = []; // randomized array 
+  // window.onload= generateArray();
+  // function generateArray()
+  // {
+  //     // populate the available numbers however you need to..
+  //     for(var i=1; i<33; i++)
+  //     {
+  //         numbers.push(i);
+  //     }
+  // 
+  //     fill();
+  // }
+  // function fill(){
+  //   for(var t=0 ; t<32 ; t++){
+  //     var rand = Math.floor(Math.random()*numbers.length); // select an index randomly based on the number of remaining available numbers..
+  //     var num = numbers[rand];
+  //     numbers.splice(rand,1); // remove the number we selected so it can't be selected next time..
+  //     array[t] = num;
+  //   }
+  //   console.log(array);
+  // }
 
   // import kaboom lib
   import kaboom from "https://unpkg.com/kaboom/dist/kaboom.mjs";
-// start the game
-kaboom({
-  background: [355, 355, 355]
-})
+  // start the game
+  kaboom({
+    background: [355, 355, 355]
+  })
 
-// load a default sprite
-loadBean()
-loadSprite("aro", "{$spriteurl}juegouno/aro.png")
-loadSprite("bata", "{$spriteurl}juegouno/bata.png")
-loadSprite("boca", "{$spriteurl}juegouno/boca.png")
-loadSprite("bocadillo", "{$spriteurl}juegouno/bocadillo.png")
-loadSprite("bote", "{$spriteurl}juegouno/bote.png")
-loadSprite("botella", "{$spriteurl}juegouno/botella.png")
-loadSprite("callar", "{$spriteurl}juegouno/callar.png")
-loadSprite("cama", "{$spriteurl}juegouno/cama.png")
-loadSprite("camara", "{$spriteurl}juegouno/camara.png")
-loadSprite("camilla", "{$spriteurl}juegouno/camilla.png")
-loadSprite("camisa", "{$spriteurl}juegouno/camisa.png")
-loadSprite("candado", "{$spriteurl}juegouno/candado.png")
-loadSprite("cara", "{$spriteurl}juegouno/cara.png")
-loadSprite("caracol", "{$spriteurl}juegouno/caracol.png")
-loadSprite("caro", "{$spriteurl}juegouno/caro.png")
-loadSprite("carpeta", "{$spriteurl}juegouno/carpeta.png")
-loadSprite("carta", "{$spriteurl}juegouno/carta.png")
-loadSprite("casa", "{$spriteurl}juegouno/casa.png")
-loadSprite("cola", "{$spriteurl}juegouno/cola.png")
-loadSprite("comer", "{$spriteurl}juegouno/comer.png")
-loadSprite("cometa", "{$spriteurl}juegouno/cometa.png")
-loadSprite("corbata", "{$spriteurl}juegouno/corbata.png")
-loadSprite("dado", "{$spriteurl}juegouno/dado.png")
-loadSprite("foca", "{$spriteurl}juegouno/foca.png")
-loadSprite("galleta", "{$spriteurl}juegouno/galleta.png")
-loadSprite("gato", "{$spriteurl}juegouno/gato.png")
-loadSprite("kimono", "{$spriteurl}juegouno/kimono.png")
-loadSprite("lago", "{$spriteurl}juegouno/lago.png")
-loadSprite("leche", "{$spriteurl}juegouno/leche.png")
-loadSprite("libro", "{$spriteurl}juegouno/libro.png")
-loadSprite("luna", "{$spriteurl}juegouno/luna.png")
-loadSprite("mapa", "{$spriteurl}juegouno/mapa.png")
-loadSprite("mapache", "{$spriteurl}juegouno/mapache.png")
-loadSprite("medusa", "{$spriteurl}juegouno/medusa.png")
-loadSprite("mesa", "{$spriteurl}juegouno/mesa.png")
-loadSprite("mesilla", "{$spriteurl}juegouno/mesilla.png")
-loadSprite("misa", "{$spriteurl}juegouno/misa.png")
-loadSprite("molino", "{$spriteurl}juegouno/molino.png")
-loadSprite("mono", "{$spriteurl}juegouno/mono.png")
-loadSprite("oca", "{$spriteurl}juegouno/oca.png")
-loadSprite("ola", "{$spriteurl}juegouno/ola.png")
-loadSprite("palo", "{$spriteurl}juegouno/palo.png")
-loadSprite("paloma", "{$spriteurl}juegouno/paloma.png")
-loadSprite("pantalon", "{$spriteurl}juegouno/pantalon.png")
-loadSprite("pato", "{$spriteurl}juegouno/pato.png")
-loadSprite("pecera", "{$spriteurl}juegouno/pecera.png")
-loadSprite("pelo", "{$spriteurl}juegouno/pelo.png")
-loadSprite("pelota", "{$spriteurl}juegouno/pelota.png")
-loadSprite("pera", "{$spriteurl}juegouno/pera.png")
-loadSprite("pie", "{$spriteurl}juegouno/pie.png")
-loadSprite("piedra", "{$spriteurl}juegouno/piedra.png")
-loadSprite("pino", "{$spriteurl}juegouno/pino.png")
-loadSprite("pinocho", "{$spriteurl}juegouno/pinocho.png")
-loadSprite("pirata", "{$spriteurl}juegouno/pirata.png")
-loadSprite("plata", "{$spriteurl}juegouno/plata.png")
-loadSprite("platano", "{$spriteurl}juegouno/platano.png")
-loadSprite("rata", "{$spriteurl}juegouno/rata.png")
-loadSprite("silla", "{$spriteurl}juegouno/silla.png")
-loadSprite("talon", "{$spriteurl}juegouno/talon.png")
-loadSprite("vela", "{$spriteurl}juegouno/vela.png")
-loadSprite("zapato", "{$spriteurl}juegouno/zapato.png")
-loadSprite("buttonnext", "{$spriteurl}common/buttonnext.png")
-loadSprite("buttonprev", "{$spriteurl}common/buttonprev.png")
-loadSound("aplausos", "{$spriteurl}common/sounds/aplausos.mp3")
+  // load a default sprite
+  loadBean()
+  loadSprite("aro", "{$spriteurl}juegouno/aro.png")
+  loadSprite("bata", "{$spriteurl}juegouno/bata.png")
+  loadSprite("boca", "{$spriteurl}juegouno/boca.png")
+  loadSprite("bocadillo", "{$spriteurl}juegouno/bocadillo.png")
+  loadSprite("bote", "{$spriteurl}juegouno/bote.png")
+  loadSprite("botella", "{$spriteurl}juegouno/botella.png")
+  loadSprite("callar", "{$spriteurl}juegouno/callar.png")
+  loadSprite("cama", "{$spriteurl}juegouno/cama.png")
+  loadSprite("camara", "{$spriteurl}juegouno/camara.png")
+  loadSprite("camilla", "{$spriteurl}juegouno/camilla.png")
+  loadSprite("camisa", "{$spriteurl}juegouno/camisa.png")
+  loadSprite("candado", "{$spriteurl}juegouno/candado.png")
+  loadSprite("cara", "{$spriteurl}juegouno/cara.png")
+  loadSprite("caracol", "{$spriteurl}juegouno/caracol.png")
+  loadSprite("caro", "{$spriteurl}juegouno/caro.png")
+  loadSprite("carpeta", "{$spriteurl}juegouno/carpeta.png")
+  loadSprite("carta", "{$spriteurl}juegouno/carta.png")
+  loadSprite("casa", "{$spriteurl}juegouno/casa.png")
+  loadSprite("cola", "{$spriteurl}juegouno/cola.png")
+  loadSprite("comer", "{$spriteurl}juegouno/comer.png")
+  loadSprite("cometa", "{$spriteurl}juegouno/cometa.png")
+  loadSprite("corbata", "{$spriteurl}juegouno/corbata.png")
+  loadSprite("dado", "{$spriteurl}juegouno/dado.png")
+  loadSprite("foca", "{$spriteurl}juegouno/foca.png")
+  loadSprite("galleta", "{$spriteurl}juegouno/galleta.png")
+  loadSprite("gato", "{$spriteurl}juegouno/gato.png")
+  loadSprite("kimono", "{$spriteurl}juegouno/kimono.png")
+  loadSprite("lago", "{$spriteurl}juegouno/lago.png")
+  loadSprite("leche", "{$spriteurl}juegouno/leche.png")
+  loadSprite("libro", "{$spriteurl}juegouno/libro.png")
+  loadSprite("luna", "{$spriteurl}juegouno/luna.png")
+  loadSprite("mapa", "{$spriteurl}juegouno/mapa.png")
+  loadSprite("mapache", "{$spriteurl}juegouno/mapache.png")
+  loadSprite("medusa", "{$spriteurl}juegouno/medusa.png")
+  loadSprite("mesa", "{$spriteurl}juegouno/mesa.png")
+  loadSprite("mesilla", "{$spriteurl}juegouno/mesilla.png")
+  loadSprite("misa", "{$spriteurl}juegouno/misa.png")
+  loadSprite("molino", "{$spriteurl}juegouno/molino.png")
+  loadSprite("mono", "{$spriteurl}juegouno/mono.png")
+  loadSprite("oca", "{$spriteurl}juegouno/oca.png")
+  loadSprite("ola", "{$spriteurl}juegouno/ola.png")
+  loadSprite("palo", "{$spriteurl}juegouno/palo.png")
+  loadSprite("paloma", "{$spriteurl}juegouno/paloma.png")
+  loadSprite("pantalon", "{$spriteurl}juegouno/pantalon.png")
+  loadSprite("pato", "{$spriteurl}juegouno/pato.png")
+  loadSprite("pecera", "{$spriteurl}juegouno/pecera.png")
+  loadSprite("pelo", "{$spriteurl}juegouno/pelo.png")
+  loadSprite("pelota", "{$spriteurl}juegouno/pelota.png")
+  loadSprite("pera", "{$spriteurl}juegouno/pera.png")
+  loadSprite("pie", "{$spriteurl}juegouno/pie.png")
+  loadSprite("piedra", "{$spriteurl}juegouno/piedra.png")
+  loadSprite("pino", "{$spriteurl}juegouno/pino.png")
+  loadSprite("pinocho", "{$spriteurl}juegouno/pinocho.png")
+  loadSprite("pirata", "{$spriteurl}juegouno/pirata.png")
+  loadSprite("plata", "{$spriteurl}juegouno/plata.png")
+  loadSprite("platano", "{$spriteurl}juegouno/platano.png")
+  loadSprite("rata", "{$spriteurl}juegouno/rata.png")
+  loadSprite("silla", "{$spriteurl}juegouno/silla.png")
+  loadSprite("talon", "{$spriteurl}juegouno/talon.png")
+  loadSprite("vela", "{$spriteurl}juegouno/vela.png")
+  loadSprite("zapato", "{$spriteurl}juegouno/zapato.png")
+  loadSprite("brujita", "{$spriteurl}juegouno/brujita.png")
+  loadSprite("buttonnext", "{$spriteurl}common/buttonnext.png")
+  loadSprite("buttonprev", "{$spriteurl}common/buttonprev.png")
+  loadSprite("restart", "{$spriteurl}common/restart.png")
+  loadSound("aplausos", "{$spriteurl}common/sounds/aplausos.mp3")
 
 
 
-//Escenas de niveles
+  //Responsive
 
-scene("level1", () => {
+  var titleWidth = null;
+  var titleSize = null;
+  var posTitleX = null;
+  var posTitleY = null;
+  var posImgX = null;
+  var posImgY = null;
+  var imgScale = null;
+  var sizePalabras = null;
+  var widthPalabras = null;
+  var palabra1X = null;
+  var palabra1Y = null;
+  var palabra2X = null;
+  var palabra2Y = null;
+  var palabra3X = null;
+  var palabra3Y = null;
+  var posTextAciertoX = null;
+  var posTextAciertoY = null;
+  var posTextFalloX = null;
+  var posTextFalloY = null;
+  var scaleButtonNext = null;
+  var posButtonNextX = null;
+  var posButtonNextY = null;
+  var scaleButtonPrev = null;
+  var posButtonPrevX = null;
+  var posButtonPrevY = null;
+  var scaleButtonNextGame= null;
+  var buttonNextGameX = null;
+  var buttonNextGameY = null;
+  var scaleButtonPrevGame= null;
+  var buttonPrevGameX = null;
+  var buttonPrevGameY = null;
+  var scaleButtonRest = null;
+  var posButtonRestX= null;
+  var posButtonRestY = null;
+  var sizeAcierto = null;
+  var widthAcierto = null;
+  var sizeFallo = null;
+  var widthFallo = null;
+  var posBrujitaX = null;
+  var posBrujitaY = null;
+  var scaleBrujita = null;
 
-  add([
-    text("Si a PELOTA le quitamos TA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
+
+
+  if (window.innerWidth <= 375){
+    //mobile
+    titleWidth = window.innerWidth;
+    titleSize = 25;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.4;
+    sizePalabras = 25;
+    widthPalabras = 300;
+    palabra1X = window.innerWidth/2.5;
+    palabra1Y = window.innerHeight/1.5;
+    palabra2X = window.innerWidth/2.5;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/2.5;
+    palabra3Y = window.innerHeight/1.15;
+    sizeAcierto = 40;
+    widthAcierto = 319;
+    posTextAciertoX = window.innerWidth/9;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.13;
+    scaleButtonPrev = 0.13;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/3.1;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.5;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.07;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+
+  }else if (window.innerWidth > 375 && window.innerWidth <= 463){
+    titleWidth = window.innerWidth;
+    titleSize = 25;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.4;
+    sizePalabras = 25;
+    widthPalabras = 300;
+    palabra1X = window.innerWidth/2.5;
+    palabra1Y = window.innerHeight/1.5;
+    palabra2X = window.innerWidth/2.5;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/2.5;
+    palabra3Y = window.innerHeight/1.15;
+    sizeAcierto = 50;
+    widthAcierto = 400;
+    posTextAciertoX = window.innerWidth/8;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.15;
+    scaleButtonPrev = 0.15;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/3;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.6;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.07;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+  }else if (window.innerWidth > 463 && window.innerWidth <= 576){
+    titleWidth = window.innerWidth;
+    titleSize = 35;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.6;
+    sizePalabras = 35;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/2.5;
+    palabra1Y = window.innerHeight/1.5;
+    palabra2X = window.innerWidth/2.5;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/2.5;
+    palabra3Y = window.innerHeight/1.15;
+    sizeAcierto = 55;
+    widthAcierto = 500;
+    posTextAciertoX = window.innerWidth/6.5;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.9;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.7;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.07;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+  }else if (window.innerWidth > 576 && window.innerWidth <= 767){
+    titleWidth = window.innerWidth;
+    titleSize = 45;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.6;
+    sizePalabras = 45;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/2.35;
+    palabra1Y = window.innerHeight/1.5;
+    palabra2X = window.innerWidth/2.35;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/2.35;
+    palabra3Y = window.innerHeight/1.15;
+    sizeAcierto = 70;
+    widthAcierto = 600;
+    posTextAciertoX = window.innerWidth/6;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.2;
+    scaleButtonPrev = 0.2;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.8;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.9;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+  }else if (window.innerWidth > 767 && window.innerWidth <= 992){
+    //tablet
+    titleWidth = window.innerWidth;
+    titleSize = 45;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.2;
+    imgScale = 0.6;
+    sizePalabras = 45;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/4.5;
+    palabra1Y = window.innerHeight/1.3;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra3Y = window.innerHeight/1.3;
+    sizeAcierto = 70;
+    widthAcierto = 700;
+    posTextAciertoX = window.innerWidth/4;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.5;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/4.7;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.17;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.17;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 0.7;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+  }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
+    titleWidth = window.innerWidth;
+    titleSize = 50;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.2;
+    imgScale = 0.65;
+    sizePalabras = 50;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/4.5;
+    palabra1Y = window.innerHeight/1.3;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra3Y = window.innerHeight/1.3;
+    sizeAcierto = 75;
+    widthAcierto = 700;
+    posTextAciertoX = window.innerWidth/3.6;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.3;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.17;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.17;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 0.8;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+  }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
+    titleWidth = window.innerWidth;
+    titleSize = 50;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2.1;
+    posImgY = window.innerHeight/2.2;
+    imgScale = 0.65;
+    sizePalabras = 50;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/4.5;
+    palabra1Y = window.innerHeight/1.3;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra3Y = window.innerHeight/1.3;
+    sizeAcierto = 75;
+    widthAcierto = 800;
+    posTextAciertoX = window.innerWidth/3.2;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.3;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.17;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.17;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 0.8;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+  }else if (window.innerWidth > 1400){
+    //desktop
+    titleWidth = window.innerWidth;
+    titleSize = 70;
+    posTitleX = window.innerWidth/10;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2.1;
+    posImgY = window.innerHeight/2.2;
+    imgScale = 0.9;
+    sizePalabras = 70;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/4.5;
+    palabra1Y = window.innerHeight/1.3;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra2Y = window.innerHeight/1.3;
+    palabra3X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra3Y = window.innerHeight/1.3;
+    sizeAcierto = 80;
+    widthAcierto = 1200;
+    posTextAciertoX = window.innerWidth/2.8;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.25;
+    scaleButtonPrev = 0.25;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.2;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.25;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.25;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 1;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.15;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
     
-  // add character to screen, from a list of components
-  const img = add([
-      sprite("pelota"),
+  }
+
+
+
+  //Funcion para numeros aleatorios
+  function random(min, max) {
+    return Math.floor((Math.random() * (max - min + 1)) + min);
+  }
+
+  //Escenas de niveles
+
+  var array = {$array|json_encode};
+  var arraySprites = {$sprites|json_encode};
+  var arrayPhrase = {$phrase|json_encode};
+  var arrayPalCorr = {$arrPalabrasCorrectas|json_encode};
+  var arrayPalFalsas1 = {$arrPalabrasFalsas1|json_encode};
+  var arrayPalFalsas2 = {$arrPalabrasFalsas2|json_encode};
+
+  var cont = 1;
+
+
+  var level1 = array[0];
+  var level2 = array[1];
+  var level3 = array[2];
+  var level4 = array[3];
+  var level5 = array[4];
+  var level6 = array[5];
+  var level7 = array[6];
+  var level8 = array[7];
+  var level9 = array[8];
+  var level10 = array[9];
+  var sprite1 = arraySprites[level1];
+  var sprite2 = arraySprites[level2];
+  var sprite3 = arraySprites[level3];
+  var sprite4 = arraySprites[level4];
+  var sprite5 = arraySprites[level5];
+  var sprite6 = arraySprites[level6];
+  var sprite7 = arraySprites[level7];
+  var sprite8 = arraySprites[level8];
+  var sprite9 = arraySprites[level9];
+  var sprite10 = arraySprites[level10];
+  var textoInicial1 = arrayPhrase[level1];
+  var textoInicial2 = arrayPhrase[level2];
+  var textoInicial3 = arrayPhrase[level3];
+  var textoInicial4 = arrayPhrase[level4];
+  var textoInicial5 = arrayPhrase[level5];
+  var textoInicial6 = arrayPhrase[level6];
+  var textoInicial7 = arrayPhrase[level7];
+  var textoInicial8 = arrayPhrase[level8];
+  var textoInicial9 = arrayPhrase[level9];
+  var textoInicial10 = arrayPhrase[level10];
+  var palabraCorrecta1 = arrayPalCorr[level1];
+  var palabraCorrecta2 = arrayPalCorr[level2];
+  var palabraCorrecta3 = arrayPalCorr[level3];
+  var palabraCorrecta4 = arrayPalCorr[level4];
+  var palabraCorrecta5 = arrayPalCorr[level5];
+  var palabraCorrecta6 = arrayPalCorr[level6];
+  var palabraCorrecta7 = arrayPalCorr[level7];
+  var palabraCorrecta8 = arrayPalCorr[level8];
+  var palabraCorrecta9 = arrayPalCorr[level9];
+  var palabraCorrecta10 = arrayPalCorr[level10];
+  var palabraFalsa1_1 = arrayPalFalsas1[level1];
+  var palabraFalsa2_1 = arrayPalFalsas1[level2];
+  var palabraFalsa3_1 = arrayPalFalsas1[level3];
+  var palabraFalsa4_1 = arrayPalFalsas1[level4];
+  var palabraFalsa5_1 = arrayPalFalsas1[level5];
+  var palabraFalsa6_1 = arrayPalFalsas1[level6];
+  var palabraFalsa7_1 = arrayPalFalsas1[level7];
+  var palabraFalsa8_1 = arrayPalFalsas1[level8];
+  var palabraFalsa9_1 = arrayPalFalsas1[level9];
+  var palabraFalsa10_1 = arrayPalFalsas1[level10];
+  var palabraFalsa1_2 = arrayPalFalsas2[level1];
+  var palabraFalsa2_2 = arrayPalFalsas2[level2];
+  var palabraFalsa3_2 = arrayPalFalsas2[level3];
+  var palabraFalsa4_2 = arrayPalFalsas2[level4];
+  var palabraFalsa5_2 = arrayPalFalsas2[level5];
+  var palabraFalsa6_2 = arrayPalFalsas2[level6];
+  var palabraFalsa7_2 = arrayPalFalsas2[level7];
+  var palabraFalsa8_2 = arrayPalFalsas2[level8];
+  var palabraFalsa9_2 = arrayPalFalsas2[level9];
+  var palabraFalsa10_2 = arrayPalFalsas2[level10];
+
+  scene(1, () => {
+
+    add([
+      text(textoInicial1, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite1),
       area(),
       //sprite("bean"),  // renders as a sprite
-      pos(512, 384),
-      origin("center"),        // has a collider
-      scale(0.8),
-  ]);
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-   add([
-    scale(0.55),
-    'correct',
-    text("Pelo"),
-    area(),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Palo"),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa1_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-   add([
-    scale(0.55),
-    text("Tela"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa1_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct1")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa1_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa1_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa1_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa1_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(2, () => {
 
-  onClick("buttonnext", () => {
-    go("level2");
-  });
+    add([
+      text(textoInicial2, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
- 
-});
-
-scene("level2", () => {
-
-  add([
-    text("Si a FOCA le quitamos F queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("foca"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite2),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    text("Ata"),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Oca"),
-    area(),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa2_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Oco"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa2_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct2")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa2_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa2_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa2_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa2_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+  scene(3, () => {
 
-  onClick("buttonnext", () => {
-    go("level3");
-  });
+    add([
+      text(textoInicial3, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonprev", () => {
-    go("level1");
-  });
-
-});
-
-scene("level3", () => {
-
-  add([
-    text("Si a GALLETA le quitamos LLE queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("galleta"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite3),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Gata"),
-    area(),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Gota"),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa3_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Taga"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa3_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct3")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa3_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa3_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa3_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa3_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(4, () => {
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+    add([
+      text(textoInicial4, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonnext", () => {
-    go("level4");
-  });
-
-  onClick("buttonprev", () => {
-    go("level2");
-  });
-
-});
-
-
-scene("level4", () => {
-
-  add([
-    text("Si a CAMARA le quitamos RA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("camara"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite4),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    text("Maca"),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Coma"),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa4_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Cama"),
-    area(),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa4_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct4")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa4_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa4_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa4_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa4_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(5, () => {
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+    add([
+      text(textoInicial5, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonnext", () => {
-    go("level5");
-  });
-
-  onClick("buttonprev", () => {
-    go("level3");
-  });
-
-});
-
-
-scene("level5", () => {
-
-  add([
-    text("Si a BOTELLA le quitamos LLA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("botella"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite5),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    text("Bate"),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    area(),
-    text("Bote"),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa5_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Bota"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa5_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct5")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa5_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa5_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa5_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa5_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(6, () => {
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+    add([
+      text(textoInicial6, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonnext", () => {
-    go("level6");
-  });
-
-  onClick("buttonprev", () => {
-    go("level4");
-  });
-
-});
-
-
-scene("level6", () => {
-
-  add([
-    text("Si a ZAPATO le quitamos ZA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("zapato"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite6),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Pato"),
-    area(),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Pata"),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa6_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Pota"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa6_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct6")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa6_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa6_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa6_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa6_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(7, () => {
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+    add([
+      text(textoInicial7, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonnext", () => {
-    go("level7");
-  });
-
-  onClick("buttonprev", () => {
-    go("level5");
-  });
-
-});
-
-
-scene("level7", () => {
-
-  add([
-    text("Si a PALOMA le quitamos MA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("paloma"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite7),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Palo"),
-    area(),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Pola"),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa7_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Pala"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa7_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct7")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa7_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa7_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa7_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa7_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(8, () => {
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+    add([
+      text(textoInicial8, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonnext", () => {
-    go("level8");
-  });
-
-  onClick("buttonprev", () => {
-    go("level6");
-  });
-
-});
-
-
-scene("level8", () => {
-
-  add([
-    text("Si a PINOCHO le quitamos CHO queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("pinocho"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite8),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    text("Nipo"),
-    pos(160, 680),
-  ]);
+    let aux = random(0, 2);
 
-  add([
-    scale(0.55),
-    text("Poni"),
-    pos(460, 680),
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Pino"),
-    pos(760, 680),
-    'correct',
-    area(),
-  ]);
+      add([
+        text(palabraFalsa8_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct8")
+      add([
+        text(palabraFalsa8_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 1) {
+      add([
+        text(palabraFalsa8_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa8_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa8_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa8_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(9, () => {
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+    add([
+      text(textoInicial9, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonnext", () => {
-    go("level9");
-  });
-
-  onClick("buttonprev", () => {
-    go("level7");
-  });
-
-});
-
-
-scene("level9", () => {
-
-  add([
-    text("Si a CAMILLA le quitamos MI queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("camilla"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite9),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Calla"),
-    area(),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Colla"),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa9_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Calle"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa9_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct9")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa9_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa9_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa9_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa9_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      cont++;
+      go(cont);
+    });
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  scene(10, () => {
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+    add([
+      text(textoInicial10, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      pos(posTitleX, posTitleY),
+    ])
 
-  onClick("buttonnext", () => {
-    go("level10");
-  });
-
-  onClick("buttonprev", () => {
-    go("level8");
-  });
-
-});
-
-
-scene("level10", () => {
-
-  add([
-    text("Si a CAMISA le quitamos MI queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("camisa"),
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite10),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
 
-  add([
-    scale(0.55),
-    text("Cosa"),
-    pos(160, 680),
+    let aux = random(0, 2);
 
-  ]);
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Casa"),
-    'correct',
-    area(),
-    pos(460, 680),
-  ]);
+      add([
+        text(palabraFalsa10_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
 
-  add([
-    scale(0.55),
-    text("Cesa"),
-    pos(760, 680),
-  ]);
+      add([
+        text(palabraFalsa10_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
 
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct10")
+    if (aux == 1) {
+      add([
+        text(palabraFalsa10_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        text(palabraFalsa10_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    if (aux == 2) {
+      add([
+        text(palabraFalsa10_2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa10_1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra3X, palabra3Y),
+      ]);
+    }
+
+    onClick("correct", () => {
+      play("aplausos"),
+        go("correct")
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonprevgame", () => {
+      cont--;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
+  //Escenas de acierto
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+  scene("correct", () => {
+    add([
+      text("!CORRECTO!", {
+        size: sizeAcierto,
+        width: widthAcierto,
+      }),
+      pos(posTextAciertoX, posTextAciertoY)
+    ]);
 
-  onClick("buttonnext", () => {
-    go("level11");
-  });
-
-  onClick("buttonprev", () => {
-    go("level9");
-  });
-
-});
-
-
-scene("level11", () => {
-
-  add([
-    text("Si a CARO le quitamos A queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("caro"),
+    const brujita = add([
+      sprite("brujita"),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+    if (cont != 10) {
+      add([
+        'buttonnext',
+        sprite("buttonnext"),
+        area(),
+        pos(posButtonNextX, posButtonNextY),
+        scale(scaleButtonNext)
+      ]);
+    }
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Aro"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Faro"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Oro"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct11")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level12");
-  });
-
-  onClick("buttonprev", () => {
-    go("level10");
-  });
-
-});
-
-
-scene("level12", () => {
-
-  add([
-    text("Si a PECERA le quitamos CE queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("pecera"),
+    add([
+      'buttonprev',
+      sprite("buttonprev"),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      pos(posButtonPrevX, posButtonPrevY),
+      scale(scaleButtonPrev)
+    ]);
 
-  add([
-    scale(0.55),
-    text("Peca"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Para"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Pera"),
-    'correct',
-    area(),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct12")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level13");
-  });
-
-  onClick("buttonprev", () => {
-    go("level11");
-  });
-
-});
-
-
-scene("level13", () => {
-
-  add([
-    text("Si a NOVELA le quitamos TA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("vela"),
+    add([
+      'buttonToInit',
+      sprite("restart"),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      pos(posButtonRestX, posButtonRestY),
+      scale(scaleButtonRest)
+    ]);
 
-  add([
-    scale(0.55),
-    'correct',
-    text("Vela"),
-    area(),
-    pos(160, 680),
+    onClick("buttonnext", () => {
+      cont++
+      console.log(cont)
+      go(cont);
+    });
 
-  ]);
+    onClick("buttonprev", () => {
+      go(cont);
+    });
 
-  add([
-    scale(0.55),
-    text("Vale"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Leva"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct13")
+    onClick("buttonToInit", () => {
+      cont = 1;
+      go(cont);
+    });
   });
 
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
 
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
+  scene("incorrect", () => {
+    add([
+      text("!HAS FALLADO!", {
+        size: sizeFallo,
+        width: widthFallo,
+      }),
+      pos(posTextFalloX, posTextFalloY)
+    ]);
 
-  onClick("buttonnext", () => {
-    go("level14");
-  });
-
-  onClick("buttonprev", () => {
-    go("level12");
-  });
-
-});
-
-
-scene("level14", () => {
-
-  add([
-    text("Si a CANDADO le quitamos CAN queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("candado"),
+    const brujita = add([
+      sprite("brujita"),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+    if (cont != 10) {
+      add([
+        'buttonnext',
+        sprite("buttonnext"),
+        area(),
+        pos(posButtonNextX, posButtonNextY),
+        scale(scaleButtonNext)
+      ]);
+    }
 
-  add([
-    scale(0.55),
-    text("Dedo"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Duda"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Dado"),
-    pos(760, 680),
-    'correct',
-    area(),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct14")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level15");
-  });
-
-  onClick("buttonprev", () => {
-    go("level13");
-  });
-
-});
-
-
-scene("level15", () => {
-
-  add([
-    text("Si a LAGUNA le quitamos AG queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("lago"),
+    add([
+      'buttonprev',
+      sprite("buttonprev"),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
+      pos(posButtonPrevX, posButtonPrevY),
+      scale(scaleButtonPrev)
+    ]);
 
-  add([
-    scale(0.55),
-    text("Lana"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Luna"),
-    'correct',
-    area(),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Nula"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct15")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level16");
-  });
-
-  onClick("buttonprev", () => {
-    go("level14");
-  });
-
-});
-
-
-scene("level16", () => {
-
-  add([
-    text("Si a KIMONO le quitamos KI queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("kimono"),
+    add([
+      'buttonToInit',
+      sprite("restart"),
       area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mano"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mono"),
-    'correct',
-    area(),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mona"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct16")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level17");
-  });
-
-  onClick("buttonprev", () => {
-    go("level15");
-  });
-
-});
-
-
-scene("level17", () => {
-
-  add([
-    text("Si a CARPETA le quitamos PE queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("carpeta"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    'correct',
-    text("Carta"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Corta"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Carto"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct17")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level18");
-  });
-
-  onClick("buttonprev", () => {
-    go("level16");
-  });
-
-});
-
-
-scene("level18", () => {
-
-  add([
-    text("Si a COLA le quitamos C queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("cola"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Olla"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Aro"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Ola"),
-    'correct',
-    area(),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct18")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level19");
-  });
-
-  onClick("buttonprev", () => {
-    go("level17");
-  });
-
-});
-
-
-scene("level19", () => {
-
-  add([
-    text("Si a MAPACHE le quitamos CHE queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("mapache"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    'correct',
-    text("Mapa"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mopa"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Palma"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct19")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level20");
-  });
-
-  onClick("buttonprev", () => {
-    go("level18");
-  });
-
-});
-
-
-scene("level20", () => {
-
-  add([
-    text("Si a PIRATA le quitamos PI queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("pirata"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Tara"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Rata"),
-    'correct',
-    area(),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Trata"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct20")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level21");
-  });
-
-  onClick("buttonprev", () => {
-    go("level19");
-  });
-
-});
-
-
-scene("level21", () => {
-
-  add([
-    text("Si a CORBATA le quitamos COR queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("corbata"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    'correct',
-    text("Bata"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Bate"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Bota"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct21")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level22");
-  });
-
-  onClick("buttonprev", () => {
-    go("level20");
-  });
-
-});
-
-
-scene("level22", () => {
-
-  add([
-    text("Si a PANTALON le quitamos PAN queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("pantalon"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Lona"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Lonta"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Talon"),
-    'correct',
-    area(),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct22")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level23");
-  });
-
-  onClick("buttonprev", () => {
-    go("level21");
-  });
-
-});
-
-
-scene("level23", () => {
-
-  add([
-    text("Si a MESILLA le quitamos ME queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("mesilla"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    'correct',
-    text("Silla"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Sello"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Salli"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct23")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level24");
-  });
-
-  onClick("buttonprev", () => {
-    go("level22");
-  });
-
-});
-
-
-scene("level24", () => {
-
-  add([
-    text("Si a CARACOL le quitamos COL queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("caracol"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    'correct',
-    text("Cara"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Caro"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Aro"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct24")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level25");
-  });
-
-  onClick("buttonprev", () => {
-    go("level23");
-  });
-
-});
-
-
-scene("level25", () => {
-
-  add([
-    text("Si a PIEDRA le quitamos DRA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("piedra"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Pia"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Pie"),
-    pos(460, 680),
-    'correct',
-    area(),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Pei"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct25")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level26");
-  });
-
-  onClick("buttonprev", () => {
-    go("level24");
-  });
-
-});
-
-
-scene("level26", () => {
-
-  add([
-    text("Si a PLATANO le quitamos NO queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("platano"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Plano"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Plata"),
-    'correct',
-    area(),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Plato"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct26")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level27");
-  });
-
-  onClick("buttonprev", () => {
-    go("level25");
-  });
-
-});
-
-
-scene("level27", () => {
-
-  add([
-    text("Si a CAMISA le quitamos CA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("camisa"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    'correct',
-    text("Misa"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mesa"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Masa"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct27")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level28");
-  });
-
-  onClick("buttonprev", () => {
-    go("level26");
-  });
-
-});
-
-
-scene("level28", () => {
-
-  add([
-    text("Si a MOLINO le quitamos LI queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("molino"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Moto"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mano"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mono"),
-    pos(760, 680),
-    'correct',
-    area(),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct28")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level29");
-  });
-
-  onClick("buttonprev", () => {
-    go("level27");
-  });
-
-});
-
-
-scene("level29", () => {
-
-  add([
-    text("Si a MEDUSA le quitamos DU queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("pelota"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    'correct',
-    text("Mesa"),
-    area(),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Masa"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Mosa"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct29")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level30");
-  });
-
-  onClick("buttonprev", () => {
-    go("level28");
-  });
-
-});
-
-
-scene("level30", () => {
-
-  add([
-    text("Si a COMETA le quitamos TA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("cometa"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Cama"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Come"),
-    'correct',
-    area(),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Coma"),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct30")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level31");
-  });
-
-  onClick("buttonprev", () => {
-    go("level29");
-  });
-
-});
-
-
-scene("level31", () => {
-
-  add([
-    text("Si a BOCATA le quitamos TA queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("bocadillo"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Cabo"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Bata"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Boca"),
-    'correct',
-    area(),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct31")
-  });
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level32");
-  });
-
-  onClick("buttonprev", () => {
-    go("level30");
-  });
-
-});
-
-
-scene("level32", () => {
-
-  add([
-    text("Si a LECHERO le quitamos RO queda..."),
-    pos(100,80),
-    scale(0.5)
-  ])
-    
-
-  const img = add([
-      sprite("leche"),
-      area(),
-      pos(512, 384),
-      origin("center"),
-      scale(0.8),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Locha"),
-    pos(160, 680),
-
-  ]);
-
-  add([
-    scale(0.55),
-    text("Lache"),
-    pos(460, 680),
-  ]);
-
-  add([
-    scale(0.55),
-    text("Leche"),
-    'correct',
-    area(),
-    pos(760, 680),
-  ]);
-
-  onClick("correct", () => {
-    play("aplausos"),
-    go("correct32")
-  });
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonprev", () => {
-    go("level31");
-  });
-
-});
-
-//Escenas de acierto
-
-scene("correct1", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level2");
-  });
-
-  onClick("buttonprev", () => {
-    go("level1");
-  });
-});
-
-
-scene("correct2", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level3");
-  });
-
-  onClick("buttonprev", () => {
-    go("level2");
-  });
-});
-
-
-scene("correct3", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level4");
-  });
-
-  onClick("buttonprev", () => {
-    go("level3");
-  });
-});
-
-
-scene("correct4", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level5");
-  });
-
-  onClick("buttonprev", () => {
-    go("level4");
-  });
-});
-
-
-scene("correct5", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level6");
-  });
-
-  onClick("buttonprev", () => {
-    go("level5");
-  });
-});
-
-
-scene("correct6", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level7");
-  });
-
-  onClick("buttonprev", () => {
-    go("level6");
-  });
-});
-
-
-scene("correct7", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level8");
-  });
-
-  onClick("buttonprev", () => {
-    go("level7");
-  });
-});
-
-
-scene("correct8", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level9");
-  });
-
-  onClick("buttonprev", () => {
-    go("level8");
-  });
-});
-
-
-scene("correct9", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level10");
-  });
-
-  onClick("buttonprev", () => {
-    go("level9");
-  });
-});
-
-
-scene("correct10", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level11");
-  });
-
-  onClick("buttonprev", () => {
-    go("level10");
-  });
-});
-
-
-scene("correct11", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level12");
-  });
-
-  onClick("buttonprev", () => {
-    go("level11");
-  });
-});
-
-
-scene("correct12", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level13");
-  });
-
-  onClick("buttonprev", () => {
-    go("level12");
-  });
-});
-
-
-scene("correct13", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level14");
-  });
-
-  onClick("buttonprev", () => {
-    go("level13");
-  });
-});
-
-
-scene("correct14", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level15");
-  });
-
-  onClick("buttonprev", () => {
-    go("level14");
-  });
-});
-
-
-scene("correct15", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level16");
-  });
-
-  onClick("buttonprev", () => {
-    go("level15");
-  });
-});
-
-
-scene("correct16", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level17");
-  });
-
-  onClick("buttonprev", () => {
-    go("level16");
-  });
-});
-
-
-scene("correct17", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level18");
-  });
-
-  onClick("buttonprev", () => {
-    go("level17");
-  });
-});
-
-
-scene("correct18", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level19");
-  });
-
-  onClick("buttonprev", () => {
-    go("level18");
-  });
-});
-
-
-scene("correct19", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level20");
-  });
-
-  onClick("buttonprev", () => {
-    go("level19");
-  });
-});
-
-
-scene("correct20", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level21");
-  });
-
-  onClick("buttonprev", () => {
-    go("level20");
-  });
-});
-
-
-scene("correct21", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level22");
-  });
-
-  onClick("buttonprev", () => {
-    go("level21");
-  });
-});
-
-
-scene("correct22", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level23");
-  });
-
-  onClick("buttonprev", () => {
-    go("level22");
-  });
-});
-
-
-scene("correct23", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level24");
-  });
-
-  onClick("buttonprev", () => {
-    go("level23");
-  });
-});
-
-
-scene("correct24", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level25");
-  });
-
-  onClick("buttonprev", () => {
-    go("level24");
-  });
-});
-
-
-scene("correct25", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level26");
-  });
-
-  onClick("buttonprev", () => {
-    go("level25");
-  });
-});
-
-
-scene("correct26", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level27");
-  });
-
-  onClick("buttonprev", () => {
-    go("level26");
-  });
-});
-
-
-scene("correct27", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level28");
-  });
-
-  onClick("buttonprev", () => {
-    go("level27");
-  });
-});
-
-
-scene("correct28", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level29");
-  });
-
-  onClick("buttonprev", () => {
-    go("level28");
-  });
-});
-
-
-scene("correct29", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level30");
-  });
-
-  onClick("buttonprev", () => {
-    go("level29");
-  });
-});
-
-
-scene("correct30", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level31");
-  });
-
-  onClick("buttonprev", () => {
-    go("level30");
-  });
-});
-
-
-scene("correct31", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonnext',
-    sprite("buttonnext"),
-    area(),
-    pos(900, 350),
-    scale(0.15)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonnext", () => {
-    go("level32");
-  });
-
-  onClick("buttonprev", () => {
-    go("level31");
-  });
-});
-
-
-scene("correct32", () =>{
-  add([
-    text("¡ACIERTO!"),
-    pos(300, 350)
-  ]);
-
-  add([
-    'buttonprev',
-    sprite("buttonprev"),
-    area(),
-    pos(50, 350),
-    scale(0.15)
-  ]);
-
-  onClick("buttonprev", () => {
-    go("level32");
-  });
-});
-
-go("level1");
-
-
+      pos(posButtonRestX, posButtonRestY),
+      scale(scaleButtonRest)
+    ]);
+
+    onClick("buttonnext", () => {
+      cont++;
+      console.log(cont)
+      go(cont);
+    });
+
+    onClick("buttonprev", () => {
+      go(cont);
+    });
+    onClick("buttonToInit", () => {
+      cont = 1;
+      go(cont);
+    });
+  });
+
+  go(1);
 </script>
