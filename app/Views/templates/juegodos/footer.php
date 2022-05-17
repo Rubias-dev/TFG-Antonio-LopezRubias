@@ -45,7 +45,6 @@
   loadSprite("burbuja", "{$spriteurl}juegodos/burbuja.png")
   loadSprite("brujita", "{$spriteurl}juegodos/brujita.png")
   loadSprite("caldero", "{$spriteurl}juegodos/caldero.png")
-  loadSprite("collider", "{$spriteurl}juegodos/collider.png")
   loadSound("aplausos", "{$spriteurl}common/sounds/aplausos.mp3")
   loadSound("notification", "{$spriteurl}common/sounds/notification.mp3")
   loadSound("bark", "{$spriteurl}common/sounds/bark.mp3")
@@ -2047,7 +2046,6 @@
 
     onClick("buttonnext", () => {
       cont++
-      console.log(cont)
       go(cont);
     });
     
@@ -2107,7 +2105,6 @@
 
     onClick("buttonnext", () => {
       cont++;
-      console.log(cont)
       go(cont);
     });
 
