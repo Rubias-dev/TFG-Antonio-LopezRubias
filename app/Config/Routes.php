@@ -31,10 +31,24 @@ $routes->setAutoRoute(true);
 
 // We get a performance increase by specifying the default
 // route since we don't have to scan directories.
+//GET
 $routes->get('/', 'Home::index');
 $routes->get('/juegouno', 'Juegouno::index');
 $routes->get('/juegodos', 'Juegodos::index');
 $routes->get('/juegotres', 'Juegotres::index');
+
+//POST
+$routes->post('insertar', 'Home::insertar', ['filter'=>'authFilter']);
+$routes->post('items', 'Home::getItems', ['filter'=>'authFilter']);
+$routes->post('eliminar', 'Home::eliminar', ['filter'=>'authFilter']);
+$routes->post('itemsEliminados', 'Home::getItemsEliminados', ['filter'=>'authFilter']);
+$routes->post('editar', 'Home::editar', ['filter'=>'authFilter']);
+$routes->post('buscar', 'Home::buscar', ['filter'=>'authFilter']);
+$routes->post('selectPuntuacion', 'Home::selectPuntuacion', ['filter'=>'authFilter']);
+
+//Rutas JWT
+$routes->resource('api/auth', ['controller' => 'Auth']);
+$routes->resource('api/home', ['controller' => 'Home']);
 
 /*
  * --------------------------------------------------------------------

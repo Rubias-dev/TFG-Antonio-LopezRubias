@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-05-15 07:47:41
+/* Smarty version 4.1.0, created on 2022-05-18 04:13:23
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegodos\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.0',
-  'unifunc' => 'content_6280f66d4defa1_32260075',
+  'unifunc' => 'content_6284b8b3daadd1_35376906',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '96e1988dcc5466b83ededb8fd290f0e7d7e7cb34' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegodos\\footer.php',
-      1 => 1652618860,
+      1 => 1652636523,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6280f66d4defa1_32260075 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6284b8b3daadd1_35376906 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -79,8 +79,6 @@ juegodos/burbuja.png")
 juegodos/brujita.png")
   loadSprite("caldero", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 juegodos/caldero.png")
-  loadSprite("collider", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-juegodos/collider.png")
   loadSound("aplausos", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/sounds/aplausos.mp3")
   loadSound("notification", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -2088,7 +2086,6 @@ common/sounds/bark.mp3")
 
     onClick("buttonnext", () => {
       cont++
-      console.log(cont)
       go(cont);
     });
     
@@ -2148,7 +2145,6 @@ common/sounds/bark.mp3")
 
     onClick("buttonnext", () => {
       cont++;
-      console.log(cont)
       go(cont);
     });
 

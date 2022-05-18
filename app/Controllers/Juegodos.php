@@ -148,7 +148,7 @@ class Juegodos extends BaseController
         $data['subtitle'] = 'Aqui desarrollaremos el juego numero uno';
         $data['baseurl'] = 'http://localhost/tfg/';
         $data['viewurl'] = $_SERVER['DOCUMENT_ROOT'] . "/tfg/app/Views/templates/";
-        $data['spriteurl'] = "assets/img/";
+        $data['spriteurl'] = "public/assets/img/";
         $data['array'] = [
             '0' => $array[0],
             '1' => $array[1],
