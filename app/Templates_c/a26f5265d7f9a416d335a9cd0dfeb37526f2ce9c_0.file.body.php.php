@@ -1,11 +1,11 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-05-14 05:10:38
+/* Smarty version 4.1.1, created on 2022-05-19 14:03:36
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegodos\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
-  'version' => '4.1.0',
-  'unifunc' => 'content_627f801ed0f0e2_91897572',
+  'version' => '4.1.1',
+  'unifunc' => 'content_62869488aeee61_37398952',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_627f801ed0f0e2_91897572 (Smarty_Internal_Template $_smarty_tpl) {
+function content_62869488aeee61_37398952 (Smarty_Internal_Template $_smarty_tpl) {
 ?>
   <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."juegodos/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>

@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-05-17 05:29:41
+/* Smarty version 4.1.1, created on 2022-05-20 15:11:25
   from 'C:\xampp\htdocs\tfg\app\Views\templates\mainpage\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
-  'version' => '4.1.0',
-  'unifunc' => 'content_62837915bd20b8_52866724',
+  'version' => '4.1.1',
+  'unifunc' => 'content_6287f5ed4768e2_17594811',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '14b7de2a33371b9741dad665392a76497ecb0bfc' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\mainpage\\body.php',
-      1 => 1652783380,
+      1 => 1653077476,
       2 => 'file',
     ),
   ),
@@ -20,68 +20,34 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62837915bd20b8_52866724 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6287f5ed4768e2_17594811 (Smarty_Internal_Template $_smarty_tpl) {
+$_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."mainpage/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
-  <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."mainpage/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
-?>
-  <body>
-    <div class="container-fluid h-100">
-      <div class="row justify-content-center">
-        <div class="col-12 mt-5 text-center">
-          <h1><?php echo $_smarty_tpl->tpl_vars['title']->value;?>
-</h1>
-          <p><?php echo $_smarty_tpl->tpl_vars['subtitle']->value;?>
-</p>
-        </div>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><?php echo $_smarty_tpl->tpl_vars['sesion']->value;?>
+</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
+logout" id="btn-logout">Salir</a>
+          </li>
+        </ul>
       </div>
     </div>
-
-    <div class="container-fluid h-100">
-      <div class="row justify-content-center align-items-center">
-        <div class="col-12 m-5 text-center">
-          <a href="app\Views\templates\juegouno\body.php" rel="nofollow">
-            <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-        <div class="col-12 m-5 text-center">
-        <a href="<?php echo $_smarty_tpl->tpl_vars['viewurl']->value;?>
-juegodos" rel="nofollow">
-          <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-        <div class="col-12 m-5 text-center">
-        <a href="<?php echo $_smarty_tpl->tpl_vars['viewurl']->value;?>
-juegotres" rel="nofollow">
-          <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-        <div class="col-12 m-5 text-center">
-        <a href="<?php echo $_smarty_tpl->tpl_vars['viewurl']->value;?>
-juegouno" rel="nofollow">
-          <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-      </div>
-    </div>
+  </nav>
 
 
 
-
-
-
-
-
-
-
-
-    <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."mainpage/footer.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
+        <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."mainpage/footer.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
-  </body>
-  
-</html>
+</body>
 
-
-   
-<?php }
+</html><?php }
 }

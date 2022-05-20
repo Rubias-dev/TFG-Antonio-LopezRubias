@@ -1,11 +1,11 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-05-14 07:14:31
+/* Smarty version 4.1.1, created on 2022-05-19 14:03:38
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegotres\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
-  'version' => '4.1.0',
-  'unifunc' => 'content_627f9d27e6a3b6_81693482',
+  'version' => '4.1.1',
+  'unifunc' => 'content_6286948aad0071_75679716',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_627f9d27e6a3b6_81693482 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6286948aad0071_75679716 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."juegotres/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
   <body>

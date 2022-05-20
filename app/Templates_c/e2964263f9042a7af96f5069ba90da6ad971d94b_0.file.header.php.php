@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-03-22 08:54:06
+/* Smarty version 4.1.1, created on 2022-05-20 13:26:29
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegouno\header.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
-  'version' => '4.1.0',
-  'unifunc' => 'content_6239d4feb05975_08965228',
+  'version' => '4.1.1',
+  'unifunc' => 'content_6287dd559d7a43_98539258',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'e2964263f9042a7af96f5069ba90da6ad971d94b' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegouno\\header.php',
-      1 => 1647956743,
+      1 => 1653043610,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6239d4feb05975_08965228 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6287dd559d7a43_98539258 (Smarty_Internal_Template $_smarty_tpl) {
 ?><!DOCTYPE html>
 <html lang="es">
   <head>
@@ -35,7 +35,7 @@ function content_6239d4feb05975_08965228 (Smarty_Internal_Template $_smarty_tpl)
       crossorigin="anonymous"
     />
     <link rel="stylesheet" type="text/css" href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
-/assets/css/styles.css">
+public/assets/css/styles.css">
 
     <title><?php echo $_smarty_tpl->tpl_vars['title']->value;?>
 </title>

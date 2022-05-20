@@ -1,11 +1,11 @@
 <?php
-/* Smarty version 4.1.0, created on 2022-04-06 05:13:21
+/* Smarty version 4.1.1, created on 2022-05-19 12:00:23
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegouno\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
-  'version' => '4.1.0',
-  'unifunc' => 'content_624d67c1d39c31_75501918',
+  'version' => '4.1.1',
+  'unifunc' => 'content_628677a7aa09a9_00146582',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_624d67c1d39c31_75501918 (Smarty_Internal_Template $_smarty_tpl) {
+function content_628677a7aa09a9_00146582 (Smarty_Internal_Template $_smarty_tpl) {
 ?>
 
   <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."juegouno/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);

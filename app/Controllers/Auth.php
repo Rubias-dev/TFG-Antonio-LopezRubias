@@ -64,4 +64,5 @@ class Auth extends ResourceController
             return $this->respond(['data'=>$data],200);
         }
     }
+	
 }

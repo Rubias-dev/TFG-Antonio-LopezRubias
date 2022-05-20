@@ -1,55 +1,25 @@
+{include file="{$viewurl}mainpage/header.php"}
 
-
-  {include file="{$viewurl}mainpage/header.php"}
-  <body>
-    <div class="container-fluid h-100">
-      <div class="row justify-content-center">
-        <div class="col-12 mt-5 text-center">
-          <h1>{$title}</h1>
-          <p>{$subtitle}</p>
-        </div>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">{$sesion}</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="{$baseurl}logout" id="btn-logout">Salir</a>
+          </li>
+        </ul>
       </div>
     </div>
-
-    <div class="container-fluid h-100">
-      <div class="row justify-content-center align-items-center">
-        <div class="col-12 m-5 text-center">
-          <a href="app\Views\templates\juegouno\body.php" rel="nofollow">
-            <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-        <div class="col-12 m-5 text-center">
-        <a href="{$viewurl}juegodos" rel="nofollow">
-          <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-        <div class="col-12 m-5 text-center">
-        <a href="{$viewurl}juegotres" rel="nofollow">
-          <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-        <div class="col-12 m-5 text-center">
-        <a href="{$viewurl}juegouno" rel="nofollow">
-          <button type="button" class="btn btn-primary">Primary</button>
-          </a>
-        </div>
-      </div>
-    </div>
+  </nav>
 
 
 
+        {include file="{$viewurl}mainpage/footer.php"}
+</body>
 
-
-
-
-
-
-
-
-    {include file="{$viewurl}mainpage/footer.php"}
-  </body>
-  
 </html>
-
-
-   
