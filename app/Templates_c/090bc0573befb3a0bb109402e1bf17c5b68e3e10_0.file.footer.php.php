@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-20 15:09:09
+/* Smarty version 4.1.1, created on 2022-05-22 04:10:35
   from 'C:\xampp\htdocs\tfg\app\Views\templates\mainpage\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_6287f565735524_98726104',
+  'unifunc' => 'content_6289fe0b4cc4c5_64872514',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '090bc0573befb3a0bb109402e1bf17c5b68e3e10' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\mainpage\\footer.php',
-      1 => 1653077336,
+      1 => 1653210610,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6287f565735524_98726104 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6289fe0b4cc4c5_64872514 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -37,14 +37,5 @@ echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"><?php echo '</script'; ?>
 >
 
-<?php echo '<script'; ?>
- type="text/javascript">
-  $(document).ready(function() {
-
-    $("#btn-logout").click(function() {
-      window.location.replace(base_url + 'home');
-    });
-  });
-<?php echo '</script'; ?>
-><?php }
+<?php }
 }

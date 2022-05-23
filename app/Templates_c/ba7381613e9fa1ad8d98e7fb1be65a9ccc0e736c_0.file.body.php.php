@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-20 07:18:53
+/* Smarty version 4.1.1, created on 2022-05-22 04:00:29
   from 'C:\xampp\htdocs\tfg\app\Views\templates\register\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_6287872d5728d0_34749344',
+  'unifunc' => 'content_6289fbad717957_71707894',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'ba7381613e9fa1ad8d98e7fb1be65a9ccc0e736c' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\register\\body.php',
-      1 => 1653049128,
+      1 => 1653210024,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6287872d5728d0_34749344 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6289fbad717957_71707894 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."register/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
@@ -92,7 +92,7 @@ $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->val
 
               <button id="btn-register" type="submit" class="btn btn-dark">Registrar</button>
               <a href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
-login" type="button" class="btn btn-link text-white">Ir a Login</a>
+" type="button" class="btn btn-link text-white">Ir a Login</a>
             </form>
 
             <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 11">

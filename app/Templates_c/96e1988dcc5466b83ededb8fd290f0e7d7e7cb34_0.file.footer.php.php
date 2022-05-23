@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-19 14:03:36
+/* Smarty version 4.1.1, created on 2022-05-22 12:42:57
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegodos\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_62869488bbb728_98638507',
+  'unifunc' => 'content_628a7621cbe243_59121549',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '96e1988dcc5466b83ededb8fd290f0e7d7e7cb34' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegodos\\footer.php',
-      1 => 1652636523,
+      1 => 1653241371,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62869488bbb728_98638507 (Smarty_Internal_Template $_smarty_tpl) {
+function content_628a7621cbe243_59121549 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -30,6 +30,21 @@ echo '<script'; ?>
 <?php echo '</script'; ?>
 >
 
+<?php echo '<script'; ?>
+ src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"><?php echo '</script'; ?>
+>
+
+<?php echo '<script'; ?>
+ src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"><?php echo '</script'; ?>
+>
+
+
+<?php echo '<script'; ?>
+ type="text/javascript">
+  var base_url = "<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
+";
+<?php echo '</script'; ?>
+>
 
 
 <?php echo '<script'; ?>
@@ -450,6 +465,39 @@ common/sounds/bark.mp3")
   }
 
 
+
+  var aciertos = 0;
+  var fallos = 0;
+  var juego = 'juegodos';
+  var dificultad = 'facil';
+  var puntuacion = 0;
+  var racha = 1;
+
+  //variables de aciertos
+  var aux1 = 0;
+  var aux2 = 0;
+  var aux3 = 0;
+  var aux4 = 0;
+  var aux5 = 0;
+  var aux6 = 0;
+  var aux7 = 0;
+  var aux8 = 0;
+  var aux9 = 0;
+  var aux10 = 0;
+
+  //variables de fallos
+  var auxFallo1 = 0;
+  var auxFallo2 = 0;
+  var auxFallo3 = 0;
+  var auxFallo4 = 0;
+  var auxFallo5 = 0;
+  var auxFallo6 = 0;
+  var auxFallo7 = 0;
+  var auxFallo8 = 0;
+  var auxFallo9 = 0;
+  var auxFallo10 = 0;
+
+
   let totalTime = 10;
   let resetAudio = 1;
 
@@ -621,10 +669,22 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux1 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux1 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux1 == 0 && auxFallo1 == 0){
+          fallos++;
+          aux1 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo1 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -678,10 +738,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux1 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux1 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux1 == 0 && auxFallo1 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux1 = 1;
+          auxFallo1 = 1;
+        }
       });
     }
 
@@ -770,10 +843,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux2 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux2 == 0 && auxFallo2 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+          auxFallo2 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -827,10 +913,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux2 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux2 == 0 && auxFallo2 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+          auxFallo2 = 1;
+        }
       });
     }
 
@@ -918,10 +1017,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux3 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux3 == 0 && auxFallo3 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+          auxFallo3 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -975,10 +1087,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux3 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux3 == 0 && auxFallo3 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+          auxFallo3 = 1;
+        }
       });
     }
 
@@ -1066,10 +1191,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux4 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux4 == 0 && auxFallo4 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+          auxFallo4 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1123,10 +1261,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux4 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux4 == 0 && auxFallo4 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+          auxFallo4 = 1;
+        }
       });
     }
 
@@ -1214,10 +1365,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux5 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux5 == 0 && auxFallo5 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+          auxFallo5 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1271,10 +1435,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux5 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux5 == 0 && auxFallo5 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+          auxFallo5 = 1;
+        }
       });
     }
 
@@ -1362,10 +1539,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux6 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux6 == 0 && auxFallo6 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+          auxFallo6 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1419,10 +1609,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux6 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux6 == 0 && auxFallo6 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+          auxFallo6 = 1;
+        }
       });
     }
 
@@ -1510,10 +1713,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux7 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux7 == 0 && auxFallo7 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+          auxFallo7 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1567,10 +1783,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux7 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux7 == 0 && auxFallo7 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+          auxFallo7 = 1;
+        }
       });
     }
 
@@ -1658,10 +1887,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux8 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux8 == 0 && auxFallo8 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+          auxFallo8 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1715,10 +1957,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux8 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux8 == 0 && auxFallo8 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+          auxFallo8 = 1;
+        }
       });
     }
 
@@ -1806,10 +2061,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux9 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux9 == 0 && auxFallo9 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+          auxFallo9 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1863,10 +2131,23 @@ common/sounds/bark.mp3")
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux9 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux9 == 0 && auxFallo9 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+          auxFallo9 = 1;
+        }
       });
     }
 
@@ -1953,11 +2234,24 @@ common/sounds/bark.mp3")
       ]);
 
       correct.onCollide("caldero", (caldero) => {
-        go("correct")
+        go("final")
+        if (aux10 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
-        go("incorrect")
+        go("final")
+        if(aux10 == 0 && auxFallo10 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+          auxFallo10 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -2010,11 +2304,24 @@ common/sounds/bark.mp3")
       ]);
 
       correct.onCollide("caldero", (caldero) => {
-        go("correct")
+        go("final")
+        if (aux10 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
-        go("incorrect")
+        go("final")
+        if(aux10 == 0 && auxFallo10 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+          auxFallo10 = 1;
+        }
       });
     }
 
@@ -2156,7 +2463,58 @@ common/sounds/bark.mp3")
       go(cont);
     });
   });
-    go(1);
+
+
+  scene("final", () => {
+
+    add([
+      text("!HAS ACABADO!", {
+        size: sizeFallo,
+        width: widthFallo,
+      }),
+      pos(posTextFalloX, posTextFalloY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+
+
+    var $sendArray = {};
+
+    $sendArray['aciertos'] = String(aciertos);
+    $sendArray['fallos'] = String(fallos);
+    $sendArray['juego'] = String(juego);
+    $sendArray['dificultad'] = String(dificultad);
+    $sendArray['puntuacion'] = String(puntuacion);
+
+    var $sendArrayJSON = JSON.stringify($sendArray); 
+
+    $.ajax({
+        url: base_url + 'administracion-de-juegos',
+        type: 'POST',
+        data: $sendArrayJSON,
+        dataType: 'JSON',
+        cache: false,
+        contentType: false,
+        processData: false,
+        success: function(data){
+        
+          if(data.respuesta === 'si'){
+          
+          }else if(data.respuesta === 'no'){
+          
+          }
+        }   
+    });
+
+    });
+  go(1);
 <?php echo '</script'; ?>
 ><?php }
 }

@@ -3,6 +3,14 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">
 </script>
 
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"></script>
+
+
+<script type="text/javascript">
+  var base_url = "{$baseurl}";
+</script>
 
 
 <script type="module">
@@ -413,6 +421,39 @@
   }
 
 
+
+  var aciertos = 0;
+  var fallos = 0;
+  var juego = 'juegodos';
+  var dificultad = 'facil';
+  var puntuacion = 0;
+  var racha = 1;
+
+  //variables de aciertos
+  var aux1 = 0;
+  var aux2 = 0;
+  var aux3 = 0;
+  var aux4 = 0;
+  var aux5 = 0;
+  var aux6 = 0;
+  var aux7 = 0;
+  var aux8 = 0;
+  var aux9 = 0;
+  var aux10 = 0;
+
+  //variables de fallos
+  var auxFallo1 = 0;
+  var auxFallo2 = 0;
+  var auxFallo3 = 0;
+  var auxFallo4 = 0;
+  var auxFallo5 = 0;
+  var auxFallo6 = 0;
+  var auxFallo7 = 0;
+  var auxFallo8 = 0;
+  var auxFallo9 = 0;
+  var auxFallo10 = 0;
+
+
   let totalTime = 10;
   let resetAudio = 1;
 
@@ -581,10 +622,22 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux1 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux1 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux1 == 0 && auxFallo1 == 0){
+          fallos++;
+          aux1 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo1 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -638,10 +691,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux1 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux1 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux1 == 0 && auxFallo1 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux1 = 1;
+          auxFallo1 = 1;
+        }
       });
     }
 
@@ -730,10 +796,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux2 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux2 == 0 && auxFallo2 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+          auxFallo2 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -787,10 +866,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux2 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux2 == 0 && auxFallo2 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+          auxFallo2 = 1;
+        }
       });
     }
 
@@ -878,10 +970,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux3 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux3 == 0 && auxFallo3 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+          auxFallo3 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -935,10 +1040,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux3 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux3 == 0 && auxFallo3 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+          auxFallo3 = 1;
+        }
       });
     }
 
@@ -1026,10 +1144,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux4 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux4 == 0 && auxFallo4 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+          auxFallo4 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1083,10 +1214,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux4 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux4 == 0 && auxFallo4 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+          auxFallo4 = 1;
+        }
       });
     }
 
@@ -1174,10 +1318,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux5 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux5 == 0 && auxFallo5 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+          auxFallo5 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1231,10 +1388,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux5 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux5 == 0 && auxFallo5 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+          auxFallo5 = 1;
+        }
       });
     }
 
@@ -1322,10 +1492,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux6 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux6 == 0 && auxFallo6 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+          auxFallo6 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1379,10 +1562,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux6 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux6 == 0 && auxFallo6 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+          auxFallo6 = 1;
+        }
       });
     }
 
@@ -1470,10 +1666,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux7 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux7 == 0 && auxFallo7 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+          auxFallo7 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1527,10 +1736,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux7 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux7 == 0 && auxFallo7 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+          auxFallo7 = 1;
+        }
       });
     }
 
@@ -1618,10 +1840,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux8 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux8 == 0 && auxFallo8 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+          auxFallo8 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1675,10 +1910,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux8 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux8 == 0 && auxFallo8 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+          auxFallo8 = 1;
+        }
       });
     }
 
@@ -1766,10 +2014,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux9 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux9 == 0 && auxFallo9 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+          auxFallo9 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1823,10 +2084,23 @@
 
       correct.onCollide("caldero", (caldero) => {
         go("correct")
+        if (aux9 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
         go("incorrect")
+        if(aux9 == 0 && auxFallo9 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+          auxFallo9 = 1;
+        }
       });
     }
 
@@ -1913,11 +2187,24 @@
       ]);
 
       correct.onCollide("caldero", (caldero) => {
-        go("correct")
+        go("final")
+        if (aux10 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
-        go("incorrect")
+        go("final")
+        if(aux10 == 0 && auxFallo10 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+          auxFallo10 = 1;
+        }
       });
     } else {
       // add character to screen, from a list of components
@@ -1970,11 +2257,24 @@
       ]);
 
       correct.onCollide("caldero", (caldero) => {
-        go("correct")
+        go("final")
+        if (aux10 == 0){
+          aciertos++;
+          racha++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+        };
       });
 
       incorrect.onCollide("caldero", (caldero) => {
-        go("incorrect")
+        go("final")
+        if(aux10 == 0 && auxFallo10 == 0){
+          fallos++;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10 = 1;
+          auxFallo10 = 1;
+        }
       });
     }
 
@@ -2116,5 +2416,56 @@
       go(cont);
     });
   });
-    go(1);
+
+
+  scene("final", () => {
+
+    add([
+      text("!HAS ACABADO!", {
+        size: sizeFallo,
+        width: widthFallo,
+      }),
+      pos(posTextFalloX, posTextFalloY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+
+
+    var $sendArray = {};
+
+    $sendArray['aciertos'] = String(aciertos);
+    $sendArray['fallos'] = String(fallos);
+    $sendArray['juego'] = String(juego);
+    $sendArray['dificultad'] = String(dificultad);
+    $sendArray['puntuacion'] = String(puntuacion);
+
+    var $sendArrayJSON = JSON.stringify($sendArray); 
+
+    $.ajax({
+        url: base_url + 'administracion-de-juegos',
+        type: 'POST',
+        data: $sendArrayJSON,
+        dataType: 'JSON',
+        cache: false,
+        contentType: false,
+        processData: false,
+        success: function(data){
+        
+          if(data.respuesta === 'si'){
+          
+          }else if(data.respuesta === 'no'){
+          
+          }
+        }   
+    });
+
+    });
+  go(1);
 </script>

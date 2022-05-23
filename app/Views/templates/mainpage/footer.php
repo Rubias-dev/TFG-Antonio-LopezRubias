@@ -6,11 +6,3 @@
 
 <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"></script>
 
-<script type="text/javascript">
-  $(document).ready(function() {
-
-    $("#btn-logout").click(function() {
-      window.location.replace(base_url + 'home');
-    });
-  });
-</script>

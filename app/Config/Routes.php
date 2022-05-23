@@ -2,6 +2,8 @@
 
 namespace Config;
 
+use CodeIgniter\Exceptions\PageNotFoundException;
+
 // Create a new instance of our RouteCollection class.
 $routes = Services::routes();
 
@@ -21,7 +23,7 @@ $routes->setDefaultController('Home');
 $routes->setDefaultMethod('index');
 $routes->setTranslateURIDashes(false);
 $routes->set404Override();
-$routes->setAutoRoute(true);
+$routes->setAutoRoute(false);
 
 /*
  * --------------------------------------------------------------------
@@ -39,6 +41,7 @@ $routes->get('/juegodos', 'Juegodos::index');
 $routes->get('/juegotres', 'Juegotres::index');
 $routes->get('/login', 'Login::index');
 $routes->get('/registro', 'Register::index');
+$routes->get('/admin', 'Admin::index');
 
 //POST
 
@@ -53,6 +56,9 @@ $routes->post('/registro-de-usuarios', 'Register::guardar');
 
 
 //Gestion
+
+$routes->post('/administracion-de-juegos', 'Administracion::guardar');
+
 $routes->post('insertarGestion', 'Gestion::insertarGestion', ['filter'=>'authFilter']);
 $routes->post('itemsGestion', 'Gestion::getItemsGestion', ['filter'=>'authFilter']);
 $routes->post('eliminarGestion', 'Gestion::eliminarGestion', ['filter'=>'authFilter']);

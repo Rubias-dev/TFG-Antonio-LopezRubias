@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-19 12:00:23
+/* Smarty version 4.1.1, created on 2022-05-22 11:48:23
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegouno\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_628677a7bade56_12971848',
+  'unifunc' => 'content_628a695722e019_66060780',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '15b7159bd4b517294b023f7d2257cbb58b58357e' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegouno\\footer.php',
-      1 => 1652618426,
+      1 => 1653238096,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_628677a7bade56_12971848 (Smarty_Internal_Template $_smarty_tpl) {
+function content_628a695722e019_66060780 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -30,7 +30,21 @@ echo '<script'; ?>
 <?php echo '</script'; ?>
 >
 
+<?php echo '<script'; ?>
+ src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"><?php echo '</script'; ?>
+>
 
+<?php echo '<script'; ?>
+ src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"><?php echo '</script'; ?>
+>
+
+
+<?php echo '<script'; ?>
+ type="text/javascript">
+  var base_url = "<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
+";
+<?php echo '</script'; ?>
+>
 
 <?php echo '<script'; ?>
  type="module">
@@ -653,6 +667,25 @@ common/sounds/aplausos.mp3")
   var palabraFalsa9_2 = arrayPalFalsas2[level9];
   var palabraFalsa10_2 = arrayPalFalsas2[level10];
 
+
+  var aciertos = 0;
+  var fallos = 0;
+  var juego = 'juegouno';
+  var dificultad = 'facil';
+  var puntuacion = 0;
+
+  //variables de aciertos
+  var aux1 = 0;
+  var aux2 = 0;
+  var aux3 = 0;
+  var aux4 = 0;
+  var aux5 = 0;
+  var aux6 = 0;
+  var aux7 = 0;
+  var aux8 = 0;
+  var aux9 = 0;
+  var aux10 = 0;
+
   scene(1, () => {
 
     add([
@@ -761,7 +794,11 @@ common/sounds/aplausos.mp3")
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux1 == 0){
+        aciertos++;
+        aux1 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -891,6 +928,10 @@ common/sounds/aplausos.mp3")
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux2 == 0){
+        aciertos++;
+        aux2 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1033,7 +1074,11 @@ common/sounds/aplausos.mp3")
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux3 == 0){
+        aciertos++;
+        aux3 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1176,6 +1221,10 @@ common/sounds/aplausos.mp3")
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux4 == 0){
+        aciertos++;
+        aux4 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1318,6 +1367,10 @@ common/sounds/aplausos.mp3")
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux5 == 0){
+        aciertos++;
+        aux5 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1459,7 +1512,11 @@ common/sounds/aplausos.mp3")
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux6 == 0){
+        aciertos++;
+        aux6 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1602,6 +1659,10 @@ common/sounds/aplausos.mp3")
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux7 == 0){
+        aciertos++;
+        aux7 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1744,6 +1805,10 @@ common/sounds/aplausos.mp3")
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux8 == 0){
+        aciertos++;
+        aux8 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1885,7 +1950,11 @@ common/sounds/aplausos.mp3")
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux9 == 0){
+        aciertos++;
+        aux9 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1920,7 +1989,6 @@ common/sounds/aplausos.mp3")
   });
 
   scene(10, () => {
-
     add([
       text(textoInicial10, {
         size: titleSize,
@@ -2027,7 +2095,11 @@ common/sounds/aplausos.mp3")
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("final")
+      if (aux10 == 0){
+        aciertos++;
+        aux10 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -2093,7 +2165,6 @@ common/sounds/aplausos.mp3")
 
     onClick("buttonnext", () => {
       cont++
-      console.log(cont)
       go(cont);
     });
 
@@ -2153,7 +2224,6 @@ common/sounds/aplausos.mp3")
 
     onClick("buttonnext", () => {
       cont++;
-      console.log(cont)
       go(cont);
     });
 
@@ -2166,7 +2236,63 @@ common/sounds/aplausos.mp3")
     });
   });
 
+
+  scene("final", () => {
+
+    add([
+      text("!HAS ACABADO!", {
+        size: sizeFallo,
+        width: widthFallo,
+      }),
+      pos(posTextFalloX, posTextFalloY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+
+    puntuacion = aciertos * 10;
+
+
+    
+    var $sendArray = {};
+
+    $sendArray['aciertos'] = String(aciertos);
+    $sendArray['fallos'] = String(fallos);
+    $sendArray['juego'] = String(juego);
+    $sendArray['dificultad'] = String(dificultad);
+    $sendArray['puntuacion'] = String(puntuacion);
+
+    var $sendArrayJSON = JSON.stringify($sendArray); 
+
+    $.ajax({
+        url: base_url + 'administracion-de-juegos',
+        type: 'POST',
+        data: $sendArrayJSON,
+        dataType: 'JSON',
+        cache: false,
+        contentType: false,
+        processData: false,
+        success: function(data){
+        
+          if(data.respuesta === 'si'){
+            console.log('datos de juego enviados');
+          }else if(data.respuesta === 'no'){
+            console.log('datos de juego no enviados');
+          }
+        }   
+    });
+   
+  });
+
   go(1);
 <?php echo '</script'; ?>
-><?php }
+>
+
+<?php }
 }

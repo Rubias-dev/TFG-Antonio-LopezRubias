@@ -35,8 +35,8 @@ class Login extends BaseController{
         $Usuario = new UsuariosModel();
         $userInfo = $Usuario->consultarCredenciales($usuarioLogin, $password);
 
+
         if($userInfo){
-            
             $userInfoArr = (array) json_decode(json_encode($userInfo, true));
         
             $data = [
@@ -71,5 +71,6 @@ class Login extends BaseController{
     public function signout(){
         $session = session();
         $session->destroy();
+        return redirect()->to(base_url());
     }
 }

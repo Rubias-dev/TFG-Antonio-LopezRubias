@@ -3,6 +3,14 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">
 </script>
 
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"></script>
+
+
+<script type="text/javascript">
+  var base_url = "{$baseurl}";
+</script>
 
 
 <script type="module">
@@ -34,9 +42,7 @@
   // import kaboom lib
   import kaboom from "https://unpkg.com/kaboom/dist/kaboom.mjs";
 // start the game
-kaboom({
-  background: [355, 355, 355]
-})
+kaboom();
 
 // load a default sprite
 
@@ -165,7 +171,7 @@ kaboom({
   loadSound("aplausos", "{$spriteurl}common/sounds/aplausos.mp3")
   loadSound("notification", "{$spriteurl}common/sounds/notification.mp3")
   loadSound("bark", "{$spriteurl}common/sounds/bark.mp3")
-
+  let bgImage = await loadSprite("bg", "{$spriteurl}common/fondo-juegos.jpg");
 
   //Responsive
 
@@ -722,9 +728,59 @@ kaboom({
   var sonidoFalsaDos9 = sonidosFalsasDos[level9];
   var sonidoFalsaDos10 = sonidosFalsasDos[level10];
 
+//variables de gestion de datos
+  var aciertos = 0;
+  var fallos = 0;
+  var juego = 'juegotres';
+  var dificultad = 'facil';
+  var puntuacion = 0;
+  var racha = 1;
+
+  //variables de aciertos
+  var aux1 = 0;
+  var aux2 = 0;
+  var aux3 = 0;
+  var aux4 = 0;
+  var aux5 = 0;
+  var aux6 = 0;
+  var aux7 = 0;
+  var aux8 = 0;
+  var aux9 = 0;
+  var aux10 = 0;
+
+  //variables de fallos
+  var auxFallo1 = 0;
+  var auxFallo2 = 0;
+  var auxFallo3 = 0;
+  var auxFallo4 = 0;
+  var auxFallo5 = 0;
+  var auxFallo6 = 0;
+  var auxFallo7 = 0;
+  var auxFallo8 = 0;
+  var auxFallo9 = 0;
+  var auxFallo10 = 0;
 
 
   scene(1, () => {
+  
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+    
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -883,10 +939,22 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux1 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux1 = 1;
+        };
     });
 
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux1 == 0 && auxFallo1 == 0){
+          fallos++;
+          aux1 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo1 = 1;
+        }
     });
   });
 
@@ -1064,9 +1132,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux2 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux2 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux2 == 0 && auxFallo2 == 0){
+          fallos++;
+          aux2 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo2 = 1;
+        }
     });
   });
 
@@ -1243,9 +1323,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux3 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux3 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux3 == 0 && auxFallo3 == 0){
+          fallos++;
+          aux3 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo3 = 1;
+        }
     });
   });
 
@@ -1423,9 +1515,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux4 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux4 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux4 == 0 && auxFallo4 == 0){
+          fallos++;
+          aux4 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo4 = 1;
+        }
     });
   });
 
@@ -1602,9 +1706,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux5 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux5 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux5 == 0 && auxFallo5 == 0){
+          fallos++;
+          aux5 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo5 = 1;
+        }
     });
   });
 
@@ -1781,9 +1897,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux6 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux6 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux6 == 0 && auxFallo6 == 0){
+          fallos++;
+          aux6 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo6 = 1;
+        }
     });
   });
 
@@ -1960,9 +2088,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux7 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux7 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux7 == 0 && auxFallo7 == 0){
+          fallos++;
+          aux7 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo7 = 1;
+        }
     });
   });
 
@@ -2139,9 +2279,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux8 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux8 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux8 == 0 && auxFallo8 == 0){
+          fallos++;
+          aux8 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo8 = 1;
+        }
     });
   });
 
@@ -2318,9 +2470,21 @@ kaboom({
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
+      if (aux9 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux9 = 1;
+        };
     });
     onClick("incorrect", (obj) => {
       go("incorrect");
+      if(aux9 == 0 && auxFallo9 == 0){
+          fallos++;
+          aux9 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo9 = 1;
+        }
     });
   });
 
@@ -2483,10 +2647,22 @@ kaboom({
 
     onClick("correct", (obj) => {
       play("aplausos")
-      go("correct");
+      go("final");
+      if (aux10 == 0){
+          aciertos++;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          aux10= 1;
+        };
     });
     onClick("incorrect", (obj) => {
-      go("incorrect");
+      go("final");
+      if(aux10 == 0 && auxFallo10 == 0){
+          fallos++;
+          aux10 = 1;
+          racha= 1;
+          puntuacion = puntuacion + aciertos * 10 * racha - fallos * 3;
+          auxFallo10 = 1;
+        }
     });
   });
 
@@ -2605,6 +2781,55 @@ kaboom({
       cont = 1;
       go(cont);
     });
+  });
+
+  scene("final", () => {
+
+    add([
+      text("!HAS ACABADO!", {
+        size: sizeFallo,
+        width: widthFallo,
+      }),
+      pos(posTextFalloX, posTextFalloY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+
+    var $sendArray = {};
+
+    $sendArray['aciertos'] = String(aciertos);
+    $sendArray['fallos'] = String(fallos);
+    $sendArray['juego'] = String(juego);
+    $sendArray['dificultad'] = String(dificultad);
+    $sendArray['puntuacion'] = String(puntuacion);
+
+    var $sendArrayJSON = JSON.stringify($sendArray); 
+
+    $.ajax({
+        url: base_url + 'administracion-de-juegos',
+        type: 'POST',
+        data: $sendArrayJSON,
+        dataType: 'JSON',
+        cache: false,
+        contentType: false,
+        processData: false,
+        success: function(data){
+        
+          if(data.respuesta === 'si'){
+          
+          }else if(data.respuesta === 'no'){
+          
+          }
+        }   
+    });
+
   });
     go(1);
 

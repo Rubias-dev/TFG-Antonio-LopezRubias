@@ -3,7 +3,14 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">
 </script>
 
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"></script>
+
+
+<script type="text/javascript">
+  var base_url = "{$baseurl}";
+</script>
 
 <script type="module">
   // Array aleatorio
@@ -553,6 +560,25 @@
   var palabraFalsa9_2 = arrayPalFalsas2[level9];
   var palabraFalsa10_2 = arrayPalFalsas2[level10];
 
+
+  var aciertos = 0;
+  var fallos = 0;
+  var juego = 'juegouno';
+  var dificultad = 'facil';
+  var puntuacion = 0;
+
+  //variables de aciertos
+  var aux1 = 0;
+  var aux2 = 0;
+  var aux3 = 0;
+  var aux4 = 0;
+  var aux5 = 0;
+  var aux6 = 0;
+  var aux7 = 0;
+  var aux8 = 0;
+  var aux9 = 0;
+  var aux10 = 0;
+
   scene(1, () => {
 
     add([
@@ -661,7 +687,11 @@
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux1 == 0){
+        aciertos++;
+        aux1 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -791,6 +821,10 @@
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux2 == 0){
+        aciertos++;
+        aux2 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -933,7 +967,11 @@
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux3 == 0){
+        aciertos++;
+        aux3 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1076,6 +1114,10 @@
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux4 == 0){
+        aciertos++;
+        aux4 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1218,6 +1260,10 @@
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux5 == 0){
+        aciertos++;
+        aux5 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1359,7 +1405,11 @@
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux6 == 0){
+        aciertos++;
+        aux6 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1502,6 +1552,10 @@
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux7 == 0){
+        aciertos++;
+        aux7 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1644,6 +1698,10 @@
     onClick("correct", () => {
       play("aplausos"),
         go("correct")
+        if (aux8 == 0){
+        aciertos++;
+        aux8 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1785,7 +1843,11 @@
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("correct")
+      if (aux9 == 0){
+        aciertos++;
+        aux9 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1820,7 +1882,6 @@
   });
 
   scene(10, () => {
-
     add([
       text(textoInicial10, {
         size: titleSize,
@@ -1927,7 +1988,11 @@
 
     onClick("correct", () => {
       play("aplausos"),
-        go("correct")
+      go("final")
+      if (aux10 == 0){
+        aciertos++;
+        aux10 = 1;
+      };
     });
 
     if (window.innerWidth > 768) {
@@ -1993,7 +2058,6 @@
 
     onClick("buttonnext", () => {
       cont++
-      console.log(cont)
       go(cont);
     });
 
@@ -2053,7 +2117,6 @@
 
     onClick("buttonnext", () => {
       cont++;
-      console.log(cont)
       go(cont);
     });
 
@@ -2066,5 +2129,60 @@
     });
   });
 
+
+  scene("final", () => {
+
+    add([
+      text("!HAS ACABADO!", {
+        size: sizeFallo,
+        width: widthFallo,
+      }),
+      pos(posTextFalloX, posTextFalloY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+
+    puntuacion = aciertos * 10;
+
+
+    
+    var $sendArray = {};
+
+    $sendArray['aciertos'] = String(aciertos);
+    $sendArray['fallos'] = String(fallos);
+    $sendArray['juego'] = String(juego);
+    $sendArray['dificultad'] = String(dificultad);
+    $sendArray['puntuacion'] = String(puntuacion);
+
+    var $sendArrayJSON = JSON.stringify($sendArray); 
+
+    $.ajax({
+        url: base_url + 'administracion-de-juegos',
+        type: 'POST',
+        data: $sendArrayJSON,
+        dataType: 'JSON',
+        cache: false,
+        contentType: false,
+        processData: false,
+        success: function(data){
+        
+          if(data.respuesta === 'si'){
+           
+          }else if(data.respuesta === 'no'){
+           
+          }
+        }   
+    });
+   
+  });
+
   go(1);
 </script>
+

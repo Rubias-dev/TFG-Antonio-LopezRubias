@@ -67,7 +67,7 @@
               </div>
 
               <button id="btn-register" type="submit" class="btn btn-dark">Registrar</button>
-              <a href="{$baseurl}login" type="button" class="btn btn-link text-white">Ir a Login</a>
+              <a href="{$baseurl}" type="button" class="btn btn-link text-white">Ir a Login</a>
             </form>
 
             <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 11">
