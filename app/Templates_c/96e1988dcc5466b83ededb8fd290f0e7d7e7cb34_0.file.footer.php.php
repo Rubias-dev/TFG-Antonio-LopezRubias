@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-22 12:42:57
+/* Smarty version 4.1.1, created on 2022-05-23 15:47:42
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegodos\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_628a7621cbe243_59121549',
+  'unifunc' => 'content_628bf2ee305e98_37561106',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '96e1988dcc5466b83ededb8fd290f0e7d7e7cb34' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegodos\\footer.php',
-      1 => 1653241371,
+      1 => 1653338854,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_628a7621cbe243_59121549 (Smarty_Internal_Template $_smarty_tpl) {
+function content_628bf2ee305e98_37561106 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -96,10 +96,408 @@ juegodos/brujita.png")
 juegodos/caldero.png")
   loadSound("aplausos", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/sounds/aplausos.mp3")
-  loadSound("notification", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-common/sounds/notification.mp3")
-  loadSound("bark", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-common/sounds/bark.mp3")
+  //carga sonidos correctos
+  loadSound("pan", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pan.mp3")
+  loadSound("pato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pato.mp3")
+  loadSound("pala", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pala.mp3")
+  loadSound("pepino", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pepino.mp3")
+  loadSound("peine", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/peine.mp3")
+  loadSound("pino", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pino.mp3")
+  loadSound("sol", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/sol.mp3")
+  loadSound("nube", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/nube.mp3")
+  loadSound("bata", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/bata.mp3")
+  loadSound("buho", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/buho.mp3")
+  loadSound("leche", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/leche.mp3")
+  loadSound("mano", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/mano.mp3")
+  loadSound("pie", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pie.mp3")
+  loadSound("boca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/boca.mp3")
+  loadSound("foca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/foca.mp3")
+  loadSound("maiz", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/maiz.mp3")
+  loadSound("ojo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/ojo.mp3")
+  loadSound("cama", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cama.mp3")
+  loadSound("miel", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/miel.mp3")
+  loadSound("mulo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/mulo.mp3")
+  loadSound("pico", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pico.mp3")
+  loadSound("gallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/gallo.mp3")
+  loadSound("burro", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/burro.mp3")
+  loadSound("perro", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/perro.mp3")
+  loadSound("gato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/gato.mp3")
+  loadSound("vaca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/vaca.mp3")
+  loadSound("pajaro", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pajaro.mp3")
+  loadSound("leon", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/leon.mp3")
+  loadSound("tigre", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tigre.mp3")
+  loadSound("jirafa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/jirafa.mp3")
+  loadSound("elefante", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/elefante.mp3")
+  loadSound("mono", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/mono.mp3")
+  loadSound("avestruz", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/avestruz.mp3")
+  loadSound("gorila", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/gorila.mp3")
+  loadSound("cerdo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cerdo.mp3")
+  loadSound("ropa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/ropa.mp3")
+  loadSound("camisa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/camisa.mp3")
+  loadSound("camiseta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/camiseta.mp3")
+  loadSound("chaqueta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/chaqueta.mp3")
+  loadSound("pantalon", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pantalon.mp3")
+  loadSound("abrigo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/abrigo.mp3")
+  loadSound("calcetines", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/calcetines.mp3")
+  loadSound("zapato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/zapato.mp3")
+  loadSound("zapatilla", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/zapatilla.mp3")
+  loadSound("falda", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/falda.mp3")
+  loadSound("vestido", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/vestido.mp3")
+  loadSound("chubasquero", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/chubasquero.mp3")
+  loadSound("jersey", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/jersey.mp3")
+  loadSound("chaleco", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/chaleco.mp3")
+  loadSound("sopa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/sopa.mp3")
+  loadSound("galleta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/galleta.mp3")
+  loadSound("dulce", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/dulce.mp3")
+  loadSound("sal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/sal.mp3")
+  loadSound("silla", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/silla.mp3")
+  loadSound("television", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/television.mp3")
+  loadSound("lampara", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/lampara.mp3")
+  loadSound("cortinas", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cortinas.mp3")
+  loadSound("mueble", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/mueble.mp3")
+  loadSound("pared", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pared.mp3")
+  loadSound("aseo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/aseo.mp3")
+  loadSound("cocina", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cocina.mp3")
+  loadSound("dormitorio", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/dormitorio.mp3")
+  loadSound("tenedor", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tenedor.mp3")
+  loadSound("cuchara", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cuchara.mp3")
+  loadSound("ordenador", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/ordenador.mp3")
+  loadSound("juguetes", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/juguetes.mp3")
+  loadSound("pelota", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pelota.mp3")
+  loadSound("balancin", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/balancin.mp3")
+  loadSound("tobogan", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tobogan.mp3")
+  loadSound("parque", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/parque.mp3")
+  loadSound("chino", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/chino.mp3")
+  loadSound("churros", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/churros.mp3")
+  loadSound("chocolate", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/chocolate.mp3")
+  loadSound("vaso", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/vaso.mp3")
+  loadSound("plato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/plato.mp3")
+  loadSound("boligrafo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/boligrafo.mp3")
+  loadSound("lapiz", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/lapiz.mp3")
+  loadSound("goma", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/goma.mp3")
+  loadSound("pegamento", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pegamento.mp3")
+  loadSound("aro", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/aro.mp3")
+  loadSound("pizarra", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pizarra.mp3")
+  loadSound("tiza", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tiza.mp3")
+  loadSound("suelo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/suelo.mp3")
+  loadSound("bolso", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/bolso.mp3")
+  loadSound("mochila", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/mochila.mp3")
+  loadSound("paraguas", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/paraguas.mp3")
+  loadSound("fuente", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/fuente.mp3")
+  loadSound("indio", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/indio.mp3")
+  loadSound("seta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/seta.mp3")
+  loadSound("buzon", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/buzon.mp3")
+  loadSound("fuego", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/fuego.mp3")
+  loadSound("botella", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/botella.mp3")
+  loadSound("lobo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/lobo.mp3")
+  loadSound("piano", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/piano.mp3")
+  loadSound("guitarra", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/guitarra.mp3")
+  loadSound("payaso", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/payaso.mp3")
+  loadSound("avion", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/avion.mp3")
+  loadSound("coche", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/coche.mp3")
+  loadSound("delfin", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/delfin.mp3")
+  loadSound("patines", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/patines.mp3")
+  //carga sonidos incorrectos
+  loadSound("quitano", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/quitano.mp3")
+  loadSound("fuca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/fuca.mp3")
+  loadSound("galoche", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/galoche.mp3")
+  loadSound("codima", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/codima.mp3")
+  loadSound("nojado", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/nojado.mp3")
+  loadSound("buja", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/buja.mp3")
+  loadSound("niyaho", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/niyaho.mp3")
+  loadSound("dabure", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/dabure.mp3")
+  loadSound("haguilla", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/haguilla.mp3")
+  loadSound("rosuta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/rosuta.mp3")
+  loadSound("guepalo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/guepalo.mp3")
+  loadSound("keseto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/keseto.mp3")
+  loadSound("loguta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/loguta.mp3")
+  loadSound("cife", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cife.mp3")
+  loadSound("chapufo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/chapufo.mp3")
+  loadSound("pikinorra", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pikinorra.mp3")
+  loadSound("juzo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/juzo.mp3")
+  loadSound("lluva", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/lluva.mp3")
+  loadSound("xiqueza", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/xiqueza.mp3")
+  loadSound("tol", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tol.mp3")
+  loadSound("tube", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tube.mp3")
+  loadSound("plaba", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/plaba.mp3")
+  loadSound("tilla", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tilla.mp3")
+  loadSound("alo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/alo.mp3")
+  loadSound("blantu", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/blantu.mp3")
+  loadSound("pleba", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pleba.mp3")
+  loadSound("quinope", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/quinope.mp3")
+  loadSound("irlan", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/irlan.mp3")
+  loadSound("paltema", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/paltema.mp3")
+  loadSound("acteros", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/acteros.mp3")
+  loadSound("lamiz", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/lamiz.mp3")
+  loadSound("pimon", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pimon.mp3")
+  loadSound("romulador", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/romulador.mp3")
+  loadSound("education", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/education.mp3")
+  loadSound("ciolo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/ciolo.mp3")
+  loadSound("mocido", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/mocido.mp3")
+  loadSound("pama", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pama.mp3")
+  loadSound("polu", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/polu.mp3")
+  loadSound("vaco", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/vaco.mp3")
+  loadSound("patu", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/patu.mp3")
+  loadSound("molo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/molo.mp3")
+  loadSound("zoma", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/zoma.mp3")
+  loadSound("toli", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/toli.mp3")
+  loadSound("tolenio", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tolenio.mp3")
+  loadSound("yaso", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/yaso.mp3")
+  loadSound("selota", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/selota.mp3")
+  loadSound("togogan", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/togogan.mp3")
+  loadSound("tolumpio", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/tolumpio.mp3")
+  loadSound("testido", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/testido.mp3")
+  loadSound("salra", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/salra.mp3")
+  loadSound("buri", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/buri.mp3")
+  loadSound("faco", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/faco.mp3")
+  loadSound("leun", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/leun.mp3")
+  loadSound("eletate", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/eletate.mp3")
+  loadSound("nala", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/nala.mp3")
+  loadSound("nuno", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/nuno.mp3")
+  loadSound("sita", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/sita.mp3")
+  loadSound("sindoa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/sindoa.mp3")
+  loadSound("pirlo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pirlo.mp3")
+  loadSound("pun", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pun.mp3")
+  loadSound("beno", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/beno.mp3")
+  loadSound("ticera", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/ticera.mp3")
+  loadSound("pable", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pable.mp3")
+  loadSound("codina", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/codina.mp3")
+  loadSound("silon", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/silon.mp3")
+  loadSound("useo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/useo.mp3")
+  loadSound("curta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/curta.mp3")
+  loadSound("eslu", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/eslu.mp3")
+  loadSound("jale", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/jale.mp3")
+  loadSound("luli", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/luli.mp3")
+  loadSound("salepo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/salepo.mp3")
+  loadSound("todca", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/todca.mp3")
+  loadSound("calta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/calta.mp3")
+  loadSound("lolti", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/lolti.mp3")
+  loadSound("teledor", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/teledor.mp3")
+  loadSound("chucara", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/chucara.mp3")
+  loadSound("eschitorio", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/eschitorio.mp3")
+  loadSound("solfa", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/solfa.mp3")
+  loadSound("batera", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/batera.mp3")
+  loadSound("mani", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/mani.mp3")
+  loadSound("cabre", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cabre.mp3")
+  loadSound("puni", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/puni.mp3")
+  loadSound("trita", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/trita.mp3")
+  loadSound("picnel", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/picnel.mp3")
+  loadSound("docotora", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/docotora.mp3")
+  loadSound("pisicina", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/pisicina.mp3")
+  loadSound("cracol", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cracol.mp3")
+  loadSound("craeta", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/craeta.mp3")
+  loadSound("libretos", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/libretos.mp3")
+  loadSound("manaya", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/manaya.mp3")
+  loadSound("hurosan", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/hurosan.mp3")
+  loadSound("cirola", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cirola.mp3")
+  loadSound("cotema", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cotema.mp3")
+  loadSound("comeda", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/comeda.mp3")
+  loadSound("calonia", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/calonia.mp3")
+  loadSound("side", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/side.mp3")
+  loadSound("lurena", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/lurena.mp3")
+  loadSound("fitarra", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/fitarra.mp3")
+  loadSound("cubascero", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/cubascero.mp3")
+  loadSound("capato", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/juegodos/capato.mp3")
 
 
 
@@ -143,6 +541,10 @@ common/sounds/bark.mp3")
   var posBrujitaX = null;
   var posBrujitaY = null;
   var scaleBrujita = null;
+  var bgImage = null;
+  var bgAcierto = null;
+  var bgFallo = null;
+  var bgFinal = null;
 
 
 
@@ -186,6 +588,14 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");
 
   }else if (window.innerWidth > 375 && window.innerWidth <= 463){
     titleWidth = window.innerWidth;
@@ -226,6 +636,15 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.09
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5;
     posButtonRestY = window.innerHeight/50;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");
+
 
   }else if (window.innerWidth > 463 && window.innerWidth <= 576){
     titleWidth = window.innerWidth;
@@ -239,9 +658,9 @@ common/sounds/bark.mp3")
     scaleBurbuja = 0.13;
     sizePalabras = 35;
     widthPalabras = 250;
-    posPalabra_unoX = window.innerWidth/6;
+    posPalabra_unoX = window.innerWidth/8;
     posPalabra_unoY = window.innerHeight/2;
-    posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6;
+    posPalabra_dosX = window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/6 + window.innerWidth/8;
     posPalabra_dosY = window.innerHeight/2;
     scaleCaldero = 0.3;
     posCalderoX = window.innerWidth/3.3;
@@ -266,6 +685,15 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.1;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.8;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");
+
   }else if (window.innerWidth > 576 && window.innerWidth <= 768){
     titleWidth = window.innerWidth;
     titleSize = 40;
@@ -305,6 +733,15 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.1;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");
+
   }else if (window.innerWidth > 768 && window.innerWidth <= 992){
     //tablet
     titleWidth = window.innerWidth;
@@ -345,6 +782,15 @@ common/sounds/bark.mp3")
     scaleButtonRest =0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.6;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-desktop-1920.jpg");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
+
   }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
     titleWidth = window.innerWidth-45;
     titleSize = 45;
@@ -384,6 +830,14 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.13;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-desktop-1920.jpg");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
   }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
     titleWidth = window.innerWidth-45;
     titleSize = 50;
@@ -423,6 +877,14 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.14;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-desktop-1920.jpg");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
   }else if (window.innerWidth > 1400){
     titleWidth = window.innerWidth-100;
     titleSize = 60;
@@ -462,6 +924,14 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.25;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/castillo-bg-desktop-1920.jpg");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
   }
 
 
@@ -497,19 +967,52 @@ common/sounds/bark.mp3")
   var auxFallo9 = 0;
   var auxFallo10 = 0;
 
+//funcion para controlar los audios y que no se hagan muchos clicks repetidamente
+  
+  let resetAudio1 = 1;
+  let resetAudio2 = 1;
+  var reloj1;
+  var reloj2;
 
-  let totalTime = 10;
-  let resetAudio = 1;
 
-  function updateClock() {
-    if (totalTime == 0) {
-      resetAudio = 1;
-    } else {
-      totalTime -= 1;
-      resetAudio = 0;
-      setTimeout('updateClock()', 1000);
-    }
+  function detenerse1(){
+    clearInterval(reloj1);
   }
+
+  function detenerse2(){
+    clearInterval(reloj2);
+  }
+
+  function clock1(){
+    let totalTime1 = 0;
+
+    reloj1 = setInterval(function(){
+      if(totalTime1 == 5){
+        totalTime1 = 0;
+        resetAudio1 = 1;
+        detenerse1();
+      }else{
+        resetAudio1 = 0;
+      }
+      totalTime1++;
+    },1000);
+  }
+
+  function clock2(){
+    let totalTime2 = 0;
+
+    reloj2 = setInterval(function(){
+      if(totalTime2 == 5){
+        totalTime2 = 0;
+        resetAudio2 = 1;
+        detenerse2();
+      }else{
+        resetAudio2 = 0;
+      }
+      totalTime2++;
+    },1000);
+  }
+
 
   //Funcion para numeros aleatorios
   function random(min, max) {
@@ -572,6 +1075,10 @@ common/sounds/bark.mp3")
 ;
   var arrayPalFalsas = <?php echo json_encode($_smarty_tpl->tpl_vars['arrPalabrasFalsas']->value);?>
 ;
+  var arrSonidosCorrectos = <?php echo json_encode($_smarty_tpl->tpl_vars['arrSonidosCorrectos']->value);?>
+;
+  var arrSonidosFalsos = <?php echo json_encode($_smarty_tpl->tpl_vars['arrSonidosFalsos']->value);?>
+;
   var cont = 1;
 
 
@@ -606,7 +1113,45 @@ common/sounds/bark.mp3")
   var palabraFalsa9 = arrayPalFalsas[level9];
   var palabraFalsa10 = arrayPalFalsas[level10];
 
+  var sonidoCorrecto1 =  arrSonidosCorrectos[level1];
+  var sonidoCorrecto2 =  arrSonidosCorrectos[level2];
+  var sonidoCorrecto3 =  arrSonidosCorrectos[level3];
+  var sonidoCorrecto4 =  arrSonidosCorrectos[level4];
+  var sonidoCorrecto5 =  arrSonidosCorrectos[level5];
+  var sonidoCorrecto6 =  arrSonidosCorrectos[level6];
+  var sonidoCorrecto7 =  arrSonidosCorrectos[level7];
+  var sonidoCorrecto8 =  arrSonidosCorrectos[level8];
+  var sonidoCorrecto9 =  arrSonidosCorrectos[level9];
+  var sonidoCorrecto10 =  arrSonidosCorrectos[level10];
+  var sonidoFalso1 = arrSonidosFalsos[level1];
+  var sonidoFalso2 = arrSonidosFalsos[level2];
+  var sonidoFalso3 = arrSonidosFalsos[level3];
+  var sonidoFalso4 = arrSonidosFalsos[level4];
+  var sonidoFalso5 = arrSonidosFalsos[level5];
+  var sonidoFalso6 = arrSonidosFalsos[level6];
+  var sonidoFalso7 = arrSonidosFalsos[level7];
+  var sonidoFalso8 = arrSonidosFalsos[level8];
+  var sonidoFalso9 = arrSonidosFalsos[level9];
+  var sonidoFalso10 = arrSonidosFalsos[level10];
+
   scene(1, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -760,14 +1305,17 @@ common/sounds/bark.mp3")
 
     onClick("correct", (obj) => {
 
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto1)
+        clock1();
       }
+      
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso1)
+        clock2();
       }
     });
 
@@ -781,6 +1329,23 @@ common/sounds/bark.mp3")
 
 
   scene(2, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -934,15 +1499,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto2)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso2)
+        clock2();
       }
     });
 
@@ -955,6 +1521,23 @@ common/sounds/bark.mp3")
   });
 
   scene(3, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -1108,15 +1691,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto3)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso3)
+        clock2();
       }
     });
 
@@ -1129,6 +1713,23 @@ common/sounds/bark.mp3")
   });
 
   scene(4, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -1282,15 +1883,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto4)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso4)
+        clock2();
       }
     });
 
@@ -1303,6 +1905,23 @@ common/sounds/bark.mp3")
   });
 
   scene(5, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -1456,15 +2075,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto5)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso5)
+        clock2();
       }
     });
 
@@ -1477,6 +2097,23 @@ common/sounds/bark.mp3")
   });
 
   scene(6, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -1630,15 +2267,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto6)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso6)
+        clock2();
       }
     });
 
@@ -1651,6 +2289,23 @@ common/sounds/bark.mp3")
   });
 
   scene(7, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -1804,15 +2459,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto7)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso7)
+        clock2();
       }
     });
 
@@ -1825,6 +2481,23 @@ common/sounds/bark.mp3")
   });
 
   scene(8, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -1978,18 +2651,18 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto8)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso8)
+        clock2();
       }
     });
-
 
     onMouseRelease(() => {
       curDraggin = null
@@ -1999,6 +2672,23 @@ common/sounds/bark.mp3")
   });
 
   scene(9, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -2152,15 +2842,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto9)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso9)
+        clock2();
       }
     });
 
@@ -2173,6 +2864,23 @@ common/sounds/bark.mp3")
   });
 
   scene(10, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Arrastre la burbuja con la palabra correcta hacia el caldero", {
         size: titleSize,
@@ -2326,15 +3034,16 @@ common/sounds/bark.mp3")
     }
 
     onClick("correct", (obj) => {
-
-      if (resetAudio == 1) {
-        play("notification")
+      if (resetAudio1 == 1) {
+        play(sonidoCorrecto10)
+        clock1();
       }
     });
 
     onClick("incorrect", (obj) => {
-      if (resetAudio == 1) {
-        play("bark")
+      if (resetAudio2 == 1) {
+        play(sonidoFalso10)
+        clock2();
       }
     });
 
@@ -2349,6 +3058,24 @@ common/sounds/bark.mp3")
 
 
   scene("correct", () => {
+
+
+    let background = add([
+      sprite("bgAcierto"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!CORRECTO!", {
         size: sizeAcierto,
@@ -2408,6 +3135,23 @@ common/sounds/bark.mp3")
 
 
   scene("incorrect", () => {
+
+    let background = add([
+      sprite("bgFallo"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!HAS FALLADO!", {
         size: sizeFallo,
@@ -2466,6 +3210,22 @@ common/sounds/bark.mp3")
 
 
   scene("final", () => {
+
+    let background = add([
+      sprite("bgFinal"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
 
     add([
       text("!HAS ACABADO!", {

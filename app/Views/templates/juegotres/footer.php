@@ -171,7 +171,6 @@ kaboom();
   loadSound("aplausos", "{$spriteurl}common/sounds/aplausos.mp3")
   loadSound("notification", "{$spriteurl}common/sounds/notification.mp3")
   loadSound("bark", "{$spriteurl}common/sounds/bark.mp3")
-  let bgImage = await loadSprite("bg", "{$spriteurl}common/fondo-juegos.jpg");
 
   //Responsive
 
@@ -222,6 +221,7 @@ kaboom();
   var widthFallo = null;
   var posTextFalloX = null;
   var posTextFalloY = null;
+  var bgImage = null;
 
 
 
@@ -274,6 +274,7 @@ kaboom();
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/30;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/buho-bg-mobile-640.jpg");
   }else if (window.innerWidth > 375 && window.innerWidth <= 463){
     titleWidth = window.innerWidth;
     titleSize = 25;
@@ -322,6 +323,7 @@ kaboom();
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/30;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/buho-bg-mobile-640.jpg");
   }else if (window.innerWidth > 463 && window.innerWidth <= 576){
     titleWidth = window.innerWidth;
     titleSize = 30;
@@ -370,6 +372,7 @@ kaboom();
     scaleButtonRest = 0.09;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.4;
     posButtonRestY = window.innerHeight/30;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/buho-bg-mobile-640.jpg");
   }else if (window.innerWidth > 576 && window.innerWidth <= 768){
     titleWidth = window.innerWidth-50;
     titleSize = 36;
@@ -418,6 +421,7 @@ kaboom();
     scaleButtonRest = 0.14;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/40;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/buho-bg-mobile-1280.jpg");
   }else if (window.innerWidth > 768 && window.innerWidth <= 992){
     //tablet
     titleWidth = window.innerWidth-60;
@@ -467,6 +471,7 @@ kaboom();
     scaleButtonRest = 0.14;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/paisaje-bg-desktop-1280.png");
   }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
     titleWidth = window.innerWidth-60;
     titleSize = 43;
@@ -515,6 +520,7 @@ kaboom();
     scaleButtonRest = 0.16;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/paisaje-bg-desktop-1280.png");
   }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
     titleWidth = window.innerWidth-100;
     titleSize = 43;
@@ -563,6 +569,7 @@ kaboom();
     scaleButtonRest = 0.18;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/paisaje-bg-desktop-1280.png");
   }else if (window.innerWidth > 1400){
     //desktop
     titleWidth = window.innerWidth-300;
@@ -612,7 +619,57 @@ kaboom();
     scaleButtonRest = 0.2;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/paisaje-bg-desktop-1920.png");
   }
+
+
+  //funcion para controlar los audios y que no se hagan muchos clicks repetidamente
+  
+  let resetAudio1 = 1;
+  let resetAudio2 = 1;
+  var reloj1;
+  var reloj2;
+
+
+  function detenerse1(){
+    clearInterval(reloj1);
+  }
+
+  function detenerse2(){
+    clearInterval(reloj2);
+  }
+
+  function clock1(){
+    let totalTime1 = 0;
+
+    reloj1 = setInterval(function(){
+      if(totalTime1 == 5){
+        totalTime1 = 0;
+        resetAudio1 = 1;
+        detenerse1();
+      }else{
+        resetAudio1 = 0;
+      }
+      totalTime1++;
+    },1000);
+  }
+
+  function clock2(){
+    let totalTime2 = 0;
+
+    reloj2 = setInterval(function(){
+      if(totalTime2 == 5){
+        totalTime2 = 0;
+        resetAudio2 = 1;
+        detenerse2();
+      }else{
+        resetAudio2 = 0;
+      }
+      totalTime2++;
+    },1000);
+  }
+
+
 
 
   //Funcion para numeros aleatorios
@@ -848,13 +905,21 @@ kaboom();
         pos(posRespuesta2X, posRespuesta2Y),
       ]);
 
-      onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno1)
-      });
 
-      onClick("sonido2", (obj) => {
+
+    onClick("sonido1", (obj) => {
+      if (resetAudio1 == 1) {
+        play(sonidoCorrectaUno1)
+        clock1();
+      }
+    });
+
+    onClick("sonido2", (obj) => {
+      if (resetAudio2 == 1) {
         play(sonidoCorrectaDos1)
-      });
+        clock2();
+      }
+    });
 
     }else{
        // add character to screen, from a list of components
@@ -915,11 +980,17 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno1)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno1)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos1)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos1)
+          clock2();
+        }
       });
     }
 
@@ -960,6 +1031,23 @@ kaboom();
 
   
   scene(2, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -1027,12 +1115,19 @@ kaboom();
         pos(posRespuesta2X, posRespuesta2Y),
       ]);
 
+
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno2)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno2)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos2)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos2)
+          clock2();
+        }
       });
 
     }else{
@@ -1094,12 +1189,19 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno2)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno2)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos2)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos2)
+          clock2();
+        }
       });
+
     }
 
     
@@ -1152,6 +1254,23 @@ kaboom();
 
 
   scene(3, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -1220,11 +1339,17 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno3)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno3)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos3)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos3)
+          clock2();
+        }
       });
 
     }else{
@@ -1286,11 +1411,17 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno3)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno3)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos3)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos3)
+          clock2();
+        }
       });
     }
 
@@ -1343,6 +1474,23 @@ kaboom();
 
 
   scene(4, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -1411,11 +1559,17 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno4)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno4)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos4)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos4)
+          clock2();
+        }
       });
 
     }else{
@@ -1477,12 +1631,19 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno4)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno4)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos4)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos4)
+          clock2();
+        }
       });
+
     }
 
     
@@ -1535,6 +1696,23 @@ kaboom();
 
 
   scene(5, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -1603,11 +1781,17 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno5)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno5)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos5)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos5)
+          clock2();
+        }
       });
 
     }else{
@@ -1669,12 +1853,19 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno5)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno5)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos5)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos5)
+          clock2();
+        }
       });
+
     }
 
     add([
@@ -1726,6 +1917,23 @@ kaboom();
 
 
   scene(6, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -1794,11 +2002,17 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno6)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno6)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos6)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos6)
+          clock2();
+        }
       });
 
     }else{
@@ -1860,12 +2074,19 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno6)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno6)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos6)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos6)
+          clock2();
+        }
       });
+
     }
 
     add([
@@ -1917,6 +2138,24 @@ kaboom();
 
 
   scene(7, () => {
+
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -1985,11 +2224,17 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno7)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno7)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos7)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos7)
+          clock2();
+        }
       });
 
     }else{
@@ -2051,11 +2296,17 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno7)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno7)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos7)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos7)
+          clock2();
+        }
       });
     }
 
@@ -2108,6 +2359,24 @@ kaboom();
 
 
   scene(8, () => {
+
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -2176,11 +2445,17 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno8)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno8)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos8)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos8)
+          clock2();
+        }
       });
 
     }else{
@@ -2242,12 +2517,19 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno8)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno8)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos8)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos8)
+          clock2();
+        }
       });
+
     }
 
     add([
@@ -2299,6 +2581,24 @@ kaboom();
 
 
   scene(9, () => {
+
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -2367,12 +2667,19 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno9)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno9)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos9)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos9)
+          clock2();
+        }
       });
+
 
     }else{
        // add character to screen, from a list of components
@@ -2433,12 +2740,19 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno9)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno9)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos9)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos9)
+          clock2();
+        }
       });
+
     }
 
     add([
@@ -2490,6 +2804,24 @@ kaboom();
 
 
   scene(10, () => {
+
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("Seleccione si las siguientes dos palabras riman entre ellas:", {
         size: titleSize,
@@ -2558,11 +2890,17 @@ kaboom();
       ]);
 
       onClick("sonido1", (obj) => {
-        play(sonidoCorrectaUno10)
+        if (resetAudio1 == 1) {
+          play(sonidoCorrectaUno10)
+          clock1();
+        }
       });
 
       onClick("sonido2", (obj) => {
-        play(sonidoCorrectaDos10)
+        if (resetAudio2 == 1) {
+          play(sonidoCorrectaDos10)
+          clock2();
+        }
       });
 
     }else{
@@ -2624,12 +2962,19 @@ kaboom();
       ]);
 
       onClick("sonido3", (obj) => {
-        play(sonidoFalsaUno10)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaUno10)
+          clock1();
+        }
       });
 
       onClick("sonido4", (obj) => {
-        play(sonidoFalsaDos10)
+        if (resetAudio2 == 1) {
+          play(sonidoFalsaDos10)
+          clock2();
+        }
       });
+
     }
     
     add([
@@ -2694,7 +3039,7 @@ kaboom();
       ]);
     }
    
-    add([
+/*     add([
       'buttonprev',
       sprite("buttonprev"),
       area(),
@@ -2708,21 +3053,21 @@ kaboom();
       area(),
       pos(posButtonRestX, posButtonRestY),
       scale(scaleButtonRest)
-    ]);
+    ]); */
 
     onClick("buttonnext", () => {
       cont++
       go(cont);
     });
     
-    onClick("buttonprev", () => {
+/*     onClick("buttonprev", () => {
       go(cont);
     });
    
     onClick("buttonToInit", () => {
       cont = 1;
       go(cont);
-    });
+    }); */
   });
 
 
@@ -2753,7 +3098,7 @@ kaboom();
       ]);
     }
     
-    add([
+/*     add([
       'buttonprev',
       sprite("buttonprev"),
       area(),
@@ -2767,20 +3112,20 @@ kaboom();
       area(),
       pos(posButtonRestX, posButtonRestY),
       scale(scaleButtonRest)
-    ]);
+    ]); */
 
     onClick("buttonnext", () => {
       cont++;
       go(cont);
     });
 
-    onClick("buttonprev", () => {
+/*     onClick("buttonprev", () => {
       go(cont);
     });
     onClick("buttonToInit", () => {
       cont = 1;
       go(cont);
-    });
+    }); */
   });
 
   scene("final", () => {

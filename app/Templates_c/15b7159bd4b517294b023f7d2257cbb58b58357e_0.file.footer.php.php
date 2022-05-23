@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-22 11:48:23
+/* Smarty version 4.1.1, created on 2022-05-23 09:49:41
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegouno\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_628a695722e019_66060780',
+  'unifunc' => 'content_628b9f0522a377_87881058',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '15b7159bd4b517294b023f7d2257cbb58b58357e' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegouno\\footer.php',
-      1 => 1653238096,
+      1 => 1653316328,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_628a695722e019_66060780 (Smarty_Internal_Template $_smarty_tpl) {
+function content_628b9f0522a377_87881058 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -259,6 +259,9 @@ common/sounds/aplausos.mp3")
   var posBrujitaX = null;
   var posBrujitaY = null;
   var scaleBrujita = null;
+  var bgImage = null;
+  var bgAcierto = null;
+  var bgFallo = null;
 
 
 
@@ -299,6 +302,12 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
 
   }else if (window.innerWidth > 375 && window.innerWidth <= 463){
     titleWidth = window.innerWidth;
@@ -336,6 +345,12 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
   }else if (window.innerWidth > 463 && window.innerWidth <= 576){
     titleWidth = window.innerWidth;
     titleSize = 35;
@@ -372,6 +387,12 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
   }else if (window.innerWidth > 576 && window.innerWidth <= 767){
     titleWidth = window.innerWidth;
     titleSize = 45;
@@ -408,6 +429,12 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
   }else if (window.innerWidth > 767 && window.innerWidth <= 992){
     //tablet
     titleWidth = window.innerWidth;
@@ -451,6 +478,8 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/naranja-bg-desktop-1920.png");
   }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
     titleWidth = window.innerWidth;
     titleSize = 50;
@@ -493,6 +522,8 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/naranja-bg-desktop-1920.png");
   }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
     titleWidth = window.innerWidth;
     titleSize = 50;
@@ -535,6 +566,8 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/naranja-bg-desktop-1920.png");
   }else if (window.innerWidth > 1400){
     //desktop
     titleWidth = window.innerWidth;
@@ -578,6 +611,8 @@ common/sounds/aplausos.mp3")
     scaleButtonRest = 0.15;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/naranja-bg-desktop-1920.png");
     
   }
 
@@ -687,6 +722,23 @@ common/sounds/aplausos.mp3")
   var aux10 = 0;
 
   scene(1, () => {
+
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
 
     add([
       text(textoInicial1, {
@@ -820,6 +872,23 @@ common/sounds/aplausos.mp3")
   });
 
   scene(2, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial2, {
@@ -968,6 +1037,23 @@ common/sounds/aplausos.mp3")
 
   scene(3, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial3, {
         size: titleSize,
@@ -1113,6 +1199,23 @@ common/sounds/aplausos.mp3")
   });
 
   scene(4, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial4, {
@@ -1260,6 +1363,23 @@ common/sounds/aplausos.mp3")
 
   scene(5, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial5, {
         size: titleSize,
@@ -1405,6 +1525,23 @@ common/sounds/aplausos.mp3")
   });
 
   scene(6, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial6, {
@@ -1552,6 +1689,23 @@ common/sounds/aplausos.mp3")
 
   scene(7, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial7, {
         size: titleSize,
@@ -1697,6 +1851,23 @@ common/sounds/aplausos.mp3")
   });
 
   scene(8, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial8, {
@@ -1844,6 +2015,23 @@ common/sounds/aplausos.mp3")
 
   scene(9, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial9, {
         size: titleSize,
@@ -1989,6 +2177,24 @@ common/sounds/aplausos.mp3")
   });
 
   scene(10, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial10, {
         size: titleSize,
@@ -2121,6 +2327,23 @@ common/sounds/aplausos.mp3")
   //Escenas de acierto
 
   scene("correct", () => {
+
+    let background = add([
+      sprite("bgAcierto"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!CORRECTO!", {
         size: sizeAcierto,
@@ -2180,6 +2403,23 @@ common/sounds/aplausos.mp3")
 
 
   scene("incorrect", () => {
+
+    let background = add([
+      sprite("bgFallo"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!HAS FALLADO!", {
         size: sizeFallo,
@@ -2281,9 +2521,9 @@ common/sounds/aplausos.mp3")
         success: function(data){
         
           if(data.respuesta === 'si'){
-            console.log('datos de juego enviados');
+           
           }else if(data.respuesta === 'no'){
-            console.log('datos de juego no enviados');
+           
           }
         }   
     });

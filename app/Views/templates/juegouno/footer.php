@@ -158,6 +158,9 @@
   var posBrujitaX = null;
   var posBrujitaY = null;
   var scaleBrujita = null;
+  var bgImage = null;
+  var bgAcierto = null;
+  var bgFallo = null;
 
 
 
@@ -198,6 +201,9 @@
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
 
   }else if (window.innerWidth > 375 && window.innerWidth <= 463){
     titleWidth = window.innerWidth;
@@ -235,6 +241,9 @@
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
   }else if (window.innerWidth > 463 && window.innerWidth <= 576){
     titleWidth = window.innerWidth;
     titleSize = 35;
@@ -271,6 +280,9 @@
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
   }else if (window.innerWidth > 576 && window.innerWidth <= 767){
     titleWidth = window.innerWidth;
     titleSize = 45;
@@ -307,6 +319,9 @@
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
   }else if (window.innerWidth > 767 && window.innerWidth <= 992){
     //tablet
     titleWidth = window.innerWidth;
@@ -350,6 +365,7 @@
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
   }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
     titleWidth = window.innerWidth;
     titleSize = 50;
@@ -392,6 +408,7 @@
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
   }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
     titleWidth = window.innerWidth;
     titleSize = 50;
@@ -434,6 +451,7 @@
     scaleButtonRest = 0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
   }else if (window.innerWidth > 1400){
     //desktop
     titleWidth = window.innerWidth;
@@ -477,6 +495,7 @@
     scaleButtonRest = 0.15;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
     
   }
 
@@ -580,6 +599,23 @@
   var aux10 = 0;
 
   scene(1, () => {
+
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
 
     add([
       text(textoInicial1, {
@@ -713,6 +749,23 @@
   });
 
   scene(2, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial2, {
@@ -861,6 +914,23 @@
 
   scene(3, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial3, {
         size: titleSize,
@@ -1006,6 +1076,23 @@
   });
 
   scene(4, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial4, {
@@ -1153,6 +1240,23 @@
 
   scene(5, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial5, {
         size: titleSize,
@@ -1298,6 +1402,23 @@
   });
 
   scene(6, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial6, {
@@ -1445,6 +1566,23 @@
 
   scene(7, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial7, {
         size: titleSize,
@@ -1590,6 +1728,23 @@
   });
 
   scene(8, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
 
     add([
       text(textoInicial8, {
@@ -1737,6 +1892,23 @@
 
   scene(9, () => {
 
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial9, {
         size: titleSize,
@@ -1882,6 +2054,24 @@
   });
 
   scene(10, () => {
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
     add([
       text(textoInicial10, {
         size: titleSize,
@@ -2014,6 +2204,23 @@
   //Escenas de acierto
 
   scene("correct", () => {
+
+    let background = add([
+      sprite("bgAcierto"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!CORRECTO!", {
         size: sizeAcierto,
@@ -2073,6 +2280,23 @@
 
 
   scene("incorrect", () => {
+
+    let background = add([
+      sprite("bgFallo"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!HAS FALLADO!", {
         size: sizeFallo,
