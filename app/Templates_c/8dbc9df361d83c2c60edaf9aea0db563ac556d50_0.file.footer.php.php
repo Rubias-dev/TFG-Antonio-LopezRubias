@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-23 15:20:32
+/* Smarty version 4.1.1, created on 2022-05-24 13:34:36
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegotres\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_628bec90c61146_26884612',
+  'unifunc' => 'content_628d253c81bfb9_81763574',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '8dbc9df361d83c2c60edaf9aea0db563ac556d50' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegotres\\footer.php',
-      1 => 1653337230,
+      1 => 1653417273,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_628bec90c61146_26884612 (Smarty_Internal_Template $_smarty_tpl) {
+function content_628d253c81bfb9_81763574 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -91,12 +91,10 @@ common/restart.png")
 juegodos/brujita.png")
   loadSprite("botonSonido", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/botonSonido.png")
+  loadSprite("botonSalir", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/botonSalir.png")
 
-
-
-
-
-
+  //Carga de sonidos
   loadSound("queso", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/sounds/juegotres/queso.mp3")
   loadSound("lobo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -313,15 +311,13 @@ common/sounds/juegotres/luz.mp3")
 common/sounds/juegotres/caliente.mp3")
   loadSound("columpio", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/sounds/juegotres/columpio.mp3")
-
-
-
   loadSound("aplausos", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/sounds/aplausos.mp3")
-  loadSound("notification", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-common/sounds/notification.mp3")
-  loadSound("bark", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-common/sounds/bark.mp3")
+  loadSound("incorrecto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/incorrecto.mp3")
+  loadSound("fanfarria", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/sounds/fanfarria.mp3")
+
 
   //Responsive
 
@@ -373,7 +369,16 @@ common/sounds/bark.mp3")
   var posTextFalloX = null;
   var posTextFalloY = null;
   var bgImage = null;
-
+  var bgAcierto = null;
+  var bgFallo = null;
+  var bgFinal = null;
+  var sizeFinal = null;
+  var widthFinal = null;
+  var posTextFinalX = null;
+  var posTextFinalY = null;
+  var posButtonSalirX = null;
+  var posButtonSalirY = null;
+  var scaleButtonSalir = null;
 
 
  if (window.innerWidth <= 375){
@@ -425,8 +430,21 @@ common/sounds/bark.mp3")
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/30;
+    sizeFinal = 35;
+    widthFinal = 400;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.4;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
-common/buho-bg-mobile-640.jpg");
+common/buho-bg-mobile-640.jpg")
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");;
   }else if (window.innerWidth > 375 && window.innerWidth <= 463){
     titleWidth = window.innerWidth;
     titleSize = 25;
@@ -475,8 +493,21 @@ common/buho-bg-mobile-640.jpg");
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/30;
+    sizeFinal = 50;
+    widthFinal = 450;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.6;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/buho-bg-mobile-640.jpg");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");
   }else if (window.innerWidth > 463 && window.innerWidth <= 576){
     titleWidth = window.innerWidth;
     titleSize = 30;
@@ -525,8 +556,21 @@ common/buho-bg-mobile-640.jpg");
     scaleButtonRest = 0.09;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.4;
     posButtonRestY = window.innerHeight/30;
+    sizeFinal = 60;
+    widthFinal = 560;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.7;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/buho-bg-mobile-640.jpg");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");
   }else if (window.innerWidth > 576 && window.innerWidth <= 768){
     titleWidth = window.innerWidth-50;
     titleSize = 36;
@@ -575,8 +619,21 @@ common/buho-bg-mobile-640.jpg");
     scaleButtonRest = 0.14;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/40;
+    sizeFinal = 70;
+    widthFinal = 700;
+    posTextFinalX = window.innerWidth/8;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.9;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/buho-bg-mobile-1280.jpg");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-mobile-640.png");
   }else if (window.innerWidth > 768 && window.innerWidth <= 992){
     //tablet
     titleWidth = window.innerWidth-60;
@@ -626,8 +683,21 @@ common/buho-bg-mobile-1280.jpg");
     scaleButtonRest = 0.14;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 65;
+    widthFinal = 700;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.8;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.7;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/paisaje-bg-desktop-1280.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
   }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
     titleWidth = window.innerWidth-60;
     titleSize = 43;
@@ -676,8 +746,21 @@ common/paisaje-bg-desktop-1280.png");
     scaleButtonRest = 0.16;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 75;
+    widthFinal = 900;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.7;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.8;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/paisaje-bg-desktop-1280.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
   }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
     titleWidth = window.innerWidth-100;
     titleSize = 43;
@@ -726,8 +809,21 @@ common/paisaje-bg-desktop-1280.png");
     scaleButtonRest = 0.18;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 90;
+    widthFinal = 1200;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.65;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.9;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/paisaje-bg-desktop-1280.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
   }else if (window.innerWidth > 1400){
     //desktop
     titleWidth = window.innerWidth-300;
@@ -777,8 +873,21 @@ common/paisaje-bg-desktop-1280.png");
     scaleButtonRest = 0.2;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 100;
+    widthFinal = 1400;
+    posTextFinalX = window.innerWidth/3.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.46;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 1;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/paisaje-bg-desktop-1920.png");
+    bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/final-bg-desktop-1920.jpg");
   }
 
 
@@ -802,7 +911,7 @@ common/paisaje-bg-desktop-1920.png");
     let totalTime1 = 0;
 
     reloj1 = setInterval(function(){
-      if(totalTime1 == 5){
+      if(totalTime1 == 2){
         totalTime1 = 0;
         resetAudio1 = 1;
         detenerse1();
@@ -817,7 +926,7 @@ common/paisaje-bg-desktop-1920.png");
     let totalTime2 = 0;
 
     reloj2 = setInterval(function(){
-      if(totalTime2 == 5){
+      if(totalTime2 == 2){
         totalTime2 = 0;
         resetAudio2 = 1;
         detenerse2();
@@ -828,7 +937,27 @@ common/paisaje-bg-desktop-1920.png");
     },1000);
   }
 
+  let pulsarBoton = 0;
+  var reloj;
 
+  function detenerse(){
+    clearInterval(reloj);
+  }
+
+  function clock(){
+    let totalTime = 0;
+
+    reloj = setInterval(function(){
+      if(totalTime == 3){
+        totalTime = 0;
+        pulsarBoton = 1;
+        detenerse();
+      }else{
+        pulsarBoton = 0;
+      }
+      totalTime++;
+    },1000);
+  }
 
 
   //Funcion para numeros aleatorios
@@ -1162,19 +1291,6 @@ common/paisaje-bg-desktop-1920.png");
       });
     }
 
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
@@ -1372,33 +1488,6 @@ common/paisaje-bg-desktop-1920.png");
 
     }
 
-    
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
-
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
@@ -1592,32 +1681,6 @@ common/paisaje-bg-desktop-1920.png");
         }
       });
     }
-
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
 
     onClick("correct", (obj) => {
       play("aplausos")
@@ -1814,32 +1877,7 @@ common/paisaje-bg-desktop-1920.png");
 
     }
 
-    
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
+  
 
     onClick("correct", (obj) => {
       play("aplausos")
@@ -2036,32 +2074,6 @@ common/paisaje-bg-desktop-1920.png");
 
     }
 
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
-
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
@@ -2256,32 +2268,6 @@ common/paisaje-bg-desktop-1920.png");
       });
 
     }
-
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
 
     onClick("correct", (obj) => {
       play("aplausos")
@@ -2478,32 +2464,6 @@ common/paisaje-bg-desktop-1920.png");
       });
     }
 
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
-
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
@@ -2699,32 +2659,6 @@ common/paisaje-bg-desktop-1920.png");
       });
 
     }
-
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
 
     onClick("correct", (obj) => {
       play("aplausos")
@@ -2923,32 +2857,6 @@ common/paisaje-bg-desktop-1920.png");
 
     }
 
-    add([
-      'buttonnextgame',
-      sprite("buttonnext"),
-      area(),
-      pos(buttonNextGameX, buttonNextGameY),
-      scale(scaleButtonNextGame)
-    ]);
-
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-    
-    onClick("buttonnextgame", () => {
-      cont++;
-      go(cont);
-    });
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
-
     onClick("correct", (obj) => {
       play("aplausos")
       go("correct");
@@ -3145,19 +3053,6 @@ common/paisaje-bg-desktop-1920.png");
 
     }
     
-    add([
-      'buttonprevgame',
-      sprite("buttonprev"),
-      area(),
-      pos(buttonPrevGameX, buttonPrevGameY),
-      scale(scaleButtonPrevGame)
-    ]);
-
-    onClick("buttonprevgame", () => {
-      cont--;
-      go(cont);
-    });
-
     onClick("correct", (obj) => {
       play("aplausos")
       go("final");
@@ -3181,6 +3076,26 @@ common/paisaje-bg-desktop-1920.png");
 
   
   scene("correct", () => {
+
+
+    clock();
+    play("aplausos")
+    let background = add([
+      sprite("bgAcierto"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!CORRECTO!", {
         size: sizeAcierto,
@@ -3224,8 +3139,10 @@ common/paisaje-bg-desktop-1920.png");
     ]); */
 
     onClick("buttonnext", () => {
-      cont++
+      if(pulsarBoton == 1){
+      cont++;
       go(cont);
+      }
     });
     
 /*     onClick("buttonprev", () => {
@@ -3240,6 +3157,25 @@ common/paisaje-bg-desktop-1920.png");
 
 
   scene("incorrect", () => {
+
+    clock();
+    play("incorrecto")
+    let background = add([
+      sprite("bgFallo"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
     add([
       text("!HAS FALLADO!", {
         size: sizeFallo,
@@ -3283,8 +3219,10 @@ common/paisaje-bg-desktop-1920.png");
     ]); */
 
     onClick("buttonnext", () => {
+      if(pulsarBoton == 1){
       cont++;
       go(cont);
+      }
     });
 
 /*     onClick("buttonprev", () => {
@@ -3297,6 +3235,23 @@ common/paisaje-bg-desktop-1920.png");
   });
 
   scene("final", () => {
+
+    play("fanfarria")
+    let background = add([
+      sprite("bgFinal"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
 
     add([
       text("!HAS ACABADO!", {
@@ -3314,6 +3269,20 @@ common/paisaje-bg-desktop-1920.png");
       scale(scaleBrujita),
       solid()
     ]);
+
+    add([
+      'botonSalir',
+      sprite("botonSalir"),
+      area(),
+      pos(posButtonSalirX, posButtonSalirY),
+      scale(scaleButtonSalir)
+    ]);
+
+
+    onClick("botonSalir", (obj) => {
+      window.location.assign(base_url + 'home');
+    });
+
 
     var $sendArray = {};
 

@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-23 15:47:42
+/* Smarty version 4.1.1, created on 2022-05-24 05:12:45
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegodos\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_628bf2ee305e98_37561106',
+  'unifunc' => 'content_628caf9d30d219_65954899',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '96e1988dcc5466b83ededb8fd290f0e7d7e7cb34' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegodos\\footer.php',
-      1 => 1653338854,
+      1 => 1653387160,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_628bf2ee305e98_37561106 (Smarty_Internal_Template $_smarty_tpl) {
+function content_628caf9d30d219_65954899 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -94,6 +94,8 @@ juegodos/burbuja.png")
 juegodos/brujita.png")
   loadSprite("caldero", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 juegodos/caldero.png")
+  loadSprite("botonSalir", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
+common/botonSalir.png")
   loadSound("aplausos", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/sounds/aplausos.mp3")
   //carga sonidos correctos
@@ -501,6 +503,7 @@ common/sounds/juegodos/capato.mp3")
 
 
 
+
    //Responsive
 
   var titleWidth = null;
@@ -545,7 +548,13 @@ common/sounds/juegodos/capato.mp3")
   var bgAcierto = null;
   var bgFallo = null;
   var bgFinal = null;
-
+  var sizeFinal = null;
+  var widthFinal = null;
+  var posTextFinalX = null;
+  var posTextFinalY = null;
+  var posButtonSalirX = null;
+  var posButtonSalirY = null;
+  var scaleButtonSalir = null;
 
 
   if (window.innerWidth <= 375){
@@ -588,6 +597,13 @@ common/sounds/juegodos/capato.mp3")
     scaleButtonRest = 0.07;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 35;
+    widthFinal = 400;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.4;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -636,6 +652,13 @@ common/final-bg-mobile-640.png");
     scaleButtonRest = 0.09
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5;
     posButtonRestY = window.innerHeight/50;
+    sizeFinal = 50;
+    widthFinal = 450;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.6;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -685,6 +708,13 @@ common/final-bg-mobile-640.png");
     scaleButtonRest = 0.1;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.8;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 60;
+    widthFinal = 560;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.7;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -733,6 +763,13 @@ common/final-bg-mobile-640.png");
     scaleButtonRest = 0.1;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 70;
+    widthFinal = 700;
+    posTextFinalX = window.innerWidth/8;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.9;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -782,6 +819,13 @@ common/final-bg-mobile-640.png");
     scaleButtonRest =0.12;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.6;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 65;
+    widthFinal = 700;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.8;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.7;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -830,6 +874,13 @@ common/final-bg-desktop-1920.jpg");
     scaleButtonRest = 0.13;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 75;
+    widthFinal = 900;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.7;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.8;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -877,6 +928,13 @@ common/final-bg-desktop-1920.jpg");
     scaleButtonRest = 0.14;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/3.5;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 90;
+    widthFinal = 1200;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.65;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.9;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -924,6 +982,13 @@ common/final-bg-desktop-1920.jpg");
     scaleButtonRest = 0.25;
     posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5;
     posButtonRestY = window.innerHeight/20;
+    sizeFinal = 100;
+    widthFinal = 1400;
+    posTextFinalX = window.innerWidth/3.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.46;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 1;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -987,7 +1052,7 @@ common/final-bg-desktop-1920.jpg");
     let totalTime1 = 0;
 
     reloj1 = setInterval(function(){
-      if(totalTime1 == 5){
+      if(totalTime1 == 2){
         totalTime1 = 0;
         resetAudio1 = 1;
         detenerse1();
@@ -1002,7 +1067,7 @@ common/final-bg-desktop-1920.jpg");
     let totalTime2 = 0;
 
     reloj2 = setInterval(function(){
-      if(totalTime2 == 5){
+      if(totalTime2 == 2){
         totalTime2 = 0;
         resetAudio2 = 1;
         detenerse2();
@@ -3243,6 +3308,19 @@ common/final-bg-desktop-1920.jpg");
       scale(scaleBrujita),
       solid()
     ]);
+
+    add([
+      'botonSalir',
+      sprite("botonSalir"),
+      area(),
+      pos(posButtonSalirX, posButtonSalirY),
+      scale(scaleButtonSalir)
+    ]);
+
+
+    onClick("botonSalir", (obj) => {
+      window.location.assign(base_url + 'home');
+    });
 
 
     var $sendArray = {};

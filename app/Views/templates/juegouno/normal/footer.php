@@ -1,0 +1,2402 @@
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">
+</script>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"></script>
+
+
+<script type="text/javascript">
+  var base_url = "{$baseurl}";
+</script>
+
+<script type="module">
+  // Array aleatorio
+  // var numbers = []; // this array will store the available numbers..
+  // var array = []; // randomized array 
+  // window.onload= generateArray();
+  // function generateArray()
+  // {
+  //     // populate the available numbers however you need to..
+  //     for(var i=1; i<33; i++)
+  //     {
+  //         numbers.push(i);
+  //     }
+  // 
+  //     fill();
+  // }
+  // function fill(){
+  //   for(var t=0 ; t<32 ; t++){
+  //     var rand = Math.floor(Math.random()*numbers.length); // select an index randomly based on the number of remaining available numbers..
+  //     var num = numbers[rand];
+  //     numbers.splice(rand,1); // remove the number we selected so it can't be selected next time..
+  //     array[t] = num;
+  //   }
+  //   console.log(array);
+  // }
+
+  // import kaboom lib
+  import kaboom from "https://unpkg.com/kaboom/dist/kaboom.mjs";
+  // start the game
+  kaboom({
+    background: [355, 355, 355]
+  })
+
+  // load a default sprite
+  loadBean()
+  loadSprite("aro", "{$spriteurl}juegouno/aro.png")
+  loadSprite("bata", "{$spriteurl}juegouno/bata.png")
+  loadSprite("boca", "{$spriteurl}juegouno/boca.png")
+  loadSprite("bocadillo", "{$spriteurl}juegouno/bocadillo.png")
+  loadSprite("bote", "{$spriteurl}juegouno/bote.png")
+  loadSprite("botella", "{$spriteurl}juegouno/botella.png")
+  loadSprite("callar", "{$spriteurl}juegouno/callar.png")
+  loadSprite("cama", "{$spriteurl}juegouno/cama.png")
+  loadSprite("camara", "{$spriteurl}juegouno/camara.png")
+  loadSprite("camilla", "{$spriteurl}juegouno/camilla.png")
+  loadSprite("camisa", "{$spriteurl}juegouno/camisa.png")
+  loadSprite("candado", "{$spriteurl}juegouno/candado.png")
+  loadSprite("cara", "{$spriteurl}juegouno/cara.png")
+  loadSprite("caracol", "{$spriteurl}juegouno/caracol.png")
+  loadSprite("caro", "{$spriteurl}juegouno/caro.png")
+  loadSprite("carpeta", "{$spriteurl}juegouno/carpeta.png")
+  loadSprite("carta", "{$spriteurl}juegouno/carta.png")
+  loadSprite("casa", "{$spriteurl}juegouno/casa.png")
+  loadSprite("cola", "{$spriteurl}juegouno/cola.png")
+  loadSprite("comer", "{$spriteurl}juegouno/comer.png")
+  loadSprite("cometa", "{$spriteurl}juegouno/cometa.png")
+  loadSprite("corbata", "{$spriteurl}juegouno/corbata.png")
+  loadSprite("dado", "{$spriteurl}juegouno/dado.png")
+  loadSprite("foca", "{$spriteurl}juegouno/foca.png")
+  loadSprite("galleta", "{$spriteurl}juegouno/galleta.png")
+  loadSprite("gato", "{$spriteurl}juegouno/gato.png")
+  loadSprite("kimono", "{$spriteurl}juegouno/kimono.png")
+  loadSprite("lago", "{$spriteurl}juegouno/lago.png")
+  loadSprite("leche", "{$spriteurl}juegouno/leche.png")
+  loadSprite("libro", "{$spriteurl}juegouno/libro.png")
+  loadSprite("luna", "{$spriteurl}juegouno/luna.png")
+  loadSprite("mapa", "{$spriteurl}juegouno/mapa.png")
+  loadSprite("mapache", "{$spriteurl}juegouno/mapache.png")
+  loadSprite("medusa", "{$spriteurl}juegouno/medusa.png")
+  loadSprite("mesa", "{$spriteurl}juegouno/mesa.png")
+  loadSprite("mesilla", "{$spriteurl}juegouno/mesilla.png")
+  loadSprite("misa", "{$spriteurl}juegouno/misa.png")
+  loadSprite("molino", "{$spriteurl}juegouno/molino.png")
+  loadSprite("mono", "{$spriteurl}juegouno/mono.png")
+  loadSprite("oca", "{$spriteurl}juegouno/oca.png")
+  loadSprite("ola", "{$spriteurl}juegouno/ola.png")
+  loadSprite("palo", "{$spriteurl}juegouno/palo.png")
+  loadSprite("paloma", "{$spriteurl}juegouno/paloma.png")
+  loadSprite("pantalon", "{$spriteurl}juegouno/pantalon.png")
+  loadSprite("pato", "{$spriteurl}juegouno/pato.png")
+  loadSprite("pecera", "{$spriteurl}juegouno/pecera.png")
+  loadSprite("pelo", "{$spriteurl}juegouno/pelo.png")
+  loadSprite("pelota", "{$spriteurl}juegouno/pelota.png")
+  loadSprite("pera", "{$spriteurl}juegouno/pera.png")
+  loadSprite("pie", "{$spriteurl}juegouno/pie.png")
+  loadSprite("piedra", "{$spriteurl}juegouno/piedra.png")
+  loadSprite("pino", "{$spriteurl}juegouno/pino.png")
+  loadSprite("pinocho", "{$spriteurl}juegouno/pinocho.png")
+  loadSprite("pirata", "{$spriteurl}juegouno/pirata.png")
+  loadSprite("plata", "{$spriteurl}juegouno/plata.png")
+  loadSprite("platano", "{$spriteurl}juegouno/platano.png")
+  loadSprite("rata", "{$spriteurl}juegouno/rata.png")
+  loadSprite("silla", "{$spriteurl}juegouno/silla.png")
+  loadSprite("talon", "{$spriteurl}juegouno/talon.png")
+  loadSprite("vela", "{$spriteurl}juegouno/vela.png")
+  loadSprite("zapato", "{$spriteurl}juegouno/zapato.png")
+  loadSprite("brujita", "{$spriteurl}juegouno/brujita.png")
+  loadSprite("buttonnext", "{$spriteurl}common/buttonnext.png")
+  loadSprite("buttonprev", "{$spriteurl}common/buttonprev.png")
+  loadSprite("restart", "{$spriteurl}common/restart.png")
+  loadSprite("caldero", "{$spriteurl}juegodos/caldero.png")
+  loadSprite("botonSalir", "{$spriteurl}common/botonSalir.png")
+  loadSprite("botonSonido", "{$spriteurl}common/botonSonido.png")
+  loadSound("aplausos", "{$spriteurl}common/sounds/aplausos.mp3")
+  loadSound("tituloPelota", "{$spriteurl}common/sounds/juegouno/tituloPelota.mp3")
+  loadSound("tituloFoca", "{$spriteurl}common/sounds/juegouno/tituloFoca.mp3")
+  loadSound("tituloGalleta", "{$spriteurl}common/sounds/juegouno/tituloGalleta.mp3")
+  loadSound("tituloCamara", "{$spriteurl}common/sounds/juegouno/tituloCamara.mp3")
+  loadSound("tituloBotella", "{$spriteurl}common/sounds/juegouno/tituloBotella.mp3")
+  loadSound("tituloZapato", "{$spriteurl}common/sounds/juegouno/tituloZapato.mp3")
+  loadSound("tituloPaloma", "{$spriteurl}common/sounds/juegouno/tituloPaloma.mp3")
+  loadSound("tituloPinocho", "{$spriteurl}common/sounds/juegouno/tituloPinocho.mp3")
+  loadSound("tituloCamilla", "{$spriteurl}common/sounds/juegouno/tituloCamilla.mp3")
+  loadSound("tituloCamisa", "{$spriteurl}common/sounds/juegouno/tituloCamisa.mp3")
+  loadSound("tituloCaro", "{$spriteurl}common/sounds/juegouno/tituloCaro.mp3")
+  loadSound("tituloPecera", "{$spriteurl}common/sounds/juegouno/tituloPecera.mp3")
+  loadSound("tituloNovela", "{$spriteurl}common/sounds/juegouno/tituloNovela.mp3")
+  loadSound("tituloCandado", "{$spriteurl}common/sounds/juegouno/tituloCandado.mp3")
+  loadSound("tituloLaguna", "{$spriteurl}common/sounds/juegouno/tituloLaguna.mp3")
+  loadSound("tituloKimono", "{$spriteurl}common/sounds/juegouno/tituloKimono.mp3")
+  loadSound("tituloCarpeta", "{$spriteurl}common/sounds/juegouno/tituloCarpeta.mp3")
+  loadSound("tituloCola", "{$spriteurl}common/sounds/juegouno/tituloCola.mp3")
+  loadSound("tituloMapache", "{$spriteurl}common/sounds/juegouno/tituloMapache.mp3")
+  loadSound("tituloPirata", "{$spriteurl}common/sounds/juegouno/tituloPirata.mp3")
+  loadSound("tituloCorbata", "{$spriteurl}common/sounds/juegouno/tituloCorbata.mp3")
+  loadSound("tituloPantalon", "{$spriteurl}common/sounds/juegouno/tituloPantalon.mp3")
+  loadSound("tituloMesilla", "{$spriteurl}common/sounds/juegouno/tituloMesilla.mp3")
+  loadSound("tituloCaracol", "{$spriteurl}common/sounds/juegouno/tituloCaracol.mp3")
+  loadSound("tituloPiedra", "{$spriteurl}common/sounds/juegouno/tituloPiedra.mp3")
+  loadSound("tituloPlatano", "{$spriteurl}common/sounds/juegouno/tituloPlatano.mp3")
+  loadSound("tituloCamisa2", "{$spriteurl}common/sounds/juegouno/tituloCamisa2.mp3")
+  loadSound("tituloMolino", "{$spriteurl}common/sounds/juegouno/tituloMolino.mp3")
+  loadSound("tituloMedusa", "{$spriteurl}common/sounds/juegouno/tituloMedusa.mp3")
+  loadSound("tituloCometa", "{$spriteurl}common/sounds/juegouno/tituloCometa.mp3")
+  loadSound("tituloBocata", "{$spriteurl}common/sounds/juegouno/tituloBocata.mp3")
+  loadSound("tituloLechero", "{$spriteurl}common/sounds/juegouno/tituloLechero.mp3")
+  loadSound("fanfarria", "{$spriteurl}common/sounds/fanfarria.mp3")
+
+
+  //Responsive
+
+  var titleWidth = null;
+  var titleSize = null;
+  var posTitleX = null;
+  var posTitleY = null;
+  var posImgX = null;
+  var posImgY = null;
+  var imgScale = null;
+  var sizePalabras = null;
+  var widthPalabras = null;
+  var palabra1X = null;
+  var palabra1Y = null;
+  var palabra2X = null;
+  var palabra2Y = null;
+  var posTextAciertoX = null;
+  var posTextAciertoY = null;
+  var posTextFalloX = null;
+  var posTextFalloY = null;
+  var scaleButtonNext = null;
+  var posButtonNextX = null;
+  var posButtonNextY = null;
+  var scaleButtonPrev = null;
+  var posButtonPrevX = null;
+  var posButtonPrevY = null;
+  var scaleButtonNextGame= null;
+  var buttonNextGameX = null;
+  var buttonNextGameY = null;
+  var scaleButtonPrevGame= null;
+  var buttonPrevGameX = null;
+  var buttonPrevGameY = null;
+  var scaleButtonRest = null;
+  var posButtonRestX= null;
+  var posButtonRestY = null;
+  var sizeAcierto = null;
+  var widthAcierto = null;
+  var sizeFallo = null;
+  var widthFallo = null;
+  var posBrujitaX = null;
+  var posBrujitaY = null;
+  var scaleBrujita = null;
+  var bgImage = null;
+  var bgAcierto = null;
+  var bgFallo = null;
+  var bgFinal = null;
+  var sizeFinal = null;
+  var widthFinal = null;
+  var posTextFinalX = null;
+  var posTextFinalY = null;
+  var posButtonSalirX = null;
+  var posButtonSalirY = null;
+  var scaleButtonSalir = null;
+  var scaleCaldero = null;
+  var posCaldero1X = null;
+  var posCaldero1Y = null;
+  var posCaldero2X = null;
+  var posCaldero2Y = null;
+
+
+
+  if (window.innerWidth <= 375){
+    //mobile
+    titleWidth = window.innerWidth;
+    titleSize = 25;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.4;
+    sizePalabras = 30;
+    widthPalabras = 300;
+    palabra1X = window.innerWidth/5;
+    palabra1Y = window.innerHeight/1.6;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2Y = window.innerHeight/1.6;
+    sizeAcierto = 40;
+    widthAcierto = 319;
+    posTextAciertoX = window.innerWidth/9;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.13;
+    scaleButtonPrev = 0.13;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/3.1;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.5;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.07;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 35;
+    widthFinal = 400;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.4;
+    scaleCaldero = 0.18;
+    posCaldero1X = window.innerWidth/8;
+    posCaldero1Y = window.innerHeight/1.35;
+    posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/20;
+    posCaldero2Y = window.innerHeight/1.35;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-mobile-640.png");
+
+  }else if (window.innerWidth > 375 && window.innerWidth <= 463){
+    titleWidth = window.innerWidth;
+    titleSize = 25;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.4;
+    sizePalabras = 35;
+    widthPalabras = 300;
+    palabra1X = window.innerWidth/5;
+    palabra1Y = window.innerHeight/1.6;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2Y = window.innerHeight/1.6;
+    sizeAcierto = 50;
+    widthAcierto = 400;
+    posTextAciertoX = window.innerWidth/8;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.15;
+    scaleButtonPrev = 0.15;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/3;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.6;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.07;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 50;
+    widthFinal = 450;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.6;
+    scaleCaldero = 0.18;
+    posCaldero1X = window.innerWidth/5.8;
+    posCaldero1Y = window.innerHeight/1.35;
+    posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/10;
+    posCaldero2Y = window.innerHeight/1.35;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-mobile-640.png");
+  }else if (window.innerWidth > 463 && window.innerWidth <= 576){
+    titleWidth = window.innerWidth;
+    titleSize = 35;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.6;
+    sizePalabras = 35;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/5;
+    palabra1Y = window.innerHeight/1.6;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2Y = window.innerHeight/1.6;
+    sizeAcierto = 55;
+    widthAcierto = 500;
+    posTextAciertoX = window.innerWidth/6.5;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.9;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.7;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.07;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 60;
+    widthFinal = 560;
+    posTextFinalX = window.innerWidth/20;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.7;
+    scaleCaldero = 0.2;
+    posCaldero1X = window.innerWidth/6.3;
+    posCaldero1Y = window.innerHeight/1.35;
+    posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/11;
+    posCaldero2Y = window.innerHeight/1.35;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-mobile-640.png");
+  }else if (window.innerWidth > 576 && window.innerWidth <= 767){
+    titleWidth = window.innerWidth;
+    titleSize = 45;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.5;
+    imgScale = 0.6;
+    sizePalabras = 55;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/5;
+    palabra1Y = window.innerHeight/1.6;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2Y = window.innerHeight/1.6;
+    sizeAcierto = 70;
+    widthAcierto = 600;
+    posTextAciertoX = window.innerWidth/6;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.2;
+    scaleButtonPrev = 0.2;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.8;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleBrujita = 0.9;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 70;
+    widthFinal = 700;
+    posTextFinalX = window.innerWidth/8;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/3.5;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.9;
+    scaleCaldero = 0.3;
+    posCaldero1X = window.innerWidth/6.3;
+    posCaldero1Y = window.innerHeight/1.35;
+    posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/12;
+    posCaldero2Y = window.innerHeight/1.35;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-mobile-640.png");
+  }else if (window.innerWidth > 767 && window.innerWidth <= 992){
+    //tablet
+    titleWidth = window.innerWidth;
+    titleSize = 45;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.4;
+    imgScale = 0.5;
+    sizePalabras = 45;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/5;
+    palabra1Y = window.innerHeight/1.6;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7;
+    palabra2Y = window.innerHeight/1.6;
+    sizeAcierto = 70;
+    widthAcierto = 700;
+    posTextAciertoX = window.innerWidth/4;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.5;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/4.7;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.17;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.17;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 0.7;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 65;
+    widthFinal = 700;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.8;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.7;
+    scaleCaldero = 0.18;
+    posCaldero1X = window.innerWidth/5.1;
+    posCaldero1Y = window.innerHeight/1.35;
+    posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7.2;
+    posCaldero2Y = window.innerHeight/1.35;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-desktop-1920.jpg");
+  }else if (window.innerWidth > 992 && window.innerWidth <= 1200){
+    titleWidth = window.innerWidth;
+    titleSize = 50;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2;
+    posImgY = window.innerHeight/2.4;
+    imgScale = 0.55;
+    sizePalabras = 50;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/5;
+    palabra1Y = window.innerHeight/1.6;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7;
+    palabra2Y = window.innerHeight/1.6;
+    sizeAcierto = 75;
+    widthAcierto = 700;
+    posTextAciertoX = window.innerWidth/3.6;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.3;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.17;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.17;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 0.8;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 75;
+    widthFinal = 900;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.7;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.8;
+    scaleCaldero = 0.22;
+    posCaldero1X = window.innerWidth/5.1;
+    posCaldero1Y = window.innerHeight/1.35;
+    posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7.2;
+    posCaldero2Y = window.innerHeight/1.35;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-desktop-1920.jpg");
+  }else if (window.innerWidth > 1200 && window.innerWidth <= 1400){
+    titleWidth = window.innerWidth;
+    titleSize = 50;
+    posTitleX = window.innerWidth/20;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2.1;
+    posImgY = window.innerHeight/2.4;
+    imgScale = 0.6;
+    sizePalabras = 50;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/5;
+    palabra1Y = window.innerHeight/1.6;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7;
+    palabra2Y = window.innerHeight/1.6;
+    sizeAcierto = 75;
+    widthAcierto = 800;
+    posTextAciertoX = window.innerWidth/3.2;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.17;
+    scaleButtonPrev = 0.17;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.3;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.17;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.17;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 0.8;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.12;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 90;
+    widthFinal = 1200;
+    posTextFinalX = window.innerWidth/4.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.65;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 0.9;
+    scaleCaldero = 0.25;
+    posCaldero1X = window.innerWidth/5.5;
+    posCaldero1Y = window.innerHeight/1.35;
+    posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7.7;
+    posCaldero2Y = window.innerHeight/1.35;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-desktop-1920.jpg");
+  }else if (window.innerWidth > 1400){
+    //desktop
+    titleWidth = window.innerWidth;
+    titleSize = 70;
+    posTitleX = window.innerWidth/10;
+    posTitleY = window.innerHeight/20;
+    posImgX = window.innerWidth/2.1;
+    posImgY = window.innerHeight/2.2;
+    imgScale = 0.9;
+    sizePalabras = 70;
+    widthPalabras = 400;
+    palabra1X = window.innerWidth/4.5;
+    palabra1Y = window.innerHeight/1.45;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra2Y = window.innerHeight/1.45;
+    sizeAcierto = 80;
+    widthAcierto = 1200;
+    posTextAciertoX = window.innerWidth/2.8;
+    posTextAciertoY = window.innerHeight/10;
+    sizeFallo = 30;
+    widthFallo = 319;
+    posTextFalloX = window.innerWidth/20;
+    posTextFalloY = window.innerHeight/10;
+    scaleButtonNext = 0.25;
+    scaleButtonPrev = 0.25;
+    posButtonNextX = window.innerWidth/3.5 + window.innerWidth/2.2;
+    posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    posButtonPrevX = window.innerWidth/5;
+    posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
+    scaleButtonNextGame = 0.25;
+    buttonNextGameX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    buttonNextGameY = window.innerHeight/2.2;
+    scaleButtonPrevGame = 0.25;
+    buttonPrevGameX = window.innerWidth/20;
+    buttonPrevGameY = window.innerHeight/2.2;
+    scaleBrujita = 1;
+    posBrujitaX = window.innerWidth/2;
+    posBrujitaY = window.innerHeight/2;
+    scaleButtonRest = 0.15;
+    posButtonRestX = window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/5 + window.innerWidth/4;
+    posButtonRestY = window.innerHeight/20;
+    sizeFinal = 100;
+    widthFinal = 1400;
+    posTextFinalX = window.innerWidth/3.5;
+    posTextFinalY = window.innerHeight/10;
+    posButtonSalirX = window.innerWidth/2.46;
+    posButtonSalirY = window.innerHeight/1.2;
+    scaleButtonSalir = 1;
+    scaleCaldero = 0.3;
+    posCaldero1X = window.innerWidth/4.7;
+    posCaldero1Y = window.innerHeight/1.27;
+    posCaldero2X = window.innerWidth/1.51;
+    posCaldero2Y = window.innerHeight/1.27;
+    bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
+    bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
+    bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
+    bgFinal = await loadSprite("bgFinal", "{$spriteurl}common/final-bg-desktop-1920.jpg");
+    
+  }
+
+  let pulsarBoton = 0;
+  let reloj;
+
+  function detenerse(){
+    clearInterval(reloj);
+  }
+
+
+  function clock(){
+    let totalTime = 0;
+
+    reloj = setInterval(function(){
+      if(totalTime == 3){
+        totalTime = 0;
+        pulsarBoton = 1;
+        detenerse();
+      }else{
+        pulsarBoton = 0;
+      }
+      totalTime++;
+    },1000);
+  }
+
+  //Funcion para numeros aleatorios
+  function random(min, max) {
+    return Math.floor((Math.random() * (max - min + 1)) + min);
+  }
+
+  //Escenas de niveles
+
+  var array = {$array|json_encode};
+  var arraySprites = {$sprites|json_encode};
+  var arrayPhrase = {$phrase|json_encode};
+  var arrayTituloSonidos = {$tituloSonidos|json_encode};
+  var arrayPalCorr = {$arrPalabrasCorrectas|json_encode};
+  var arrayPalFalsas1 = {$arrPalabrasFalsas1|json_encode};
+
+
+  var cont = 1;
+
+
+  var level1 = array[0];
+  var level2 = array[1];
+  var level3 = array[2];
+  var level4 = array[3];
+  var level5 = array[4];
+  var level6 = array[5];
+  var level7 = array[6];
+  var level8 = array[7];
+  var level9 = array[8];
+  var level10 = array[9];
+  var sprite1 = arraySprites[level1];
+  var sprite2 = arraySprites[level2];
+  var sprite3 = arraySprites[level3];
+  var sprite4 = arraySprites[level4];
+  var sprite5 = arraySprites[level5];
+  var sprite6 = arraySprites[level6];
+  var sprite7 = arraySprites[level7];
+  var sprite8 = arraySprites[level8];
+  var sprite9 = arraySprites[level9];
+  var sprite10 = arraySprites[level10];
+  var textoInicial1 = arrayPhrase[level1];
+  var textoInicial2 = arrayPhrase[level2];
+  var textoInicial3 = arrayPhrase[level3];
+  var textoInicial4 = arrayPhrase[level4];
+  var textoInicial5 = arrayPhrase[level5];
+  var textoInicial6 = arrayPhrase[level6];
+  var textoInicial7 = arrayPhrase[level7];
+  var textoInicial8 = arrayPhrase[level8];
+  var textoInicial9 = arrayPhrase[level9];
+  var textoInicial10 = arrayPhrase[level10];
+  var tituloSonidos1 = arrayTituloSonidos[level1];
+  var tituloSonidos2 = arrayTituloSonidos[level2];
+  var tituloSonidos3 = arrayTituloSonidos[level3];
+  var tituloSonidos4 = arrayTituloSonidos[level4];
+  var tituloSonidos5 = arrayTituloSonidos[level5];
+  var tituloSonidos6 = arrayTituloSonidos[level6];
+  var tituloSonidos7 = arrayTituloSonidos[level7];
+  var tituloSonidos8 = arrayTituloSonidos[level8];
+  var tituloSonidos9 = arrayTituloSonidos[level9];
+  var tituloSonidos10 = arrayTituloSonidos[level10];
+  var palabraCorrecta1 = arrayPalCorr[level1];
+  var palabraCorrecta2 = arrayPalCorr[level2];
+  var palabraCorrecta3 = arrayPalCorr[level3];
+  var palabraCorrecta4 = arrayPalCorr[level4];
+  var palabraCorrecta5 = arrayPalCorr[level5];
+  var palabraCorrecta6 = arrayPalCorr[level6];
+  var palabraCorrecta7 = arrayPalCorr[level7];
+  var palabraCorrecta8 = arrayPalCorr[level8];
+  var palabraCorrecta9 = arrayPalCorr[level9];
+  var palabraCorrecta10 = arrayPalCorr[level10];
+  var palabraFalsa1 = arrayPalFalsas1[level1];
+  var palabraFalsa2 = arrayPalFalsas1[level2];
+  var palabraFalsa3 = arrayPalFalsas1[level3];
+  var palabraFalsa4 = arrayPalFalsas1[level4];
+  var palabraFalsa5 = arrayPalFalsas1[level5];
+  var palabraFalsa6 = arrayPalFalsas1[level6];
+  var palabraFalsa7 = arrayPalFalsas1[level7];
+  var palabraFalsa8 = arrayPalFalsas1[level8];
+  var palabraFalsa9 = arrayPalFalsas1[level9];
+  var palabraFalsa10 = arrayPalFalsas1[level10];
+
+
+
+
+  var aciertos = 0;
+  var fallos = 0;
+  var juego = 'RetiradaFonema';
+  var dificultad = 'normal';
+  var puntuacion = 0;
+
+  //variables de aciertos
+  var aux1 = 0;
+  var aux2 = 0;
+  var aux3 = 0;
+  var aux4 = 0;
+  var aux5 = 0;
+  var aux6 = 0;
+  var aux7 = 0;
+  var aux8 = 0;
+  var aux9 = 0;
+  var aux10 = 0;
+
+  scene(1, () => {
+    
+    clock();
+    play(tituloSonidos1);
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+    add([
+      text(textoInicial1, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite1),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+      add([
+        'correct',
+        text(palabraCorrecta1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+      add([
+        text(palabraFalsa1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta1, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+    }
+
+
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+        play("aplausos"),
+        go("correct")
+        if (aux1 == 0){
+          aciertos++;
+          aux1 = 1;
+        }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+        cont++;
+        go(cont);
+      }
+    });
+
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos1);
+        clock();
+      }
+    });
+
+  });
+
+  scene(2, () => {
+
+    clock();
+    play(tituloSonidos2);
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial2, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite2),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta2, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+        play("aplausos"),
+          go("correct")
+          if (aux2 == 0){
+          aciertos++;
+          aux2 = 1;
+        }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos2);
+        clock();
+      }
+    });
+
+  });
+
+
+  scene(3, () => {
+
+    clock();
+
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial3, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite3),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta3, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+      go("correct")
+      if (aux3 == 0){
+        aciertos++;
+        aux3 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont)
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    play(tituloSonidos3);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos3);
+        clock();
+      }
+    });
+    
+  });
+
+  scene(4, () => {
+    clock();
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial4, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite4),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta4, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+        go("correct")
+        if (aux4 == 0){
+        aciertos++;
+        aux4 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    play(tituloSonidos4);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos4);
+        clock();
+      }
+    });
+  
+
+  });
+
+  scene(5, () => {
+
+    clock();
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial5, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite5),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta5, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+        go("correct")
+        if (aux5 == 0){
+        aciertos++;
+        aux5 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    play(tituloSonidos5);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos5);
+        clock();
+      }
+    });
+
+  });
+
+  scene(6, () => {
+    clock();
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial6, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite6),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta6, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+      go("correct")
+      if (aux6 == 0){
+        aciertos++;
+        aux6 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    play(tituloSonidos6);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos6);
+        clock();
+      }
+    });
+
+  });
+
+  scene(7, () => {
+    clock();
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial7, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite7),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta7, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+        go("correct")
+        if (aux7 == 0){
+        aciertos++;
+        aux7 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    play(tituloSonidos7);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos7);
+        clock();
+      }
+    });
+
+  });
+
+  scene(8, () => {
+    clock();
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial8, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite8),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta8, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+        go("correct")
+        if (aux8 == 0){
+        aciertos++;
+        aux8 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+    play(tituloSonidos8);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos8);
+        clock();
+      }
+    });
+
+  });
+
+  scene(9, () => {
+    clock();
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial9, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite9),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta9, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+      go("correct")
+      if (aux9 == 0){
+        aciertos++;
+        aux9 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonnextgame',
+        sprite("buttonnext"),
+        area(),
+        pos(buttonNextGameX, buttonNextGameY),
+        scale(scaleButtonNextGame)
+      ]);
+    }
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonnextgame", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    play(tituloSonidos9);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos9);
+        clock();
+      }
+    });
+
+  });
+
+  scene(10, () => {
+    clock();
+    let background = add([
+      sprite("bg"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+
+    add([
+      text(textoInicial10, {
+        size: titleSize,
+        width: titleWidth,
+      }),
+      area(),
+      'botonSonido',
+      pos(posTitleX, posTitleY),
+    ])
+
+    // add character to screen, from a list of components
+    const img = add([
+      sprite(sprite10),
+      area(),
+      //sprite("bean"),  // renders as a sprite
+      pos(posImgX, posImgY),
+      origin("center"), // has a collider
+      scale(imgScale),
+    ]);
+
+    let aux = random(0, 1);
+
+    if (aux == 0) {
+
+      add([
+        'correct',
+        text(palabraCorrecta10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        text(palabraFalsa10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    if (aux == 1) {
+
+
+      add([
+        text(palabraFalsa10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        pos(palabra1X, palabra1Y),
+      ]);
+
+      add([
+        'correct',
+        text(palabraCorrecta10, {
+          size: sizePalabras,
+          width: widthPalabras,
+        }),
+        area(),
+        pos(palabra2X, palabra2Y),
+      ]);
+
+    }
+
+    onClick("correct", () => {
+      if(pulsarBoton == 1){
+      play("aplausos"),
+      go("final")
+      if (aux10 == 0){
+        aciertos++;
+        aux10 = 1;
+      }
+      }
+    });
+
+    if (window.innerWidth > 768) {
+      add([
+        'buttonprevgame',
+        sprite("buttonprev"),
+        area(),
+        pos(buttonPrevGameX, buttonPrevGameY),
+        scale(scaleButtonPrevGame)
+      ]);
+    }
+
+    onClick("buttonprevgame", () => {
+      if(pulsarBoton == 1){
+      cont--;
+      go(cont);
+      }
+    });
+
+    play(tituloSonidos10);
+    onClick("botonSonido", () => {
+      if(pulsarBoton == 1){
+        play(tituloSonidos10);
+        clock();
+      }
+    });
+
+  });
+
+  //Escenas de acierto
+
+  scene("correct", () => {
+    clock();
+    let background = add([
+      sprite("bgAcierto"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+    add([
+      text("!CORRECTO!", {
+        size: sizeAcierto,
+        width: widthAcierto,
+      }),
+      pos(posTextAciertoX, posTextAciertoY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+    if (cont != 10) {
+      add([
+        'buttonnext',
+        sprite("buttonnext"),
+        area(),
+        pos(posButtonNextX, posButtonNextY),
+        scale(scaleButtonNext)
+      ]);
+    }
+
+    add([
+      'buttonprev',
+      sprite("buttonprev"),
+      area(),
+      pos(posButtonPrevX, posButtonPrevY),
+      scale(scaleButtonPrev)
+    ]);
+
+    add([
+      'buttonToInit',
+      sprite("restart"),
+      area(),
+      pos(posButtonRestX, posButtonRestY),
+      scale(scaleButtonRest)
+    ]);
+
+    onClick("buttonnext", () => {
+      if(pulsarBoton == 1){
+      cont++
+      go(cont);
+      }
+    });
+
+    onClick("buttonprev", () => {
+      if(pulsarBoton == 1){
+      go(cont);
+      }
+    });
+
+    onClick("buttonToInit", () => {
+      if(pulsarBoton == 1){
+      cont = 1;
+      go(cont);
+      }
+    });
+  });
+
+
+  scene("incorrect", () => {
+    clock();
+    let background = add([
+      sprite("bgFallo"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+    add([
+      text("!HAS FALLADO!", {
+        size: sizeFallo,
+        width: widthFallo,
+      }),
+      pos(posTextFalloX, posTextFalloY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+    if (cont != 10) {
+      add([
+        'buttonnext',
+        sprite("buttonnext"),
+        area(),
+        pos(posButtonNextX, posButtonNextY),
+        scale(scaleButtonNext)
+      ]);
+    }
+
+    add([
+      'buttonprev',
+      sprite("buttonprev"),
+      area(),
+      pos(posButtonPrevX, posButtonPrevY),
+      scale(scaleButtonPrev)
+    ]);
+
+    add([
+      'buttonToInit',
+      sprite("restart"),
+      area(),
+      pos(posButtonRestX, posButtonRestY),
+      scale(scaleButtonRest)
+    ]);
+
+    onClick("buttonnext", () => {
+      if(pulsarBoton == 1){
+      cont++;
+      go(cont);
+      }
+    });
+
+    onClick("buttonprev", () => {
+      if(pulsarBoton == 1){
+      go(cont);
+      }
+    });
+    onClick("buttonToInit", () => {
+      if(pulsarBoton == 1){
+      cont = 1;
+      go(cont);
+      }
+    });
+  });
+
+
+  scene("final", () => {
+
+    play("fanfarria")
+    let background = add([
+      sprite("bgFinal"),
+      // Make the background centered on the screen
+      pos(width() / 2, height() / 2),
+      origin("center"),
+      // Allow the background to be scaled
+      scale(1),
+      // Keep the background position fixed even when the camera moves
+      fixed()
+    ]);
+    // Scale the background to cover the screen
+    background.scaleTo(Math.max(
+      width() / bgImage.tex.width,
+      height() / bgImage.tex.height
+    ));
+
+    add([
+      text("!HAS ACABADO!", {
+        size: sizeFinal,
+        width: widthFinal,
+      }),
+      pos(posTextFinalX, posTextFinalY)
+    ]);
+
+    const brujita = add([
+      sprite("brujita"),
+      area(),
+      pos(posBrujitaX, posBrujitaY),
+      origin("center"), // has a collider
+      scale(scaleBrujita),
+      solid()
+    ]);
+
+    add([
+      'botonSalir',
+      sprite("botonSalir"),
+      area(),
+      pos(posButtonSalirX, posButtonSalirY),
+      scale(scaleButtonSalir)
+    ]);
+
+
+    onClick("botonSalir", (obj) => {
+      window.location.assign(base_url + 'home');
+    });
+
+
+
+    puntuacion = aciertos * 10;
+
+
+    
+    var $sendArray = {};
+
+    $sendArray['aciertos'] = String(aciertos);
+    $sendArray['fallos'] = String(fallos);
+    $sendArray['juego'] = String(juego);
+    $sendArray['dificultad'] = String(dificultad);
+    $sendArray['puntuacion'] = String(puntuacion);
+
+    var $sendArrayJSON = JSON.stringify($sendArray); 
+
+    $.ajax({
+        url: base_url + 'administracion-de-juegos',
+        type: 'POST',
+        data: $sendArrayJSON,
+        dataType: 'JSON',
+        cache: false,
+        contentType: false,
+        processData: false,
+        success: function(data){
+        
+          if(data.respuesta === 'si'){
+            
+          }else if(data.respuesta === 'no'){
+           
+          }
+        }   
+    });
+   
+  });
+
+  go(1);
+</script>
+

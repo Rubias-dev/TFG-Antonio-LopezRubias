@@ -1,4 +1,40 @@
 body {
   background-color: white;
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-family: 'Mali';
+}
+.vh100 {
+  min-height: 100vh;
+}
+.colorPrimary {
+  color: #046938 !important;
+}
+.colorSecondary {
+  color: #8ec642 !important;
+}
+.colorTerciary {
+  color: #D7E027 !important;
+}
+.colorFacil {
+  color: blue;
+}
+.colorNormal {
+  color: green;
+}
+.colorDificil {
+  color: red;
+}
+.btn-jugar {
+  color: #fff;
+  background-color: #8ec642;
+  border-color: #8ec642;
+}
+.btn-jugar:hover {
+  color: #fff;
+  background-color: #D7E027;
+  border-color: #D7E027;
+}
+.img-respons {
+  display: block!important;
+  max-width: 100%!important;
+  height: auto!important;
 }
