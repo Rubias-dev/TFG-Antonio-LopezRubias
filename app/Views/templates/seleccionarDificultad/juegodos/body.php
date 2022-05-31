@@ -1,52 +1,41 @@
 {include file="{$viewurl}seleccionarDificultad/juegodos/header.php"}
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">{$sesion}</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="{$baseurl}logout" id="btn-logout">Salir</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+  {include file="{$viewurl}topbar/topbar.php"}
 
   <div class="container-fluid m-0 p-0 vh100">
 
-    <div class="row justify-content-center align-content-center">
-      <div class="col-12 mt-5 pt-5 colorPrimary text-center">
+    <div class="row gx-0 justify-content-center align-content-center">
+      <div class="col-12 text-center colorPrimary mt-5">
+        <h1>¡PSEUDOPALABRAS!</h1>
+      </div>
+      <div class="col-10 col-lg-11 pt-5 colorPrimary text-center">
         <h1>¡Selecciona la dificultad a la que quieres jugar pulsando en una de estas burbujas!</h1>
       </div>
-      <div class="col-12 mb-5 pb-5 colorSecondary text-center">
+      <div class="col-12 mb-lg-5 pb-5 colorSecondary text-center">
         <h2>¡Aprendamos jugando!</h2>
       </div>
     </div>
 
-    <div class="row justify-content-center align-content-center">
-      <div class="col-2 text-center">
-        <a href="{$baseurl}juegodosfacil"><img class="img-respons" src="{$spriteurl}juegodos/burbuja.png" alt=""></a>
-        <h3 class="mt-3 colorFacil fw-bold">¡FACIL!</h3>
-      </div>
-      <div class="col-2 text-center">
-      <a href="{$baseurl}juegodosnormal"><img class="img-respons" src="{$spriteurl}juegodos/burbuja.png" alt=""></a>
-        <h3 class="mt-3 colorNormal fw-bold">¡NORMAL!</h3>
-      </div>
-      <div class="col-2 text-center">
-      <a href="{$baseurl}juegodosdificil"><img class="img-respons" src="{$spriteurl}juegodos/burbuja.png" alt=""></a>
-        <h3 class="mt-3 colorDificil fw-bold">¡DIFICIL!</h3>
+    <div class="row gx-0 justify-content-center align-content-center">
+      <div class="col-8 col-md-12">
+        <div class="row gx-0 justify-content-center align-content-center">
+          <div class="col-7 col-md-3 col-lg-2 text-center mb-4">
+            <a href="{$baseurl}juegodosfacil"><img class="img-respons" src="{$spriteurl}juegodos/burbuja.png" alt=""></a>
+            <h3 class="mt-3 colorFacil fw-bold">¡FACIL!</h3>
+          </div>
+          <div class="col-7 col-md-3 col-lg-2 text-center mb-4">
+            <a href="{$baseurl}juegodosnormal"><img class="img-respons" src="{$spriteurl}juegodos/burbuja.png" alt=""></a>
+            <h3 class="mt-3 colorNormal fw-bold">¡NORMAL!</h3>
+          </div>
+          <div class="col-7 col-md-3 col-lg-2 text-center mb-4">
+            <a href="{$baseurl}juegodosdificil"><img class="img-respons" src="{$spriteurl}juegodos/burbuja.png" alt=""></a>
+            <h3 class="mt-3 colorDificil fw-bold">¡DIFICIL!</h3>
+          </div>
+        </div>
       </div>
     </div>
-
   </div>
-
-
-
 
   {include file="{$viewurl}seleccionarDificultad/juegodos/footer.php"}
 </body>

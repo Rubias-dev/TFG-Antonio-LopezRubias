@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-20 12:00:40
+/* Smarty version 4.1.1, created on 2022-05-29 06:45:23
   from 'C:\xampp\htdocs\tfg\app\Views\templates\login\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_6287c938b57e98_44063919',
+  'unifunc' => 'content_62935cd3b5f9a6_57031968',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '1a3b8f64d2ca8058eec4949df52fe842494ff4c1' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\login\\body.php',
-      1 => 1653066039,
+      1 => 1653824722,
       2 => 'file',
     ),
   ),
@@ -20,20 +20,22 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6287c938b57e98_44063919 (Smarty_Internal_Template $_smarty_tpl) {
+function content_62935cd3b5f9a6_57031968 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."login/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
 <body>
-<div class="container-fluid m-0 vh-100">
-    <div class="row justify-content-center align-items-center">
-      <div class="col-sm-12 col-md-8 col-lg-6 col-xxl-6 text-center pt-5 mt-5">
-
-        <div class="card text-white bg-info">
+  <div class="container-fluid m-0 p-0 vh-100 bgGradient">
+    <div class="row gx-0 justify-content-center align-items-center">
+      <div class="col-11 col-md-8 col-lg-7 col-xxl-7 text-center pt-5 mt-5 px-0">
+        <h1 class="text-white fw-bold">¡BIENVENIDO A LOS JUEGOS DE LA BRUJITA LIZ!</h1>
+      </div>
+      <div class="col-11 col-md-8 col-lg-7 col-xxl-7 text-center pt-5 mt-5 px-0">
+        <div class="card text-white bgSecondary">
           <div class="card-header text-center">
-            <h2>Formulario de Login</h2>
+            <h2 class="py-3">Introduzca sus credenciales para continuar.</h2>
           </div>
-          <div class="card-body">
+          <div class="card-body fs-4">
             <form id="form-signin" method="post">
 
               <div class="mb-3">
@@ -45,10 +47,19 @@ $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->val
                 <label for="password" class="form-label">Contraseña</label>
                 <input type="password" maxlength="20" minlength="8" class="form-control" id="password" name="password" required>
               </div>
-
-              <button id="btn-signin" type="submit" class="btn btn-dark">Login</button>
-              <a href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
-registro" type="button" class="btn btn-link text-white">Ir a Registro</a>
+              <div class="row gx-0 justify-content-center align-items-center">
+                <div class="col-12">
+                  <button id="btn-signin" type="submit" class="btn btn-login">
+                    <h4>Login</h4>
+                  </button>
+                </div>
+                <div class="col-12 mt-3">
+                  <a href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
+registro" type="button" class="btn btn-login">
+                    <h4>Ir a Registro</h4>
+                  </a>
+                </div>
+              </div>
             </form>
 
             <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 11">
@@ -64,7 +75,7 @@ registro" type="button" class="btn btn-link text-white">Ir a Registro</a>
               </div>
             </div>
 
-            <div class="toast-container position-fixed bottom-0 end-0 p-3"  style="z-index: 11">
+            <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 11">
               <div id="toast-failed" class="toast bg-danger " role="alert" aria-live="assertive" aria-atomic="true">
                 <div class="toast-header">
                   <!-- <img src="..." class="rounded me-2" alt="..."> -->
@@ -81,7 +92,7 @@ registro" type="button" class="btn btn-link text-white">Ir a Registro</a>
         </div>
 
 
-  <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."login/footer.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
+        <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."login/footer.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 </body><?php }
 }

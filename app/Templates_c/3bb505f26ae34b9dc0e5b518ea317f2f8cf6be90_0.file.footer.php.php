@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-24 13:20:51
+/* Smarty version 4.1.1, created on 2022-05-30 11:08:50
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegodos\facil\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_628d220315f126_09129987',
+  'unifunc' => 'content_6294ec12e823c1_05750737',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '3bb505f26ae34b9dc0e5b518ea317f2f8cf6be90' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegodos\\facil\\footer.php',
-      1 => 1653416449,
+      1 => 1653926930,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_628d220315f126_09129987 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6294ec12e823c1_05750737 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -49,29 +49,6 @@ echo '<script'; ?>
 
 <?php echo '<script'; ?>
  type="module">
-  // Array aleatorio
-  // var numbers = []; // this array will store the available numbers..
-  // var array = []; // randomized array 
-  // window.onload= generateArray();
-  // function generateArray()
-  // {
-  //     // populate the available numbers however you need to..
-  //     for(var i=1; i<33; i++)
-  //     {
-  //         numbers.push(i);
-  //     }
-  // 
-  //     fill();
-  // }
-  // function fill(){
-  //   for(var t=0 ; t<32 ; t++){
-  //     var rand = Math.floor(Math.random()*numbers.length); // select an index randomly based on the number of remaining available numbers..
-  //     var num = numbers[rand];
-  //     numbers.splice(rand,1); // remove the number we selected so it can't be selected next time..
-  //     array[t] = num;
-  //   }
-  //   console.log(array);
-  // }
 
   // import kaboom lib
   import kaboom from "https://unpkg.com/kaboom/dist/kaboom.mjs";
@@ -559,8 +536,12 @@ common/sounds/fanfarria.mp3")
   var posButtonSalirX = null;
   var posButtonSalirY = null;
   var scaleButtonSalir = null;
+  var sizePuntuacion = null;
+  var widthPuntuacion = null;
+  var posTextPuntuacionX = null;
+  var posTextPuntuacionY = null;
 
-
+  
   if (window.innerWidth <= 375){
     //mobile
     titleWidth = window.innerWidth;
@@ -606,8 +587,12 @@ common/sounds/fanfarria.mp3")
     posTextFinalX = window.innerWidth/20;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.4;
+    sizePuntuacion = 35;
+    widthPuntuacion = 350;
+    posTextPuntuacionX = window.innerWidth/15;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -661,8 +646,12 @@ common/final-bg-mobile-640.png");
     posTextFinalX = window.innerWidth/20;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.6;
+    sizePuntuacion = 45;
+    widthPuntuacion = 450;
+    posTextPuntuacionX = window.innerWidth/15;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -717,8 +706,12 @@ common/final-bg-mobile-640.png");
     posTextFinalX = window.innerWidth/20;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.7;
+    sizePuntuacion = 50;
+    widthPuntuacion = 560;
+    posTextPuntuacionX = window.innerWidth/10;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -772,8 +765,12 @@ common/final-bg-mobile-640.png");
     posTextFinalX = window.innerWidth/8;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.9;
+    sizePuntuacion = 55;
+    widthPuntuacion = 700;
+    posTextPuntuacionX = window.innerWidth/5.5;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -828,8 +825,12 @@ common/final-bg-mobile-640.png");
     posTextFinalX = window.innerWidth/4.5;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/2.8;
-    posButtonSalirY = window.innerHeight/1.2;
-    scaleButtonSalir = 0.7;
+    posButtonSalirY = window.innerHeight/1.13;
+    scaleButtonSalir = 0.65;
+    sizePuntuacion = 55;
+    widthPuntuacion = 700;
+    posTextPuntuacionX = window.innerWidth/4;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -872,7 +873,7 @@ common/final-bg-desktop-1920.jpg");
     posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
     posButtonPrevX = window.innerWidth/4.2;
     posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
-    scaleBrujita = 0.9;
+    scaleBrujita = 0.8;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
     scaleButtonRest = 0.13;
@@ -883,8 +884,12 @@ common/final-bg-desktop-1920.jpg");
     posTextFinalX = window.innerWidth/4.5;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/2.7;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.8;
+    sizePuntuacion = 55;
+    widthPuntuacion = 700;
+    posTextPuntuacionX = window.innerWidth/3.2;
+    posTextPuntuacionY = window.innerHeight/1.26;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -926,7 +931,7 @@ common/final-bg-desktop-1920.jpg");
     posButtonNextY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
     posButtonPrevX = window.innerWidth/4.2;
     posButtonPrevY = window.innerHeight/4 + window.innerHeight/4 + window.innerHeight/4;
-    scaleBrujita = 0.9;
+    scaleBrujita = 0.85;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
     scaleButtonRest = 0.14;
@@ -937,8 +942,12 @@ common/final-bg-desktop-1920.jpg");
     posTextFinalX = window.innerWidth/4.5;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/2.65;
-    posButtonSalirY = window.innerHeight/1.2;
-    scaleButtonSalir = 0.9;
+    posButtonSalirY = window.innerHeight/1.13;
+    scaleButtonSalir = 0.8;
+    sizePuntuacion = 70;
+    widthPuntuacion = 1000;
+    posTextPuntuacionX = window.innerWidth/3.6;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -991,8 +1000,12 @@ common/final-bg-desktop-1920.jpg");
     posTextFinalX = window.innerWidth/3.5;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/2.46;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 1;
+    sizePuntuacion = 80;
+    widthPuntuacion = 1400;
+    posTextPuntuacionX = window.innerWidth/3;
+    posTextPuntuacionY = window.innerHeight/1.25;
     bgImage = await loadSprite("bg", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/castillo-bg-desktop-1920.jpg");
     bgAcierto = await loadSprite("bgAcierto", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
@@ -1002,7 +1015,6 @@ common/fallo-bg-desktop-1920.jpg");
     bgFinal = await loadSprite("bgFinal", "<?php echo $_smarty_tpl->tpl_vars['spriteurl']->value;?>
 common/final-bg-desktop-1920.jpg");
   }
-
 
 
   var aciertos = 0;
@@ -3338,6 +3350,14 @@ common/final-bg-desktop-1920.jpg");
         width: widthFallo,
       }),
       pos(posTextFalloX, posTextFalloY)
+    ]);
+
+    add([
+      text("PUNTUACION:" + puntuacion, {
+        size: sizePuntuacion,
+        width: widthPuntuacion,
+      }),
+      pos(posTextPuntuacionX, posTextPuntuacionY)
     ]);
 
     const brujita = add([

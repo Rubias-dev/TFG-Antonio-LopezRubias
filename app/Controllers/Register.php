@@ -30,9 +30,6 @@ class Register extends BaseController{
 
         $usuarioLogin = $this->request->getPost('usuario');
 
-        print_r($usuarioLogin);
-        exit;
-
         $password = $this->request->getPost('password');
 
         $Usuario = new UsuariosModel();

@@ -45,12 +45,20 @@ $routes->get('/juegodosdificil', 'Juegodosdificil::index');
 $routes->get('/juegotresfacil', 'Juegotresfacil::index');
 $routes->get('/juegotresnormal', 'Juegotresnormal::index');
 $routes->get('/juegotresdificil', 'Juegotresdificil::index');
+$routes->get('/juegocuatronormaltres', 'Juegocuatronormaltres::index');
+$routes->get('/juegocuatrodificiltres', 'Juegocuatrodificiltres::index');
+$routes->get('/juegocuatronormalcuatro', 'Juegocuatronormalcuatro::index');
+$routes->get('/juegocuatrodificilcuatro', 'Juegocuatrodificilcuatro::index');
 $routes->get('/dificultadJuegouno', 'Home::dificultadJuegoUno');
 $routes->get('/dificultadJuegodos', 'Home::dificultadJuegoDos');
 $routes->get('/dificultadJuegotres', 'Home::dificultadJuegoTres');
+$routes->get('/dificultadJuegocuatro', 'Home::dificultadJuegoCuatro');
+$routes->get('/juegoCuatroNormal', 'Home::juegoCuatroNormal');
+$routes->get('/juegoCuatroDificil', 'Home::juegoCuatroDificil');
 $routes->get('/login', 'Login::index');
 $routes->get('/registro', 'Register::index');
 $routes->get('/admin', 'Admin::index');
+$routes->get('/profile', 'Home::profile');
 
 //POST
 
@@ -68,22 +76,22 @@ $routes->post('/registro-de-usuarios', 'Register::guardar');
 
 $routes->post('/administracion-de-juegos', 'Administracion::guardar');
 
-$routes->post('insertarGestion', 'Gestion::insertarGestion', ['filter'=>'authFilter']);
-$routes->post('itemsGestion', 'Gestion::getItemsGestion', ['filter'=>'authFilter']);
-$routes->post('eliminarGestion', 'Gestion::eliminarGestion', ['filter'=>'authFilter']);
-$routes->post('itemsEliminadosGestion', 'Gestion::getItemsEliminadosGestion', ['filter'=>'authFilter']);
-$routes->post('editarGestion', 'Gestion::editarGestion', ['filter'=>'authFilter']);
-$routes->post('buscarGestion', 'Gestion::buscarGestion', ['filter'=>'authFilter']);
-$routes->post('selectPuntuacionGestion', 'Gestion::selectPuntuacionGestion', ['filter'=>'authFilter']);
+$routes->post('insertarGestion', 'Gestion::insertarGestion');
+$routes->post('itemsGestion', 'Gestion::getItemsGestion');
+$routes->post('eliminarGestion', 'Gestion::eliminarGestion');
+$routes->post('itemsEliminadosGestion', 'Gestion::getItemsEliminadosGestion');
+$routes->post('editarGestion', 'Gestion::editarGestion');
+$routes->post('buscarGestion', 'Gestion::buscarGestion');
+$routes->post('selectPuntuacionGestion', 'Gestion::selectPuntuacionGestion');
 
 //Usuarios
-$routes->post('insertarUsuarios', 'Usuarios::insertarUsuarios', ['filter'=>'authFilter']);
-$routes->post('itemsUsuarios', 'Usuarios::getItemsUsuarios', ['filter'=>'authFilter']);
-$routes->post('eliminarUsuarios', 'Usuarios::eliminarUsuarios', ['filter'=>'authFilter']);
-$routes->post('itemsEliminadosUsuarios', 'Usuarios::getItemsEliminadosUsuarios', ['filter'=>'authFilter']);
-$routes->post('editarUsuarios', 'Usuarios::editarUsuarios', ['filter'=>'authFilter']);
-$routes->post('buscarUsuarios', 'Usuarios::buscarUsuarios', ['filter'=>'authFilter']);
-$routes->post('selectPuntuacionUsuarios', 'Usuarios::selectUsuarioUsuarios', ['filter'=>'authFilter']);
+$routes->post('insertarUsuarios', 'Usuarios::insertarUsuarios');
+$routes->post('itemsUsuarios', 'Usuarios::getItemsUsuarios');
+$routes->post('eliminarUsuarios', 'Usuarios::eliminarUsuarios');
+$routes->post('itemsEliminadosUsuarios', 'Usuarios::getItemsEliminadosUsuarios');
+$routes->post('editarUsuarios', 'Usuarios::editarUsuarios');
+$routes->post('buscarUsuarios', 'Usuarios::buscarUsuarios');
+$routes->post('selectPuntuacionUsuarios', 'Usuarios::selectUsuarioUsuarios');
 $routes->post('obtenerUsuario', 'Usuarios::obtenerUsuario');
 
 //Rutas JWT

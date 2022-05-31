@@ -13,29 +13,6 @@
 </script>
 
 <script type="module">
-  // Array aleatorio
-  // var numbers = []; // this array will store the available numbers..
-  // var array = []; // randomized array 
-  // window.onload= generateArray();
-  // function generateArray()
-  // {
-  //     // populate the available numbers however you need to..
-  //     for(var i=1; i<33; i++)
-  //     {
-  //         numbers.push(i);
-  //     }
-  // 
-  //     fill();
-  // }
-  // function fill(){
-  //   for(var t=0 ; t<32 ; t++){
-  //     var rand = Math.floor(Math.random()*numbers.length); // select an index randomly based on the number of remaining available numbers..
-  //     var num = numbers[rand];
-  //     numbers.splice(rand,1); // remove the number we selected so it can't be selected next time..
-  //     array[t] = num;
-  //   }
-  //   console.log(array);
-  // }
 
   // import kaboom lib
   import kaboom from "https://unpkg.com/kaboom/dist/kaboom.mjs";
@@ -207,6 +184,10 @@
   var posCaldero1Y = null;
   var posCaldero2X = null;
   var posCaldero2Y = null;
+  var sizePuntuacion = null;
+  var widthPuntuacion = null;
+  var posTextPuntuacionX = null;
+  var posTextPuntuacionY = null;
 
 
 
@@ -219,11 +200,11 @@
     posImgX = window.innerWidth/2;
     posImgY = window.innerHeight/2.5;
     imgScale = 0.4;
-    sizePalabras = 30;
+    sizePalabras = 25;
     widthPalabras = 300;
-    palabra1X = window.innerWidth/5;
+    palabra1X = window.innerWidth/10;
     palabra1Y = window.innerHeight/1.6;
-    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/15;
     palabra2Y = window.innerHeight/1.6;
     sizeAcierto = 40;
     widthAcierto = 319;
@@ -250,13 +231,17 @@
     posTextFinalX = window.innerWidth/20;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.4;
     scaleCaldero = 0.18;
     posCaldero1X = window.innerWidth/8;
     posCaldero1Y = window.innerHeight/1.35;
     posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/20;
     posCaldero2Y = window.innerHeight/1.35;
+    sizePuntuacion = 35;
+    widthPuntuacion = 350;
+    posTextPuntuacionX = window.innerWidth/15;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
@@ -272,9 +257,9 @@
     imgScale = 0.4;
     sizePalabras = 35;
     widthPalabras = 300;
-    palabra1X = window.innerWidth/5;
+    palabra1X = window.innerWidth/9;
     palabra1Y = window.innerHeight/1.6;
-    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/15;
     palabra2Y = window.innerHeight/1.6;
     sizeAcierto = 50;
     widthAcierto = 400;
@@ -301,13 +286,17 @@
     posTextFinalX = window.innerWidth/20;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.6;
     scaleCaldero = 0.18;
     posCaldero1X = window.innerWidth/5.8;
     posCaldero1Y = window.innerHeight/1.35;
     posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/10;
     posCaldero2Y = window.innerHeight/1.35;
+    sizePuntuacion = 45;
+    widthPuntuacion = 450;
+    posTextPuntuacionX = window.innerWidth/15;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
@@ -320,11 +309,11 @@
     posImgX = window.innerWidth/2;
     posImgY = window.innerHeight/2.5;
     imgScale = 0.6;
-    sizePalabras = 35;
+    sizePalabras = 40;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/5;
+    palabra1X = window.innerWidth/10;
     palabra1Y = window.innerHeight/1.6;
-    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/15;
     palabra2Y = window.innerHeight/1.6;
     sizeAcierto = 55;
     widthAcierto = 500;
@@ -351,13 +340,17 @@
     posTextFinalX = window.innerWidth/20;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.7;
     scaleCaldero = 0.2;
     posCaldero1X = window.innerWidth/6.3;
     posCaldero1Y = window.innerHeight/1.35;
     posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/11;
     posCaldero2Y = window.innerHeight/1.35;
+    sizePuntuacion = 50;
+    widthPuntuacion = 560;
+    posTextPuntuacionX = window.innerWidth/13;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
@@ -372,9 +365,9 @@
     imgScale = 0.6;
     sizePalabras = 55;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/5;
+    palabra1X = window.innerWidth/10;
     palabra1Y = window.innerHeight/1.6;
-    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/8;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/15;
     palabra2Y = window.innerHeight/1.6;
     sizeAcierto = 70;
     widthAcierto = 600;
@@ -401,13 +394,17 @@
     posTextFinalX = window.innerWidth/8;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/3.5;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.9;
     scaleCaldero = 0.3;
     posCaldero1X = window.innerWidth/6.3;
     posCaldero1Y = window.innerHeight/1.35;
     posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/12;
     posCaldero2Y = window.innerHeight/1.35;
+    sizePuntuacion = 55;
+    widthPuntuacion = 700;
+    posTextPuntuacionX = window.innerWidth/6.5;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "{$spriteurl}common/gato-bg-mobile-640.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-mobile-640.jpg");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-mobile-640.jpg");
@@ -423,9 +420,9 @@
     imgScale = 0.5;
     sizePalabras = 45;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/5;
+    palabra1X = window.innerWidth/6.5;
     palabra1Y = window.innerHeight/1.6;
-    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/10;
     palabra2Y = window.innerHeight/1.6;
     sizeAcierto = 70;
     widthAcierto = 700;
@@ -447,7 +444,7 @@
     scaleButtonPrevGame = 0.17;
     buttonPrevGameX = window.innerWidth/20;
     buttonPrevGameY = window.innerHeight/2.2;
-    scaleBrujita = 0.7;
+    scaleBrujita = 0.6;
     posBrujitaX = window.innerWidth/2;
     posBrujitaY = window.innerHeight/2;
     scaleButtonRest = 0.12;
@@ -457,14 +454,18 @@
     widthFinal = 700;
     posTextFinalX = window.innerWidth/4.5;
     posTextFinalY = window.innerHeight/10;
-    posButtonSalirX = window.innerWidth/2.8;
-    posButtonSalirY = window.innerHeight/1.2;
-    scaleButtonSalir = 0.7;
+    posButtonSalirX = window.innerWidth/2.6;
+    posButtonSalirY = window.innerHeight/1.13;
+    scaleButtonSalir = 0.65;
     scaleCaldero = 0.18;
     posCaldero1X = window.innerWidth/5.1;
     posCaldero1Y = window.innerHeight/1.35;
     posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7.2;
     posCaldero2Y = window.innerHeight/1.35;
+    sizePuntuacion = 55;
+    widthPuntuacion = 700;
+    posTextPuntuacionX = window.innerWidth/4;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
@@ -479,9 +480,9 @@
     imgScale = 0.55;
     sizePalabras = 50;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/5;
+    palabra1X = window.innerWidth/6.5;
     palabra1Y = window.innerHeight/1.6;
-    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/10;
     palabra2Y = window.innerHeight/1.6;
     sizeAcierto = 75;
     widthAcierto = 700;
@@ -514,13 +515,17 @@
     posTextFinalX = window.innerWidth/4.5;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/2.7;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.8;
     scaleCaldero = 0.22;
     posCaldero1X = window.innerWidth/5.1;
     posCaldero1Y = window.innerHeight/1.35;
     posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7.2;
     posCaldero2Y = window.innerHeight/1.35;
+    sizePuntuacion = 55;
+    widthPuntuacion = 700;
+    posTextPuntuacionX = window.innerWidth/3.4;
+    posTextPuntuacionY = window.innerHeight/1.26;
     bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
@@ -535,9 +540,9 @@
     imgScale = 0.6;
     sizePalabras = 50;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/5;
+    palabra1X = window.innerWidth/6.3;
     palabra1Y = window.innerHeight/1.6;
-    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7;
+    palabra2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/10;
     palabra2Y = window.innerHeight/1.6;
     sizeAcierto = 75;
     widthAcierto = 800;
@@ -570,13 +575,17 @@
     posTextFinalX = window.innerWidth/4.5;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/2.65;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 0.9;
     scaleCaldero = 0.25;
     posCaldero1X = window.innerWidth/5.5;
     posCaldero1Y = window.innerHeight/1.35;
     posCaldero2X = window.innerWidth/4 + window.innerWidth/4 + window.innerWidth/7.7;
     posCaldero2Y = window.innerHeight/1.35;
+    sizePuntuacion = 70;
+    widthPuntuacion = 1000;
+    posTextPuntuacionX = window.innerWidth/3.6;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
@@ -592,9 +601,9 @@
     imgScale = 0.9;
     sizePalabras = 70;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/4.5;
+    palabra1X = window.innerWidth/5.5;
     palabra1Y = window.innerHeight/1.45;
-    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.5;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/5.4;
     palabra2Y = window.innerHeight/1.45;
     sizeAcierto = 80;
     widthAcierto = 1200;
@@ -627,13 +636,17 @@
     posTextFinalX = window.innerWidth/3.5;
     posTextFinalY = window.innerHeight/10;
     posButtonSalirX = window.innerWidth/2.46;
-    posButtonSalirY = window.innerHeight/1.2;
+    posButtonSalirY = window.innerHeight/1.13;
     scaleButtonSalir = 1;
     scaleCaldero = 0.3;
     posCaldero1X = window.innerWidth/4.7;
     posCaldero1Y = window.innerHeight/1.27;
     posCaldero2X = window.innerWidth/1.51;
     posCaldero2Y = window.innerHeight/1.27;
+    sizePuntuacion = 80;
+    widthPuntuacion = 1400;
+    posTextPuntuacionX = window.innerWidth/3.2;
+    posTextPuntuacionY = window.innerHeight/1.28;
     bgImage = await loadSprite("bg", "{$spriteurl}common/naranja-bg-desktop-1920.png");
     bgAcierto = await loadSprite("bgAcierto", "{$spriteurl}common/acierto-bg-desktop-1920.png");
     bgFallo = await loadSprite("bgFallo", "{$spriteurl}common/fallo-bg-desktop-1920.jpg");
@@ -2314,6 +2327,7 @@
 
   scene("final", () => {
 
+    puntuacion = aciertos * 10;
     play("fanfarria")
     let background = add([
       sprite("bgFinal"),
@@ -2339,6 +2353,14 @@
       pos(posTextFinalX, posTextFinalY)
     ]);
 
+    add([
+      text("PUNTUACION:" + puntuacion, {
+        size: sizePuntuacion,
+        width: widthPuntuacion,
+      }),
+      pos(posTextPuntuacionX, posTextPuntuacionY)
+    ]);
+
     const brujita = add([
       sprite("brujita"),
       area(),
@@ -2362,11 +2384,6 @@
     });
 
 
-
-    puntuacion = aciertos * 10;
-
-
-    
     var $sendArray = {};
 
     $sendArray['aciertos'] = String(aciertos);

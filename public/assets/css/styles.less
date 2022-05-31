@@ -5,6 +5,10 @@ body{
     font-family: 'Mali';
 }
 
+.w-100{
+    width: 100%!important;
+}
+
 .vh100{
     min-height: 100vh;
 }
@@ -30,6 +34,9 @@ body{
 .colorDificil{
     color: red;
 }
+.text-black{
+    color: black;
+}
 
 .btn-jugar{
     color: #fff;
@@ -47,4 +54,89 @@ body{
     display: block!important;
     max-width: 100%!important;
     height: auto!important;
+}
+
+#searchBar{
+    background-image: url('../img/common/searchicon.png'); /* Add a search icon to input */
+    background-position: 10px 12px; /* Position the search icon */
+    background-repeat: no-repeat; /* Do not repeat the icon image */
+    font-size: 16px; /* Increase font-size */
+    padding: 12px 20px 12px 40px; /* Add some padding */
+    border: 1px solid #046938; /* Add a grey border */
+    margin-bottom: 12px; /* Add some space below the input */
+    &:focus-visible{
+        border: transparent;
+        outline: 2px solid #8ec642;
+    }
+}
+
+.nav-item{
+    background-color: #0F6939;
+    height: 100% !important;
+
+    &:hover{
+        background-color: #a9df58;
+    }
+}
+
+.navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .show>.nav-link {
+    color: white;
+}
+.navbar-nav{
+    background-color: #0F6939;
+}
+
+
+.navbar-toggler {
+    color: rgba(0,0,0,.55);
+    border-color: transparent!important;
+    &:focus{
+        box-shadow: none!important;
+    }
+}
+
+@media (max-width: 992px){
+    a{
+        text-decoration: none!important;
+        width: inherit!important;
+    }
+}
+@media (min-width: 992px){
+    a{
+        text-decoration: none!important;
+        width: auto!important;
+    }
+}
+
+.bgPrimary{
+    background-color: #046938 !important;
+}
+.bgSecondary{
+    background-color: #8ec642 !important;
+}
+.bgGradient{
+    background: rgb(4,105,56);
+    background: linear-gradient(45deg, rgba(4,105,56,1) 0%, rgba(142,198,66,0.7567401960784313) 31%, rgba(215,224,39,1) 100%);
+}
+
+.form-control{
+    &:focus{
+        color: #046938;
+        background-color: #fff;
+        border-color: #046938;
+        outline: 0;
+        box-shadow: 0 0 0 0.25rem rgba(8, 92, 15, 0.356);
+    }
+}
+
+.btn-login{
+    color: white;
+    background-color: #046938;
+    border-color: #8ec642;
+    width: inherit !important;
+    &:hover{
+        color: #046938;
+        background-color: #8ec642;
+        border-color: #D7E027;
+    }
 }
