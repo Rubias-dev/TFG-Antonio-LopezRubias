@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-28 13:48:11
+/* Smarty version 4.1.1, created on 2022-06-01 17:36:49
   from 'C:\xampp\htdocs\tfg\app\Views\templates\profile\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_62926e6b5c05a0_49670401',
+  'unifunc' => 'content_6297ea015bc5e1_54498554',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'be8e88413cfba8ec718ab0c7a847e1c3df4e8abc' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\profile\\body.php',
-      1 => 1653763690,
+      1 => 1654122949,
       2 => 'file',
     ),
   ),
@@ -20,14 +20,14 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62926e6b5c05a0_49670401 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297ea015bc5e1_54498554 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."profile/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
 <body>
   <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."topbar/topbar.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
-  <div class="row gx-0 justify-content-center align-items-center">
+  <div class="row gx-0 justify-content-center align-items-center mb-5">
     <div class="col-12 col-md-11 col-xxl-10">
       <div class="table-responsive">
         <table id="profileTable" class="table table-hover table-success table-bordered caption-top colorPrimary">
@@ -42,6 +42,7 @@ $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->val
               <th>Fallos</th>
               <th>Puntuación</th>
               <th>Fecha</th>
+              <th>Hora</th>
             </tr>
           </thead>
           <tbody>
@@ -65,6 +66,8 @@ $_smarty_tpl->tpl_vars['item']->do_else = false;
 </td>
               <td><?php echo $_smarty_tpl->tpl_vars['item']->value['fecha'];?>
 </td>
+              <td><?php echo $_smarty_tpl->tpl_vars['item']->value['hora'];?>
+</td>
             </tr>
             <?php
 }
@@ -74,9 +77,19 @@ $_smarty_tpl->smarty->ext->_foreach->restore($_smarty_tpl, 1);?>
       </div>
     </div>
   </div>
+
+  
+  <div id="invisibleRow" class="row gx-0 py-5 my-5 d-block">
+    <div class="col-12 my-5 py-3"></div>
+  </div>
+
   <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."profile/footer.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 </body>
 
+<footer>
+  <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."downbar/downbar.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
+?>
+</footer>
 </html><?php }
 }

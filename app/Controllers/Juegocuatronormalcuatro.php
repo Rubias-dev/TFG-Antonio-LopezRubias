@@ -3,11 +3,13 @@
 namespace App\Controllers;
 
 use App\Controllers\BaseController;
+use CodeIgniter\Exceptions\PageNotFoundException;
 
 class Juegocuatronormalcuatro extends BaseController
 {
     public function index()
     {
+        $session = \Config\Services::session();
 
         //Funcion para numeros aleatorios sin repeticion  concretando el numero a generar y el rango
         $array[]= null;
@@ -1238,6 +1240,11 @@ class Juegocuatronormalcuatro extends BaseController
             '53' => 'gato'
         ];
 
-        $this->smartyView('/templates/juegocuatro/normal/cuatroLetras/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/juegocuatro/normal/cuatroLetras/body', $data);
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+
     }
 }

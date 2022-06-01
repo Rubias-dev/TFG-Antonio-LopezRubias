@@ -3,11 +3,14 @@
 namespace App\Controllers;
 
 use App\Controllers\BaseController;
+use CodeIgniter\Exceptions\PageNotFoundException;
 
 class Juegounofacil extends BaseController
 {
     public function index()
     {
+
+        $session = \Config\Services::session();
 
         //Funcion para numeros aleatorios sin repeticion  concretando el numero a generar y el rango
         $array[]= null;
@@ -334,6 +337,12 @@ class Juegounofacil extends BaseController
             '31' => 'locha', 
         ];
 
-        $this->smartyView('/templates/juegouno/facil/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/juegouno/facil/body', $data);
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+        
+       
     }
 }

@@ -3,6 +3,7 @@
 namespace App\Controllers;
 use App\Controllers\BaseController;
 use App\Models\AdministracionModel;
+use App\Models\UsuariosModel;
 use CodeIgniter\Exceptions\PageNotFoundException;
 use LengthException;
 
@@ -17,7 +18,7 @@ class Admin extends BaseController
         $data['subtitle'] = 'Datos de los usuarios';
         $data['baseurl'] = 'http://localhost/tfg/';
         $data['viewurl'] = $_SERVER['DOCUMENT_ROOT']."/tfg/app/Views/templates/";
-
+        $data['spriteurl'] = "public/assets/img/";
         if(isset($_SESSION['usuario'])){
             $data['sesion'] = $_SESSION['usuario'];
         }else{
@@ -46,6 +47,7 @@ class Admin extends BaseController
         $arrFallos = $datosJuegos->getItemsAdmin('ad_fallos');
         $arrPuntuaciones = $datosJuegos->getItemsAdmin('ad_puntuacion');
         $arrFechas = $datosJuegos->getItemsAdmin('ad_fecha');
+        $arrHoras = $datosJuegos->getItemsAdmin('ad_hora');
       
         $data['items'] = array();
 
@@ -62,7 +64,33 @@ class Admin extends BaseController
                 "aciertos" => $arrAciertos[$i]['ad_aciertos'],
                 "fallos" => $arrFallos[$i]['ad_fallos'],
                 "puntuacion" => $arrPuntuaciones[$i]['ad_puntuacion'],
-                "fecha" => $arrFechas[$i]['ad_fecha']
+                "fecha" => $arrFechas[$i]['ad_fecha'],
+                "hora" => $arrHoras[$i]['ad_hora'],
+            ));
+        }
+
+        $datosJuegosUsuarios = new AdministracionModel();
+        $datosLoggedUsuarios = $datosJuegosUsuarios->getAllItemsUsuariosAdmin();
+    
+
+        $arrIdUsuarios = $datosJuegosUsuarios->getItemsUsuariosAdmin('usu_id');
+        $arrUsuariosUsuarios = $datosJuegosUsuarios->getItemsUsuariosAdmin('usu_usuario');
+        $arrPasswordUsuarios = $datosJuegosUsuarios->getItemsUsuariosAdmin('usu_password');
+        $arrTypeUsuarios = $datosJuegosUsuarios->getItemsUsuariosAdmin('usu_type');
+       /*  $arrActiveUsuarios = $datosJuegosUsuarios->getItemsUsuariosAdmin('usu_active'); */
+       
+        $data['itemsUsuarios'] = array();
+
+        $numAllDatosUsuarios = count($datosLoggedUsuarios);
+        
+
+        for ($j=0 ; $j<$numAllDatosUsuarios ; $j++){
+            array_push($data['itemsUsuarios'], array(
+                "id" => $arrIdUsuarios[$j]['usu_id'],
+                "usuario" => $arrUsuariosUsuarios[$j]['usu_usuario'],
+                "password" => $arrPasswordUsuarios[$j]['usu_password'],
+                "type" => $arrTypeUsuarios[$j]['usu_type'],
+                /* "active" => $arrActiveUsuarios[$j]['usu_active'], */
             ));
         }
 
@@ -76,6 +104,80 @@ class Admin extends BaseController
         }else{
             throw PageNotFoundException::forPageNotFound();
         }
+        
+    }
+
+    public function eliminarUsuario(){
+
+        $session = \Config\Services::session();
+
+        $data['title'] = 'La Brujita Liz';
+        $data['subtitle'] = 'Esta es una página web de la Brujita Liz';
+        $data['baseurl'] = 'http://localhost/tfg/';
+        $data['viewurl'] = $_SERVER['DOCUMENT_ROOT']."/tfg/app/Views/templates/";
+
+        if(isset($_SESSION['type'])){
+            if($_SESSION['type'] == 'admin'){
+                $this->smartyView('/templates/eliminarUsuarios/body', $data);
+            }else{
+                throw PageNotFoundException::forPageNotFound();
+            }
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+    }
+
+    public function eliminarHistorial(){
+
+        $session = \Config\Services::session();
+
+        $data['title'] = 'La Brujita Liz';
+        $data['subtitle'] = 'Esta es una página web de la Brujita Liz';
+        $data['baseurl'] = 'http://localhost/tfg/';
+        $data['viewurl'] = $_SERVER['DOCUMENT_ROOT']."/tfg/app/Views/templates/";
+
+        if(isset($_SESSION['type'])){
+            if($_SESSION['type'] == 'admin'){
+                $this->smartyView('/templates/eliminarHistorial/body', $data);
+            }else{
+                throw PageNotFoundException::forPageNotFound();
+            }
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+    }
+
+    public function activarUsuario(){
+
+        $res = array();
+
+        $id = $this->request->getPost('id');
+        $active = $this->request->getPost('active');
+
+        $Usuario = new UsuariosModel();
+
+        $usuario = $Usuario->getUsuarioById($id);
+
+        if($usuario){
+            $data = [
+                'usu_active' => $active,
+            ];
+
+            $Usuario->activeUsuario($id,$data);
+
+            $res['respuesta'] = 'si';
+            $res['msg'] = 'Usuario encontrado';
+            echo json_encode($res);
+
+        }else{
+            $res['respuesta'] = 'no';
+            $res['msg'] = 'No se ha encontrado al usuario';
+            echo json_encode($res);
+            exit();
+        }
+        
+        
+        
         
     }
 

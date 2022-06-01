@@ -41,7 +41,8 @@ class Login extends BaseController{
         
             $data = [
                 "usuario" => $userInfoArr['usu_usuario'],
-                "type" => $userInfoArr['usu_type']
+                "type" => $userInfoArr['usu_type'],
+                "active" => $userInfoArr['usu_active'],
             ];
 
             $session = session();

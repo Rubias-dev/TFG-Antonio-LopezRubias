@@ -601,9 +601,9 @@
     imgScale = 0.9;
     sizePalabras = 70;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/5.5;
+    palabra1X = window.innerWidth/4.65;
     palabra1Y = window.innerHeight/1.45;
-    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/5.4;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.65;
     palabra2Y = window.innerHeight/1.45;
     sizeAcierto = 80;
     widthAcierto = 1200;
@@ -2354,7 +2354,7 @@
     ]);
 
     add([
-      text("PUNTUACION:" + puntuacion, {
+      text("PUNTUACION:" + puntuacion + "/100", {
         size: sizePuntuacion,
         width: widthPuntuacion,
       }),

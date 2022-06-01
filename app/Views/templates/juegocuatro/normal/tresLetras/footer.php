@@ -9833,7 +9833,7 @@ onUpdate(() => cursor("default"))
     ]);
 
     add([
-      text("PUNTUACION:" + puntuacion, {
+      text("PUNTUACION:" + puntuacion + "/100", {
         size: sizePuntuacion,
         width: widthPuntuacion,
       }),

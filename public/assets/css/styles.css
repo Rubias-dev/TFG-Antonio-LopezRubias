@@ -107,6 +107,9 @@ body {
   background: #046938;
   background: linear-gradient(45deg, #046938 0%, rgba(142, 198, 66, 0.7567402) 31%, #d7e027 100%);
 }
+.bgFooter {
+  background-color: #EEEEEE !important;
+}
 .form-control:focus {
   color: #046938;
   background-color: #fff;

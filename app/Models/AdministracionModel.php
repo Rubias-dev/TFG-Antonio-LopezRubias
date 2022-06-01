@@ -52,6 +52,17 @@ class AdministracionModel extends Model{
         }
     }
 
+    public function getAllItemsUsuariosAdmin(){
+        $query = $this->db->query("SELECT * FROM usuarios");
+        $result = $query->getResultArray();
+
+        if(isset($result)){
+            return $result;
+        }else{
+            return false;
+        }
+    }
+
     public function getItemsUnloggedAdmin(){
         $query = $this->db->query("SELECT * FROM administracion WHERE (ad_usuario = 'no logueado')");
         $result = $query->getResultArray();
@@ -74,11 +85,40 @@ class AdministracionModel extends Model{
         }
     }
 
+    public function getItemsUsuariosAdmin($columna){
+        $query = $this->db->query("SELECT $columna FROM usuarios");
+        $result = $query->getResultArray();
+
+        if(isset($result)){
+            return $result;
+        }else{
+            return false;
+        }
+    }
+
+    public function getUsuarioById($id){
+        $query = $this->db->query("SELECT * FROM usuarios WHERE (usu_id = '$id')");
+        $result = $query->getRow();
+
+        if(isset($result)){
+            return $result;
+        }else{
+            return false;
+        }
+    }
+
+    public function activeUsuario($id,$data){
+        $this->update($id,$data);
+        return $this->respond(['message'=>'Usuario cambio de estado con exito']);
+    }
+
     public function eliminarAdmin(){
         $id =  $this->request->getPost('ad_id');
         $this->delete($id);
         return $this->respond(['message'=>'Item eliminado con exito']);
     }
+
+    
 
     public function editarAdmin(){
       

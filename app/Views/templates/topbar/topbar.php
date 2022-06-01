@@ -7,7 +7,7 @@
             <ul class="navbar-nav me-auto mb-2 mb-lg-0 w-100 align-items-center justify-content-center">
                 <a aria-current="page" href="{$baseurl}home">
                     <li class="nav-item py-3 px-xl-3 px-xxl-4">
-                        <span class="nav-link text-center fs-4 active">Home</span>
+                        <span class="nav-link text-center fs-4 active">Inicio</span>
                     </li>
                 </a>
                 <a aria-current="page" href="{$baseurl}dificultadJuegodos">

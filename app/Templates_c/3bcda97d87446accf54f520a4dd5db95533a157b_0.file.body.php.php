@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-28 13:39:57
+/* Smarty version 4.1.1, created on 2022-06-01 12:30:03
   from 'C:\xampp\htdocs\tfg\app\Views\templates\seleccionarDificultad\juegodos\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_62926c7dbf2369_26848073',
+  'unifunc' => 'content_6297a21becc788_86932112',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '3bcda97d87446accf54f520a4dd5db95533a157b' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\seleccionarDificultad\\juegodos\\body.php',
-      1 => 1653763197,
+      1 => 1654104582,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62926c7dbf2369_26848073 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297a21becc788_86932112 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."seleccionarDificultad/juegodos/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
@@ -72,5 +72,9 @@ juegodos/burbuja.png" alt=""></a>
 ?>
 </body>
 
+<footer>
+  <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."downbar/downbar.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
+?>
+</footer>
 </html><?php }
 }

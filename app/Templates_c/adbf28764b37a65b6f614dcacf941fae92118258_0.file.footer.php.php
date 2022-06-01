@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-31 15:00:36
+/* Smarty version 4.1.1, created on 2022-06-01 17:47:59
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegocuatro\dificil\cuatroLetras\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_629673e49ebe71_52026572',
+  'unifunc' => 'content_6297ec9f95a039_08734923',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'adbf28764b37a65b6f614dcacf941fae92118258' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegocuatro\\dificil\\cuatroLetras\\footer.php',
-      1 => 1654027236,
+      1 => 1654105420,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_629673e49ebe71_52026572 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297ec9f95a039_08734923 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -21000,7 +21000,7 @@ common/final-bg-desktop-1920.jpg");
     ]);
 
     add([
-      text("PUNTUACION:" + puntuacion, {
+      text("PUNTUACION:" + puntuacion + "/100", {
         size: sizePuntuacion,
         width: widthPuntuacion,
       }),

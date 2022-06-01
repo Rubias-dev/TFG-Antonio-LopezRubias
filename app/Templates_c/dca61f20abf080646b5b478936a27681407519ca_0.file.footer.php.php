@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-30 05:28:04
+/* Smarty version 4.1.1, created on 2022-06-01 12:50:17
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegouno\dificil\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_62949c340ec0b1_31517440',
+  'unifunc' => 'content_6297a6d97ed451_05275634',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'dca61f20abf080646b5b478936a27681407519ca' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegouno\\dificil\\footer.php',
-      1 => 1653824381,
+      1 => 1654105816,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62949c340ec0b1_31517440 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297a6d97ed451_05275634 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -3141,7 +3141,7 @@ common/final-bg-desktop-1920.jpg");
     ]);
 
     add([
-      text("PUNTUACION:" + puntuacion, {
+      text("PUNTUACION:" + puntuacion + "/100", {
         size: sizePuntuacion,
         width: widthPuntuacion,
       }),

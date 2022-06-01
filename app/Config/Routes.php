@@ -57,6 +57,8 @@ $routes->get('/juegoCuatroNormal', 'Home::juegoCuatroNormal');
 $routes->get('/juegoCuatroDificil', 'Home::juegoCuatroDificil');
 $routes->get('/login', 'Login::index');
 $routes->get('/registro', 'Register::index');
+$routes->get('/eliminarUsuario', 'Admin::eliminarUsuario');
+$routes->get('/eliminarHistorial', 'Admin::eliminarHistorial');
 $routes->get('/admin', 'Admin::index');
 $routes->get('/profile', 'Home::profile');
 
@@ -70,6 +72,9 @@ $routes->get('/logout', 'Login::signout');
 
 //Registro
 $routes->post('/registro-de-usuarios', 'Register::guardar');
+$routes->post('/eliminacion-de-usuarios', 'Register::eliminar');
+$routes->post('/eliminacion-de-historial-usuarios', 'Register::eliminarHistorial');
+$routes->post('/activar-usuario', 'Admin::activarUsuario');
 
 
 //Gestion

@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-29 06:45:23
+/* Smarty version 4.1.1, created on 2022-06-01 13:01:06
   from 'C:\xampp\htdocs\tfg\app\Views\templates\login\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_62935cd3b5f9a6_57031968',
+  'unifunc' => 'content_6297a96213eae4_70106287',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '1a3b8f64d2ca8058eec4949df52fe842494ff4c1' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\login\\body.php',
-      1 => 1653824722,
+      1 => 1654106461,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62935cd3b5f9a6_57031968 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297a96213eae4_70106287 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."login/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
@@ -53,12 +53,12 @@ $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->val
                     <h4>Login</h4>
                   </button>
                 </div>
-                <div class="col-12 mt-3">
+                <!-- <div class="col-12 mt-3">
                   <a href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
 registro" type="button" class="btn btn-login">
                     <h4>Ir a Registro</h4>
                   </a>
-                </div>
+                </div> -->
               </div>
             </form>
 

@@ -40,4 +40,7 @@
   {include file="{$viewurl}seleccionarDificultad/juegodos/footer.php"}
 </body>
 
+<footer>
+  {include file="{$viewurl}downbar/downbar.php"}
+</footer>
 </html>

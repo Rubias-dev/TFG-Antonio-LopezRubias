@@ -6,6 +6,7 @@ use App\Models\UsuariosModel;
 use App\Controllers\BaseController;
 use App\Controllers\Login;
 use App\Models\AdministracionModel;
+use CodeIgniter\Exceptions\PageNotFoundException;
 
 class Home extends BaseController
 {
@@ -28,6 +29,7 @@ class Home extends BaseController
         $data['subtitle'] = 'Esta es una página web de la Brujita Liz';
         $data['baseurl'] = 'http://localhost/tfg/';
         $data['viewurl'] = $_SERVER['DOCUMENT_ROOT'] . "/tfg/app/Views/templates/";
+        $data['spriteurl'] = "public/assets/img/";
         if (isset($_SESSION['usuario'])) {
             $data['sesion'] = $_SESSION['usuario'];
         } else {
@@ -43,8 +45,11 @@ class Home extends BaseController
             $data['admin'] = '';
         }
 
-
-        $this->smartyView('/templates/mainpage/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/mainpage/body', $data);   
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
     }
 
     public function dificultadJuegoUno()
@@ -72,7 +77,12 @@ class Home extends BaseController
             $data['admin'] = '';
         }
 
-        $this->smartyView('/templates/seleccionarDificultad/juegouno/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/seleccionarDificultad/juegouno/body', $data);  
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+        
     }
 
     public function dificultadJuegoDos()
@@ -100,7 +110,12 @@ class Home extends BaseController
             $data['admin'] = '';
         }
 
-        $this->smartyView('/templates/seleccionarDificultad/juegodos/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/seleccionarDificultad/juegodos/body', $data);  
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+        
     }
 
     public function dificultadJuegoTres()
@@ -128,7 +143,12 @@ class Home extends BaseController
             $data['admin'] = '';
         }
 
-        $this->smartyView('/templates/seleccionarDificultad/juegotres/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/seleccionarDificultad/juegotres/body', $data); 
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+        
     }
 
 
@@ -157,7 +177,12 @@ class Home extends BaseController
             $data['admin'] = '';
         }
 
-        $this->smartyView('/templates/seleccionarDificultad/juegocuatro/dificultad/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/seleccionarDificultad/juegocuatro/dificultad/body', $data); 
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+       
     }
 
     public function juegoCuatroNormal()
@@ -185,7 +210,12 @@ class Home extends BaseController
             $data['admin'] = '';
         }
 
-        $this->smartyView('/templates/seleccionarDificultad/juegocuatro/normal/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/seleccionarDificultad/juegocuatro/normal/body', $data); 
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+        
     }
 
     public function juegoCuatroDificil()
@@ -213,7 +243,12 @@ class Home extends BaseController
             $data['admin'] = '';
         }
 
-        $this->smartyView('/templates/seleccionarDificultad/juegocuatro/dificil/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/seleccionarDificultad/juegocuatro/dificil/body', $data); 
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+        
     }
 
     public function profile()
@@ -257,6 +292,7 @@ class Home extends BaseController
         $arrFallos = $datosJuegos->getItemsAdmin('ad_fallos');
         $arrPuntuaciones = $datosJuegos->getItemsAdmin('ad_puntuacion');
         $arrFechas = $datosJuegos->getItemsAdmin('ad_fecha');
+        $arrHoras = $datosJuegos->getItemsAdmin('ad_hora');
       
         for ($i=0 ; $i<$numDatosUsuario ; $i++){
             array_push($data['itemsUsuario'], array(
@@ -265,10 +301,16 @@ class Home extends BaseController
                 "aciertos" => $arrAciertos[$i]['ad_aciertos'],
                 "fallos" => $arrFallos[$i]['ad_fallos'],
                 "puntuacion" => $arrPuntuaciones[$i]['ad_puntuacion'],
-                "fecha" => $arrFechas[$i]['ad_fecha']
+                "fecha" => $arrFechas[$i]['ad_fecha'],
+                "hora" => $arrHoras[$i]['ad_hora']
             ));
         }
 
-        $this->smartyView('/templates/profile/body', $data);
+        if(isset($_SESSION['usuario'])){
+            $this->smartyView('/templates/profile/body', $data);
+        }else{
+            throw PageNotFoundException::forPageNotFound();
+        }
+       
     }
 }

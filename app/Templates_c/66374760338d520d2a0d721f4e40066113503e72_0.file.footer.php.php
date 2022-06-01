@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-30 05:27:59
+/* Smarty version 4.1.1, created on 2022-06-01 17:28:26
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegotres\facil\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_62949c2f98e959_77032105',
+  'unifunc' => 'content_6297e80a52e5d9_52824212',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '66374760338d520d2a0d721f4e40066113503e72' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegotres\\facil\\footer.php',
-      1 => 1653824339,
+      1 => 1654122494,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62949c2f98e959_77032105 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297e80a52e5d9_52824212 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -3247,6 +3247,7 @@ common/final-bg-desktop-1920.jpg");
 
   scene("final", () => {
 
+    var puntuacion2 = aciertos * 10;
     play("fanfarria")
     let background = add([
       sprite("bgFinal"),
@@ -3273,7 +3274,7 @@ common/final-bg-desktop-1920.jpg");
     ]);
 
     add([
-      text("PUNTUACION:" + puntuacion, {
+      text("PUNTUACION:" + puntuacion2 + "/100", {
         size: sizePuntuacion,
         width: widthPuntuacion,
       }),

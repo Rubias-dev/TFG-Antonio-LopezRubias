@@ -2287,6 +2287,7 @@ kaboom();
 
   scene("final", () => {
 
+    var puntuacion2 = aciertos * 10;
     play("fanfarria")
     let background = add([
       sprite("bgFinal"),
@@ -2313,7 +2314,7 @@ kaboom();
     ]);
 
     add([
-      text("PUNTUACION:" + puntuacion, {
+      text("PUNTUACION:" + puntuacion2 + "/100", {
         size: sizePuntuacion,
         width: widthPuntuacion,
       }),

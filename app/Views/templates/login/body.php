@@ -29,11 +29,11 @@
                     <h4>Login</h4>
                   </button>
                 </div>
-                <div class="col-12 mt-3">
+                <!-- <div class="col-12 mt-3">
                   <a href="{$baseurl}registro" type="button" class="btn btn-login">
                     <h4>Ir a Registro</h4>
                   </a>
-                </div>
+                </div> -->
               </div>
             </form>
 

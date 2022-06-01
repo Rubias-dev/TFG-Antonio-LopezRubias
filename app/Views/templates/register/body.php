@@ -4,7 +4,7 @@
   <div class="container-fluid m-0 vh-100 p-0 bgGradient">
     <div class="row gx-0 justify-content-center align-items-center">
     <div class="col-11 col-md-8 col-lg-7 col-xxl-7 text-center pt-5 mt-5 px-0">
-        <h1 class="text-white fw-bold">¡BIENVENIDO A LOS JUEGOS DE LA BRUJITA LIZ!</h1>
+        <h1 class="text-white fw-bold">Formulario de registro de usuarios</h1>
       </div>
       <div class="col-11 col-md-8 col-lg-7 col-xxl-7 text-center pt-5 mt-5">
         <div class="card text-white bgSecondary">
@@ -35,11 +35,11 @@
                     <h4>Registrar</h4>
                   </button>
                 </div>
-                <div class="col-12 mt-3">
+              <!--   <div class="col-12 mt-3">
                   <a href="{$baseurl}" type="button" class="btn btn-login">
                     <h4>Ir a Login</h4>
                   </a>
-                </div>
+                </div> -->
               </div>
             </form>
 

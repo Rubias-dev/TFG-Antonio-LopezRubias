@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-29 06:47:40
+/* Smarty version 4.1.1, created on 2022-06-01 13:02:05
   from 'C:\xampp\htdocs\tfg\app\Views\templates\register\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_62935d5ce91f13_74627533',
+  'unifunc' => 'content_6297a99d7bb9f0_16642541',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'ba7381613e9fa1ad8d98e7fb1be65a9ccc0e736c' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\register\\body.php',
-      1 => 1653824860,
+      1 => 1654106524,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_62935d5ce91f13_74627533 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297a99d7bb9f0_16642541 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."register/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
@@ -28,7 +28,7 @@ $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->val
   <div class="container-fluid m-0 vh-100 p-0 bgGradient">
     <div class="row gx-0 justify-content-center align-items-center">
     <div class="col-11 col-md-8 col-lg-7 col-xxl-7 text-center pt-5 mt-5 px-0">
-        <h1 class="text-white fw-bold">¡BIENVENIDO A LOS JUEGOS DE LA BRUJITA LIZ!</h1>
+        <h1 class="text-white fw-bold">Formulario de registro de usuarios</h1>
       </div>
       <div class="col-11 col-md-8 col-lg-7 col-xxl-7 text-center pt-5 mt-5">
         <div class="card text-white bgSecondary">
@@ -59,12 +59,12 @@ $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->val
                     <h4>Registrar</h4>
                   </button>
                 </div>
-                <div class="col-12 mt-3">
+              <!--   <div class="col-12 mt-3">
                   <a href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
 " type="button" class="btn btn-login">
                     <h4>Ir a Login</h4>
                   </a>
-                </div>
+                </div> -->
               </div>
             </form>
 

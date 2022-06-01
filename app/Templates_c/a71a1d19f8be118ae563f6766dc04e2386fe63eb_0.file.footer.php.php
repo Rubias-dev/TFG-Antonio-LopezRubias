@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-30 11:06:15
+/* Smarty version 4.1.1, created on 2022-06-01 12:48:53
   from 'C:\xampp\htdocs\tfg\app\Views\templates\juegouno\facil\footer.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_6294eb77025f37_58907776',
+  'unifunc' => 'content_6297a685547ce7_28166666',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'a71a1d19f8be118ae563f6766dc04e2386fe63eb' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\juegouno\\facil\\footer.php',
-      1 => 1653820156,
+      1 => 1654105733,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6294eb77025f37_58907776 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297a685547ce7_28166666 (Smarty_Internal_Template $_smarty_tpl) {
 echo '<script'; ?>
  src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
 <?php echo '</script'; ?>
@@ -910,9 +910,9 @@ common/final-bg-desktop-1920.jpg");
     imgScale = 0.9;
     sizePalabras = 70;
     widthPalabras = 400;
-    palabra1X = window.innerWidth/5.5;
+    palabra1X = window.innerWidth/4.7;
     palabra1Y = window.innerHeight/1.45;
-    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/5.4;
+    palabra2X = window.innerWidth/4.5 + window.innerWidth/4.5 + window.innerWidth/4.65;
     palabra2Y = window.innerHeight/1.45;
     sizeAcierto = 80;
     widthAcierto = 1200;
@@ -2946,7 +2946,6 @@ common/final-bg-desktop-1920.jpg");
 
     onClick("correct", () => {
       if(pulsarBoton == 1){
-      play("aplausos"),
       go("final")
       if (aux10 == 0){
         aciertos++;
@@ -3190,7 +3189,7 @@ common/final-bg-desktop-1920.jpg");
     ]);
 
     add([
-      text("PUNTUACION:" + puntuacion, {
+      text("PUNTUACION:" + puntuacion + "/100", {
         size: sizePuntuacion,
         width: widthPuntuacion,
       }),

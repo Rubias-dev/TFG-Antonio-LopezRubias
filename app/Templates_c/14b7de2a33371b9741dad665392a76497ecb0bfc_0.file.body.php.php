@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-31 15:22:20
+/* Smarty version 4.1.1, created on 2022-06-01 12:59:53
   from 'C:\xampp\htdocs\tfg\app\Views\templates\mainpage\body.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_629678fc203f64_39154236',
+  'unifunc' => 'content_6297a9194250a6_38003936',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '14b7de2a33371b9741dad665392a76497ecb0bfc' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\mainpage\\body.php',
-      1 => 1654028269,
+      1 => 1654106388,
       2 => 'file',
     ),
   ),
@@ -20,18 +20,18 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_629678fc203f64_39154236 (Smarty_Internal_Template $_smarty_tpl) {
+function content_6297a9194250a6_38003936 (Smarty_Internal_Template $_smarty_tpl) {
 $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."mainpage/header.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
 
 <body>
 <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."topbar/topbar.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
 ?>
-  <div class="container vh100">
+  <div class="container-fluid p-0 vh100">
 
     <div class="row justify-content-center align-content-center">
       <div class="col-12 mt-3 pt-3 mt-lg-5 pt-lg-5 colorPrimary text-center">
-        <h1>¡Bienvenidos a la sección de juegos del Aprendiz!</h1>
+        <h1>¡Bienvenidos a la sección de juegos de el Aprendiz!</h1>
       </div>
       <div class="col-12 mb-3 pb-3 mb-lg-5 pb-lg-5 colorSecondary text-center">
         <h2>¡Aprendamos jugando!</h2>
@@ -118,5 +118,9 @@ dificultadJuegouno" class="btn btn-jugar px-5 py-3">¡JUGAR!</a>
 ?>
 </body>
 
+  <footer>
+    <?php $_smarty_tpl->_subTemplateRender(((string)$_smarty_tpl->tpl_vars['viewurl']->value)."downbar/downbar.php", $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, 0, $_smarty_tpl->cache_lifetime, array(), 0, true);
+?>
+  </footer>
 </html><?php }
 }

@@ -37,4 +37,7 @@
   {include file="{$viewurl}seleccionarDificultad/juegocuatro/normal/footer.php"}
 </body>
 
+<footer>
+  {include file="{$viewurl}downbar/downbar.php"}
+</footer>
 </html>
