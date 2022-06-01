@@ -46,7 +46,7 @@
                 {if $sesion eq ""}
                 <a aria-current="page" href="{$baseurl}login">
                     <li class="nav-item py-3 px-xl-3 px-xxl-4">
-                        <span class="nav-link text-center fs-4 active">Iniciar sesión</span>
+                        <span class="nav-link text-center fs-4 active">Login</span>
                     </li>
                 </a>
                 {else}
