@@ -13,7 +13,8 @@
         <h1>¡Selecciona la cantidad de letras que tendrán las palabras del juego pulsando en una de estas burbujas!</h1>
       </div>
       <div class="col-12 mb-lg-5 pb-5 colorSecondary text-center">
-        <h2>¡Aprendamos jugando!</h2>
+        <h2>¡Recuerda que debes de encontrar las iniciales de las palabras que indican los dibujos y lanzarlas hacia su caldero!</h2>
+        <h2>¡Cuando lo consigas, habrás formado una palabra y tendrás que encontrar el dibujo que corresponde a ella!</h2>
       </div>
     </div>
 
