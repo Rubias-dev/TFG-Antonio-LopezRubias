@@ -43,11 +43,19 @@
                     </li>
                 </a>
                 {/if}
+                {if $sesion eq ""}
+                <a aria-current="page" href="{$baseurl}login">
+                    <li class="nav-item py-3 px-xl-3 px-xxl-4">
+                        <span class="nav-link text-center fs-4 active">Iniciar sesión</span>
+                    </li>
+                </a>
+                {else}
                 <a aria-current="page" href="{$baseurl}logout">
                     <li class="nav-item py-3 px-xl-3 px-xxl-4">
                         <span class="nav-link text-center fs-4 active" id="btn-logout">Salir</span>
                     </li>
                 </a>
+                {/if}
             </ul>
         </div>
     </div>

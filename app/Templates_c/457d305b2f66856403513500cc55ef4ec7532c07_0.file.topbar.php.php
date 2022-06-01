@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 4.1.1, created on 2022-05-30 06:32:14
+/* Smarty version 4.1.1, created on 2022-06-01 04:30:21
   from 'C:\xampp\htdocs\tfg\app\Views\templates\topbar\topbar.php' */
 
 /* @var Smarty_Internal_Template $_smarty_tpl */
 if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   'version' => '4.1.1',
-  'unifunc' => 'content_6294ab3ef061a8_99880470',
+  'unifunc' => 'content_629731adceaa39_72824295',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '457d305b2f66856403513500cc55ef4ec7532c07' => 
     array (
       0 => 'C:\\xampp\\htdocs\\tfg\\app\\Views\\templates\\topbar\\topbar.php',
-      1 => 1653910326,
+      1 => 1654075819,
       2 => 'file',
     ),
   ),
@@ -20,7 +20,7 @@ if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
   array (
   ),
 ),false)) {
-function content_6294ab3ef061a8_99880470 (Smarty_Internal_Template $_smarty_tpl) {
+function content_629731adceaa39_72824295 (Smarty_Internal_Template $_smarty_tpl) {
 ?><nav class="navbar navbar-expand-lg navbar-light p-0 bg-light">
     <div class="container-fluid p-0">
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -69,16 +69,25 @@ admin">
                 <a aria-current="page" href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
 profile">
                     <li class="nav-item py-3 px-xl-3 px-xxl-4">
-                        <span class="nav-link text-center fs-4 active">Tu perfil</span>
+                        <span class="nav-link text-center fs-4 fs-lg-6 active">Tu perfil</span>
                     </li>
                 </a>
                 <?php }?>
+                <?php if ($_smarty_tpl->tpl_vars['sesion']->value == '') {?>
+                <a aria-current="page" href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
+login">
+                    <li class="nav-item py-3 px-xl-3 px-xxl-4">
+                        <span class="nav-link text-center fs-4 active">Iniciar sesión</span>
+                    </li>
+                </a>
+                <?php } else { ?>
                 <a aria-current="page" href="<?php echo $_smarty_tpl->tpl_vars['baseurl']->value;?>
 logout">
                     <li class="nav-item py-3 px-xl-3 px-xxl-4">
                         <span class="nav-link text-center fs-4 active" id="btn-logout">Salir</span>
                     </li>
                 </a>
+                <?php }?>
             </ul>
         </div>
     </div>
